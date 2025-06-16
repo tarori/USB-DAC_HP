@@ -4063,6 +4063,7 @@ In this library the device names are the same as the pin names of the symbols, t
 <part name="SUPPLY99" library="my_supply" deviceset="GND" device=""/>
 <part name="R45" library="my_rcl" deviceset="R" device="-2012H" value="1"/>
 <part name="R46" library="my_rcl" deviceset="R" device="-1608-3" value="XVCC"/>
+<part name="R47" library="my_rcl" deviceset="R" device="-1608" value="330"/>
 </parts>
 <sheets>
 <sheet>
@@ -4713,19 +4714,19 @@ In this library the device names are the same as the pin names of the symbols, t
 <attribute name="NAME" x="208.915" y="228.6" size="1.778" layer="95" rot="R90"/>
 <attribute name="VALUE" x="213.995" y="228.6" size="1.778" layer="96" rot="R90"/>
 </instance>
-<instance part="R17" gate="G$1" x="195.58" y="99.06" smashed="yes" rot="R90">
-<attribute name="NAME" x="193.675" y="96.52" size="1.778" layer="95" rot="R90"/>
-<attribute name="VALUE" x="198.755" y="96.52" size="1.778" layer="96" rot="R90"/>
+<instance part="R17" gate="G$1" x="198.12" y="99.06" smashed="yes" rot="R90">
+<attribute name="NAME" x="196.215" y="96.52" size="1.778" layer="95" rot="R90"/>
+<attribute name="VALUE" x="201.295" y="96.52" size="1.778" layer="96" rot="R90"/>
 </instance>
-<instance part="R14" gate="G$1" x="187.96" y="99.06" smashed="yes" rot="R90">
-<attribute name="NAME" x="186.055" y="96.52" size="1.778" layer="95" rot="R90"/>
-<attribute name="VALUE" x="191.135" y="96.52" size="1.778" layer="96" rot="R90"/>
+<instance part="R14" gate="G$1" x="190.5" y="99.06" smashed="yes" rot="R90">
+<attribute name="NAME" x="188.595" y="96.52" size="1.778" layer="95" rot="R90"/>
+<attribute name="VALUE" x="193.675" y="96.52" size="1.778" layer="96" rot="R90"/>
 </instance>
-<instance part="SUPPLY61" gate="G$1" x="187.96" y="106.68" smashed="yes">
-<attribute name="VALUE" x="185.42" y="106.68" size="1.778" layer="96"/>
+<instance part="SUPPLY61" gate="G$1" x="190.5" y="106.68" smashed="yes">
+<attribute name="VALUE" x="187.96" y="106.68" size="1.778" layer="96"/>
 </instance>
-<instance part="SUPPLY63" gate="G$1" x="195.58" y="106.68" smashed="yes">
-<attribute name="VALUE" x="193.04" y="106.68" size="1.778" layer="96"/>
+<instance part="SUPPLY63" gate="G$1" x="198.12" y="106.68" smashed="yes">
+<attribute name="VALUE" x="195.58" y="106.68" size="1.778" layer="96"/>
 </instance>
 <instance part="C49" gate="G$1" x="363.22" y="93.98" smashed="yes" rot="MR0">
 <attribute name="NAME" x="361.95" y="94.615" size="1.778" layer="95" rot="MR0"/>
@@ -4852,6 +4853,10 @@ In this library the device names are the same as the pin names of the symbols, t
 <instance part="R46" gate="G$1" x="236.22" y="30.48" smashed="yes">
 <attribute name="NAME" x="233.68" y="32.385" size="1.778" layer="95"/>
 <attribute name="VALUE" x="233.68" y="27.305" size="1.778" layer="96"/>
+</instance>
+<instance part="R47" gate="G$1" x="182.88" y="101.6" smashed="yes" rot="R90">
+<attribute name="NAME" x="180.975" y="99.06" size="1.778" layer="95" rot="R90"/>
+<attribute name="VALUE" x="186.055" y="99.06" size="1.778" layer="96" rot="R90"/>
 </instance>
 </instances>
 <busses>
@@ -5676,13 +5681,13 @@ In this library the device names are the same as the pin names of the symbols, t
 </segment>
 <segment>
 <pinref part="IC4" gate="G$1" pin="RD10"/>
-<wire x1="175.26" y1="91.44" x2="187.96" y2="91.44" width="0.1524" layer="91"/>
-<label x="198.12" y="91.44" size="1.27" layer="95" xref="yes"/>
+<wire x1="175.26" y1="91.44" x2="190.5" y2="91.44" width="0.1524" layer="91"/>
+<label x="200.66" y="91.44" size="1.27" layer="95" xref="yes"/>
 <pinref part="R14" gate="G$1" pin="1"/>
-<wire x1="187.96" y1="91.44" x2="198.12" y2="91.44" width="0.1524" layer="91"/>
-<wire x1="187.96" y1="93.98" x2="187.96" y2="92.71" width="0.1524" layer="91"/>
-<wire x1="187.96" y1="92.71" x2="187.96" y2="91.44" width="0.1524" layer="91"/>
-<junction x="187.96" y="91.44"/>
+<wire x1="190.5" y1="91.44" x2="200.66" y2="91.44" width="0.1524" layer="91"/>
+<wire x1="190.5" y1="93.98" x2="190.5" y2="92.71" width="0.1524" layer="91"/>
+<wire x1="190.5" y1="92.71" x2="190.5" y2="91.44" width="0.1524" layer="91"/>
+<junction x="190.5" y="91.44"/>
 </segment>
 </net>
 <net name="I2C_SDA" class="0">
@@ -5693,12 +5698,12 @@ In this library the device names are the same as the pin names of the symbols, t
 </segment>
 <segment>
 <pinref part="IC4" gate="G$1" pin="RD9"/>
-<wire x1="175.26" y1="88.9" x2="195.58" y2="88.9" width="0.1524" layer="91"/>
-<label x="198.12" y="88.9" size="1.27" layer="95" xref="yes"/>
+<wire x1="175.26" y1="88.9" x2="198.12" y2="88.9" width="0.1524" layer="91"/>
+<label x="200.66" y="88.9" size="1.27" layer="95" xref="yes"/>
 <pinref part="R17" gate="G$1" pin="1"/>
-<wire x1="195.58" y1="88.9" x2="198.12" y2="88.9" width="0.1524" layer="91"/>
-<wire x1="195.58" y1="93.98" x2="195.58" y2="88.9" width="0.1524" layer="91"/>
-<junction x="195.58" y="88.9"/>
+<wire x1="198.12" y1="88.9" x2="200.66" y2="88.9" width="0.1524" layer="91"/>
+<wire x1="198.12" y1="93.98" x2="198.12" y2="88.9" width="0.1524" layer="91"/>
+<junction x="198.12" y="88.9"/>
 </segment>
 </net>
 <net name="N$4" class="0">
@@ -5717,10 +5722,9 @@ In this library the device names are the same as the pin names of the symbols, t
 <label x="259.08" y="71.12" size="1.27" layer="95" rot="R270" xref="yes"/>
 </segment>
 <segment>
-<pinref part="IC4" gate="G$1" pin="RD0"/>
-<label x="180.34" y="99.06" size="1.27" layer="95" rot="R90" xref="yes"/>
-<wire x1="175.26" y1="96.52" x2="180.34" y2="96.52" width="0.1524" layer="91"/>
-<wire x1="180.34" y1="96.52" x2="180.34" y2="99.06" width="0.1524" layer="91"/>
+<label x="182.88" y="109.22" size="1.27" layer="95" rot="R90" xref="yes"/>
+<wire x1="182.88" y1="106.68" x2="182.88" y2="109.22" width="0.1524" layer="91"/>
+<pinref part="R47" gate="G$1" pin="2"/>
 </segment>
 </net>
 <net name="DAC_L2P" class="0">
@@ -6572,6 +6576,13 @@ In this library the device names are the same as the pin names of the symbols, t
 <pinref part="FB7" gate="G$1" pin="1"/>
 <wire x1="243.84" y1="30.48" x2="241.3" y2="30.48" width="0.1524" layer="91"/>
 <pinref part="R46" gate="G$1" pin="2"/>
+</segment>
+</net>
+<net name="N$20" class="0">
+<segment>
+<pinref part="IC4" gate="G$1" pin="RD0"/>
+<pinref part="R47" gate="G$1" pin="1"/>
+<wire x1="175.26" y1="96.52" x2="182.88" y2="96.52" width="0.1524" layer="91"/>
 </segment>
 </net>
 </nets>
