@@ -176,13 +176,15 @@
 <board>
 <plain>
 <wire x1="0" y1="2" x2="0" y2="48" width="0.127" layer="20"/>
-<wire x1="2" y1="50" x2="58" y2="50" width="0.127" layer="20"/>
-<wire x1="60" y1="48" x2="60" y2="2" width="0.127" layer="20"/>
-<wire x1="58" y1="0" x2="2" y2="0" width="0.127" layer="20"/>
+<wire x1="2" y1="50" x2="60" y2="50" width="0.127" layer="20"/>
+<wire x1="62" y1="48" x2="62" y2="2" width="0.127" layer="20"/>
+<wire x1="60" y1="0" x2="2" y2="0" width="0.127" layer="20"/>
 <wire x1="0" y1="48" x2="2" y2="50" width="0.127" layer="20" curve="-90"/>
-<wire x1="58" y1="50" x2="60" y2="48" width="0.127" layer="20" curve="-90"/>
+<wire x1="60" y1="50" x2="62" y2="48" width="0.127" layer="20" curve="-90"/>
 <wire x1="2" y1="0" x2="0" y2="2" width="0.127" layer="20" curve="-90"/>
-<wire x1="60" y1="2" x2="58" y2="0" width="0.127" layer="20" curve="-90"/>
+<wire x1="62" y1="2" x2="60" y2="0" width="0.127" layer="20" curve="-90"/>
+<dimension x1="0" y1="50" x2="0" y2="0" x3="-2" y3="25" textsize="1.778" layer="47"/>
+<dimension x1="0" y1="0" x2="62" y2="0" x3="31" y3="-4" textsize="1.778" layer="47" dtype="horizontal"/>
 </plain>
 <libraries>
 <library name="my_connector">
@@ -391,23 +393,23 @@ design rules under a new name.</description>
 </autorouter>
 <elements>
 <element name="DR1" library="my_connector" package="HOLE_3.2_CON" value="HOLE-3.2-CON" x="3" y="47" smashed="yes"/>
-<element name="DR2" library="my_connector" package="HOLE_3.2_CON" value="HOLE-3.2-CON" x="57" y="3" smashed="yes"/>
+<element name="DR2" library="my_connector" package="HOLE_3.2_CON" value="HOLE-3.2-CON" x="59" y="3" smashed="yes"/>
 <element name="DR3" library="my_connector" package="HOLE_3.2_CON" value="HOLE-3.2-CON" x="3" y="3" smashed="yes"/>
-<element name="DR4" library="my_connector" package="HOLE_3.2_CON" value="HOLE-3.2-CON" x="57" y="47" smashed="yes"/>
+<element name="DR4" library="my_connector" package="HOLE_3.2_CON" value="HOLE-3.2-CON" x="59" y="47" smashed="yes"/>
 </elements>
 <signals>
 <signal name="GND">
 <polygon width="0.2032" layer="16">
 <vertex x="0" y="50"/>
 <vertex x="0" y="0"/>
-<vertex x="60" y="0"/>
-<vertex x="60" y="50"/>
+<vertex x="62" y="0"/>
+<vertex x="62" y="50"/>
 </polygon>
 <polygon width="0.2032" layer="1">
 <vertex x="0" y="50"/>
 <vertex x="0" y="0"/>
-<vertex x="60" y="0"/>
-<vertex x="60" y="50"/>
+<vertex x="62" y="0"/>
+<vertex x="62" y="50"/>
 </polygon>
 <via x="8" y="48" extent="1-16" drill="0.35"/>
 <via x="12" y="48" extent="1-16" drill="0.35"/>
@@ -741,6 +743,18 @@ design rules under a new name.</description>
 <via x="52" y="4" extent="1-16" drill="0.35"/>
 <via x="6" y="6" extent="1-16" drill="0.35"/>
 <via x="54" y="6" extent="1-16" drill="0.35"/>
+<via x="54" y="46" extent="1-16" drill="0.35"/>
+<via x="56" y="44" extent="1-16" drill="0.35"/>
+<via x="60" y="40" extent="1-16" drill="0.35"/>
+<via x="60" y="36" extent="1-16" drill="0.35"/>
+<via x="60" y="32" extent="1-16" drill="0.35"/>
+<via x="60" y="28" extent="1-16" drill="0.35"/>
+<via x="60" y="24" extent="1-16" drill="0.35"/>
+<via x="60" y="20" extent="1-16" drill="0.35"/>
+<via x="60" y="16" extent="1-16" drill="0.35"/>
+<via x="60" y="12" extent="1-16" drill="0.35"/>
+<via x="60" y="8" extent="1-16" drill="0.35"/>
+<via x="54" y="2" extent="1-16" drill="0.35"/>
 </signal>
 </signals>
 <mfgpreviewcolors>
