@@ -189,11 +189,10 @@
 <libraries>
 <library name="my_connector">
 <packages>
-<package name="HOLE_3.2_CON">
-<hole x="0" y="0" drill="3.2"/>
-<circle x="0" y="0" radius="2.8" width="0.127" layer="51"/>
-<circle x="0" y="0" radius="3" width="0" layer="29"/>
-<circle x="0" y="0" radius="3" width="0" layer="30"/>
+<package name="HOLE_3.2_CON2">
+<circle x="0" y="0" radius="3" width="0.127" layer="39"/>
+<circle x="0" y="0" radius="3" width="0.127" layer="40"/>
+<pad name="T" x="0" y="0" drill="3.2" diameter="5.4" thermals="no"/>
 </package>
 </packages>
 </library>
@@ -206,7 +205,7 @@
 <class number="0" name="default" width="0" drill="0">
 </class>
 </classes>
-<designrules name="SeeedStudio_2layer_DRU_20140221">
+<designrules name="SeeedStudio_2layer_DRU_20140221 *">
 <description language="de">&lt;b&gt;EAGLE Design Rules&lt;/b&gt;
 &lt;p&gt;
 Die Standard-Design-Rules sind so gewählt, dass sie für 
@@ -237,7 +236,7 @@ design rules under a new name.</description>
 <param name="mdSmdSmd" value="0mil"/>
 <param name="mdViaViaSameLayer" value="8mil"/>
 <param name="mnLayersViaInSmd" value="2"/>
-<param name="mdCopperDimension" value="0.3mm"/>
+<param name="mdCopperDimension" value="0.2mm"/>
 <param name="mdDrill" value="10mil"/>
 <param name="mdSmdStop" value="0mil"/>
 <param name="msWidth" value="6mil"/>
@@ -392,10 +391,10 @@ design rules under a new name.</description>
 </pass>
 </autorouter>
 <elements>
-<element name="DR1" library="my_connector" package="HOLE_3.2_CON" value="HOLE-3.2-CON" x="3" y="47" smashed="yes"/>
-<element name="DR2" library="my_connector" package="HOLE_3.2_CON" value="HOLE-3.2-CON" x="59" y="3" smashed="yes"/>
-<element name="DR3" library="my_connector" package="HOLE_3.2_CON" value="HOLE-3.2-CON" x="3" y="3" smashed="yes"/>
-<element name="DR4" library="my_connector" package="HOLE_3.2_CON" value="HOLE-3.2-CON" x="59" y="47" smashed="yes"/>
+<element name="DR1" library="my_connector" package="HOLE_3.2_CON2" value="HOLE-3.2C" x="3" y="47" smashed="yes"/>
+<element name="DR2" library="my_connector" package="HOLE_3.2_CON2" value="HOLE-3.2C" x="3" y="3" smashed="yes"/>
+<element name="DR3" library="my_connector" package="HOLE_3.2_CON2" value="HOLE-3.2C" x="59" y="47" smashed="yes"/>
+<element name="DR4" library="my_connector" package="HOLE_3.2_CON2" value="HOLE-3.2C" x="59" y="3" smashed="yes"/>
 </elements>
 <signals>
 <signal name="GND">
@@ -755,6 +754,10 @@ design rules under a new name.</description>
 <via x="60" y="12" extent="1-16" drill="0.35"/>
 <via x="60" y="8" extent="1-16" drill="0.35"/>
 <via x="54" y="2" extent="1-16" drill="0.35"/>
+<contactref element="DR2" pad="T"/>
+<contactref element="DR1" pad="T"/>
+<contactref element="DR3" pad="T"/>
+<contactref element="DR4" pad="T"/>
 </signal>
 </signals>
 <mfgpreviewcolors>
