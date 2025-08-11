@@ -812,20 +812,6 @@ grid 2.54 mm, diameter 7 mm</description>
 <wire x1="2.1" y1="-1.1" x2="2.1" y2="1.1" width="0.0508" layer="39"/>
 <wire x1="2.1" y1="1.1" x2="-2.1" y2="1.1" width="0.0508" layer="39"/>
 </package>
-<package name="0603">
-<wire x1="-0.6" y1="0.4" x2="0.6" y2="0.4" width="0.0508" layer="39"/>
-<wire x1="0.6" y1="0.4" x2="0.6" y2="-0.4" width="0.0508" layer="39"/>
-<wire x1="0.6" y1="-0.4" x2="-0.6" y2="-0.4" width="0.0508" layer="39"/>
-<wire x1="-0.6" y1="-0.4" x2="-0.6" y2="0.4" width="0.0508" layer="39"/>
-<smd name="1" x="-0.35" y="0" dx="0.3" dy="0.4" layer="1"/>
-<smd name="2" x="0.35" y="0" dx="0.3" dy="0.4" layer="1"/>
-<text x="-0.6" y="-1.3" size="0.8128" layer="25">&gt;NAME</text>
-<text x="-0.5" y="0.5" size="0.8128" layer="27">&gt;VALUE</text>
-<wire x1="0.6" y1="0.4" x2="-0.6" y2="0.4" width="0.0762" layer="21"/>
-<wire x1="-0.6" y1="0.4" x2="-0.6" y2="-0.4" width="0.0762" layer="21"/>
-<wire x1="-0.6" y1="-0.4" x2="0.6" y2="-0.4" width="0.0762" layer="21"/>
-<wire x1="0.6" y1="-0.4" x2="0.6" y2="0.4" width="0.0762" layer="21"/>
-</package>
 <package name="C025">
 <description>&lt;b&gt;CAPACITOR&lt;/b&gt;&lt;p&gt;
 grid 2.5 mm, outline 2.5 x 5 mm</description>
@@ -1364,16 +1350,72 @@ grid 2.54 mm, diameter 8 mm</description>
 <text x="-2" y="-5" size="0.8128" layer="27">&gt;VALUE</text>
 </package>
 <package name="SKRPACE010">
-<smd name="1" x="-2.075" y="1.075" dx="1.05" dy="0.65" layer="1"/>
-<smd name="2" x="2.075" y="1.075" dx="1.05" dy="0.65" layer="1"/>
-<smd name="4" x="2.075" y="-1.075" dx="1.05" dy="0.65" layer="1"/>
-<smd name="3" x="-2.075" y="-1.075" dx="1.05" dy="0.65" layer="1"/>
+<smd name="1" x="-2.24" y="1.075" dx="1.4" dy="0.65" layer="1"/>
+<smd name="2" x="2.25" y="1.075" dx="1.4" dy="0.65" layer="1"/>
+<smd name="4" x="2.25" y="-1.075" dx="1.4" dy="0.65" layer="1"/>
+<smd name="3" x="-2.25" y="-1.075" dx="1.4" dy="0.65" layer="1"/>
 <wire x1="-2.1" y1="1.6" x2="-2.1" y2="-1.6" width="0.127" layer="21"/>
 <wire x1="-2.1" y1="-1.6" x2="2.1" y2="-1.6" width="0.127" layer="21"/>
 <wire x1="2.1" y1="-1.6" x2="2.1" y2="1.6" width="0.127" layer="21"/>
 <wire x1="2.1" y1="1.6" x2="-2.1" y2="1.6" width="0.127" layer="21"/>
 <text x="-1.6" y="2" size="0.8128" layer="25">&gt;NAME</text>
 <text x="-1.6" y="-2.8" size="0.8128" layer="27">&gt;VALUE</text>
+</package>
+<package name="0603">
+<wire x1="-0.6" y1="0.4" x2="0.6" y2="0.4" width="0.0508" layer="39"/>
+<wire x1="0.6" y1="0.4" x2="0.6" y2="-0.4" width="0.0508" layer="39"/>
+<wire x1="0.6" y1="-0.4" x2="-0.6" y2="-0.4" width="0.0508" layer="39"/>
+<wire x1="-0.6" y1="-0.4" x2="-0.6" y2="0.4" width="0.0508" layer="39"/>
+<smd name="1" x="-0.35" y="0" dx="0.3" dy="0.4" layer="1" roundness="50"/>
+<smd name="2" x="0.35" y="0" dx="0.3" dy="0.4" layer="1" roundness="50"/>
+<text x="-0.6" y="-1.3" size="0.8128" layer="25">&gt;NAME</text>
+<text x="-0.5" y="0.5" size="0.8128" layer="27">&gt;VALUE</text>
+<wire x1="0.6" y1="0.4" x2="-0.6" y2="0.4" width="0.0762" layer="51"/>
+<wire x1="-0.6" y1="0.4" x2="-0.6" y2="-0.4" width="0.0762" layer="51"/>
+<wire x1="-0.6" y1="-0.4" x2="0.6" y2="-0.4" width="0.0762" layer="51"/>
+<wire x1="0.6" y1="-0.4" x2="0.6" y2="0.4" width="0.0762" layer="51"/>
+</package>
+<package name="C050-10W">
+<description>&lt;b&gt;CAPACITOR&lt;/b&gt;&lt;p&gt;
+grid 5 mm, outline 3 x 7.5 mm</description>
+<pad name="1" x="-2.54" y="0" drill="1"/>
+<pad name="2" x="2.54" y="0" drill="1"/>
+<text x="-3.5" y="-3.5" size="0.8128" layer="27" ratio="10">&gt;VALUE</text>
+<wire x1="-3.75" y1="2" x2="-3.75" y2="-2" width="0.127" layer="21"/>
+<wire x1="3.75" y1="2" x2="3.75" y2="-2" width="0.127" layer="21"/>
+<wire x1="-3.25" y1="2.5" x2="3.25" y2="2.5" width="0.127" layer="21"/>
+<wire x1="-3.25" y1="-2.5" x2="3.25" y2="-2.5" width="0.127" layer="21"/>
+<wire x1="-3.75" y1="2" x2="-3.25" y2="2.5" width="0.127" layer="21" curve="-90"/>
+<wire x1="3.25" y1="2.5" x2="3.75" y2="2" width="0.127" layer="21" curve="-90"/>
+<wire x1="3.75" y1="-2" x2="3.25" y2="-2.5" width="0.127" layer="21" curve="-90"/>
+<wire x1="-3.25" y1="-2.5" x2="-3.75" y2="-2" width="0.127" layer="21" curve="-90"/>
+<wire x1="-4" y1="2.75" x2="-4" y2="-2.75" width="0.0508" layer="39"/>
+<wire x1="-4" y1="-2.75" x2="4" y2="-2.75" width="0.0508" layer="39"/>
+<wire x1="4" y1="-2.75" x2="4" y2="2.75" width="0.0508" layer="39"/>
+<wire x1="4" y1="2.75" x2="-4" y2="2.75" width="0.0508" layer="39"/>
+<smd name="3" x="-1.5" y="0" dx="1.4" dy="2" layer="1"/>
+<smd name="4" x="1.5" y="0" dx="1.4" dy="2" layer="1"/>
+<pad name="5" x="-6.35" y="0" drill="1"/>
+</package>
+<package name="E10-22">
+<description>&lt;b&gt;ELECTROLYTIC CAPACITOR&lt;/b&gt;&lt;p&gt;
+grid 5.08 mm, diameter 13 mm</description>
+<wire x1="-1.778" y1="0" x2="-0.889" y2="0" width="0.1524" layer="21"/>
+<wire x1="-0.889" y1="0" x2="-0.889" y2="-1.27" width="0.1524" layer="21"/>
+<wire x1="-0.889" y1="-1.27" x2="-0.254" y2="-1.27" width="0.1524" layer="21"/>
+<wire x1="-0.254" y1="-1.27" x2="-0.254" y2="1.27" width="0.1524" layer="21"/>
+<wire x1="-0.254" y1="1.27" x2="-0.889" y2="1.27" width="0.1524" layer="21"/>
+<wire x1="-0.889" y1="1.27" x2="-0.889" y2="0" width="0.1524" layer="21"/>
+<wire x1="0.635" y1="0" x2="1.778" y2="0" width="0.1524" layer="21"/>
+<wire x1="-9.525" y1="0" x2="-8.255" y2="0" width="0.1524" layer="21"/>
+<wire x1="-8.89" y1="-0.635" x2="-8.89" y2="0.635" width="0.1524" layer="21"/>
+<circle x="0" y="0" radius="11.5" width="0.1524" layer="21"/>
+<pad name="+" x="-5" y="0" drill="2" diameter="3.6"/>
+<pad name="-" x="5" y="0" drill="2" diameter="3.6"/>
+<text x="-1.27" y="1.905" size="0.8128" layer="25" ratio="10">&gt;NAME</text>
+<text x="-1.27" y="-3.175" size="0.8128" layer="27" ratio="10">&gt;VALUE</text>
+<rectangle x1="0.254" y1="-1.27" x2="0.889" y2="1.27" layer="21"/>
+<circle x="0" y="0" radius="11" width="0.0508" layer="39"/>
 </package>
 </packages>
 <symbols>
@@ -1768,6 +1810,15 @@ grid 2.54 mm, diameter 8 mm</description>
 <technology name=""/>
 </technologies>
 </device>
+<device name="-5W10" package="C050-10W">
+<connects>
+<connect gate="G$1" pin="1" pad="1 3 5"/>
+<connect gate="G$1" pin="2" pad="2 4" route="any"/>
+</connects>
+<technologies>
+<technology name=""/>
+</technologies>
+</device>
 </devices>
 </deviceset>
 <deviceset name="R" prefix="R" uservalue="yes">
@@ -1947,6 +1998,15 @@ grid 2.54 mm, diameter 8 mm</description>
 </technologies>
 </device>
 <device name="-1608W" package="1608-W">
+<connects>
+<connect gate="G$1" pin="1" pad="1"/>
+<connect gate="G$1" pin="2" pad="2"/>
+</connects>
+<technologies>
+<technology name=""/>
+</technologies>
+</device>
+<device name="-0603" package="0603">
 <connects>
 <connect gate="G$1" pin="1" pad="1"/>
 <connect gate="G$1" pin="2" pad="2"/>
@@ -2250,6 +2310,15 @@ grid 2.54 mm, diameter 8 mm</description>
 <technology name=""/>
 </technologies>
 </device>
+<device name="E10-22" package="E10-22">
+<connects>
+<connect gate="G$1" pin="1" pad="+"/>
+<connect gate="G$1" pin="2" pad="-"/>
+</connects>
+<technologies>
+<technology name=""/>
+</technologies>
+</device>
 </devices>
 </deviceset>
 <deviceset name="ZENER" prefix="D" uservalue="yes">
@@ -2458,38 +2527,38 @@ Source: http://www.analog.com/UploadedFiles/Data_Sheets/346131962AD8067_a.pdf</d
 	  Source: http://www.ftdichip.com/Documents/DataSheets/DS_FT232R_v104.pdf</description>
 <text x="3" y="-4" size="0.8128" layer="27">&gt;VALUE</text>
 <text x="3" y="3" size="0.8128" layer="25">&gt;NAME</text>
-<smd name="1" x="-1.75" y="-3.1" dx="0.31" dy="2" layer="1"/>
-<smd name="2" x="-1.25" y="-3.1" dx="0.31" dy="2" layer="1"/>
-<smd name="3" x="-0.75" y="-3.1" dx="0.31" dy="2" layer="1"/>
-<smd name="4" x="-0.25" y="-3.1" dx="0.31" dy="2" layer="1"/>
-<smd name="5" x="0.25" y="-3.1" dx="0.31" dy="2" layer="1"/>
-<smd name="6" x="0.75" y="-3.1" dx="0.31" dy="2" layer="1"/>
-<smd name="7" x="1.25" y="-3.1" dx="0.31" dy="2" layer="1"/>
-<smd name="8" x="1.75" y="-3.1" dx="0.31" dy="2" layer="1"/>
-<smd name="9" x="3.1" y="-1.75" dx="0.31" dy="2" layer="1" rot="R90"/>
-<smd name="10" x="3.1" y="-1.25" dx="0.31" dy="2" layer="1" rot="R90"/>
-<smd name="11" x="3.1" y="-0.75" dx="0.31" dy="2" layer="1" rot="R90"/>
-<smd name="12" x="3.1" y="-0.25" dx="0.31" dy="2" layer="1" rot="R90"/>
-<smd name="13" x="3.1" y="0.25" dx="0.31" dy="2" layer="1" rot="R90"/>
-<smd name="14" x="3.1" y="0.75" dx="0.31" dy="2" layer="1" rot="R90"/>
-<smd name="15" x="3.1" y="1.25" dx="0.31" dy="2" layer="1" rot="R90"/>
-<smd name="16" x="3.1" y="1.75" dx="0.31" dy="2" layer="1" rot="R90"/>
-<smd name="24" x="-1.75" y="3.1" dx="0.31" dy="2" layer="1"/>
-<smd name="23" x="-1.25" y="3.1" dx="0.31" dy="2" layer="1"/>
-<smd name="22" x="-0.75" y="3.1" dx="0.31" dy="2" layer="1"/>
-<smd name="21" x="-0.25" y="3.1" dx="0.31" dy="2" layer="1"/>
-<smd name="20" x="0.25" y="3.1" dx="0.31" dy="2" layer="1"/>
-<smd name="19" x="0.75" y="3.1" dx="0.31" dy="2" layer="1"/>
-<smd name="18" x="1.25" y="3.1" dx="0.31" dy="2" layer="1"/>
-<smd name="17" x="1.75" y="3.1" dx="0.31" dy="2" layer="1"/>
-<smd name="32" x="-3.1" y="-1.75" dx="0.31" dy="2" layer="1" rot="R90"/>
-<smd name="31" x="-3.1" y="-1.25" dx="0.31" dy="2" layer="1" rot="R90"/>
-<smd name="30" x="-3.1" y="-0.75" dx="0.31" dy="2" layer="1" rot="R90"/>
-<smd name="29" x="-3.1" y="-0.25" dx="0.31" dy="2" layer="1" rot="R90"/>
-<smd name="28" x="-3.1" y="0.25" dx="0.31" dy="2" layer="1" rot="R90"/>
-<smd name="27" x="-3.1" y="0.75" dx="0.31" dy="2" layer="1" rot="R90"/>
-<smd name="26" x="-3.1" y="1.25" dx="0.31" dy="2" layer="1" rot="R90"/>
-<smd name="25" x="-3.1" y="1.75" dx="0.31" dy="2" layer="1" rot="R90"/>
+<smd name="1" x="-1.75" y="-3" dx="0.31" dy="1.8" layer="1"/>
+<smd name="2" x="-1.25" y="-3" dx="0.31" dy="1.8" layer="1"/>
+<smd name="3" x="-0.75" y="-3" dx="0.31" dy="1.8" layer="1"/>
+<smd name="4" x="-0.25" y="-3" dx="0.31" dy="1.8" layer="1"/>
+<smd name="5" x="0.25" y="-3" dx="0.31" dy="1.8" layer="1"/>
+<smd name="6" x="0.75" y="-3" dx="0.31" dy="1.8" layer="1"/>
+<smd name="7" x="1.25" y="-3" dx="0.31" dy="1.8" layer="1"/>
+<smd name="8" x="1.75" y="-3" dx="0.31" dy="1.8" layer="1"/>
+<smd name="9" x="3" y="-1.75" dx="0.31" dy="1.8" layer="1" rot="R90"/>
+<smd name="10" x="3" y="-1.25" dx="0.31" dy="1.8" layer="1" rot="R90"/>
+<smd name="11" x="3" y="-0.75" dx="0.31" dy="1.8" layer="1" rot="R90"/>
+<smd name="12" x="3" y="-0.25" dx="0.31" dy="1.8" layer="1" rot="R90"/>
+<smd name="13" x="3" y="0.25" dx="0.31" dy="1.8" layer="1" rot="R90"/>
+<smd name="14" x="3" y="0.75" dx="0.31" dy="1.8" layer="1" rot="R90"/>
+<smd name="15" x="3" y="1.25" dx="0.31" dy="1.8" layer="1" rot="R90"/>
+<smd name="16" x="3" y="1.75" dx="0.31" dy="1.8" layer="1" rot="R90"/>
+<smd name="24" x="-1.75" y="3" dx="0.31" dy="1.8" layer="1"/>
+<smd name="23" x="-1.25" y="3" dx="0.31" dy="1.8" layer="1"/>
+<smd name="22" x="-0.75" y="3" dx="0.31" dy="1.8" layer="1"/>
+<smd name="21" x="-0.25" y="3" dx="0.31" dy="1.8" layer="1"/>
+<smd name="20" x="0.25" y="3" dx="0.31" dy="1.8" layer="1"/>
+<smd name="19" x="0.75" y="3" dx="0.31" dy="1.8" layer="1"/>
+<smd name="18" x="1.25" y="3" dx="0.31" dy="1.8" layer="1"/>
+<smd name="17" x="1.75" y="3" dx="0.31" dy="1.8" layer="1"/>
+<smd name="32" x="-3" y="-1.75" dx="0.31" dy="1.8" layer="1" rot="R90"/>
+<smd name="31" x="-3" y="-1.25" dx="0.31" dy="1.8" layer="1" rot="R90"/>
+<smd name="30" x="-3" y="-0.75" dx="0.31" dy="1.8" layer="1" rot="R90"/>
+<smd name="29" x="-3" y="-0.25" dx="0.31" dy="1.8" layer="1" rot="R90"/>
+<smd name="28" x="-3" y="0.25" dx="0.31" dy="1.8" layer="1" rot="R90"/>
+<smd name="27" x="-3" y="0.75" dx="0.31" dy="1.8" layer="1" rot="R90"/>
+<smd name="26" x="-3" y="1.25" dx="0.31" dy="1.8" layer="1" rot="R90"/>
+<smd name="25" x="-3" y="1.75" dx="0.31" dy="1.8" layer="1" rot="R90"/>
 <wire x1="-2.5" y1="2.5" x2="-2.5" y2="-2.5" width="0.127" layer="51"/>
 <wire x1="-2.5" y1="-2.5" x2="2.5" y2="-2.5" width="0.127" layer="51"/>
 <wire x1="2.5" y1="-2.5" x2="2.5" y2="2.5" width="0.127" layer="51"/>
@@ -2503,26 +2572,26 @@ Source: http://www.analog.com/UploadedFiles/Data_Sheets/346131962AD8067_a.pdf</d
 <wire x1="2.5" y1="2.25" x2="2.5" y2="2.5" width="0.127" layer="21"/>
 <wire x1="2.5" y1="2.5" x2="2.25" y2="2.5" width="0.127" layer="21"/>
 <pad name="HT" x="0" y="0" drill="2" diameter="3.2" shape="square" thermals="no"/>
-<wire x1="-2.5" y1="4.5" x2="-2.5" y2="2.5" width="0.0508" layer="39"/>
-<wire x1="-2.5" y1="2.5" x2="-4.5" y2="2.5" width="0.0508" layer="39"/>
-<wire x1="-4.5" y1="2.5" x2="-4.5" y2="-2.5" width="0.0508" layer="39"/>
-<wire x1="-4.5" y1="-2.5" x2="-2.5" y2="-2.5" width="0.0508" layer="39"/>
-<wire x1="-2.5" y1="-2.5" x2="-2.5" y2="-4.5" width="0.0508" layer="39"/>
-<wire x1="-2.5" y1="-4.5" x2="2.5" y2="-4.5" width="0.0508" layer="39"/>
-<wire x1="2.5" y1="-4.5" x2="2.5" y2="-2.5" width="0.0508" layer="39"/>
-<wire x1="2.5" y1="-2.5" x2="4.5" y2="-2.5" width="0.0508" layer="39"/>
-<wire x1="4.5" y1="-2.5" x2="4.5" y2="2.5" width="0.0508" layer="39"/>
-<wire x1="4.5" y1="2.5" x2="2.5" y2="2.5" width="0.0508" layer="39"/>
-<wire x1="2.5" y1="2.5" x2="2.5" y2="4.5" width="0.0508" layer="39"/>
-<wire x1="2.5" y1="4.5" x2="-2.5" y2="4.5" width="0.0508" layer="39"/>
+<wire x1="-2.5" y1="4.25" x2="-2.5" y2="2.5" width="0.0508" layer="39"/>
+<wire x1="-2.5" y1="2.5" x2="-4.25" y2="2.5" width="0.0508" layer="39"/>
+<wire x1="-4.25" y1="2.5" x2="-4.25" y2="-2.5" width="0.0508" layer="39"/>
+<wire x1="-4.25" y1="-2.5" x2="-2.5" y2="-2.5" width="0.0508" layer="39"/>
+<wire x1="-2.5" y1="-2.5" x2="-2.5" y2="-4.25" width="0.0508" layer="39"/>
+<wire x1="-2.5" y1="-4.25" x2="2.5" y2="-4.25" width="0.0508" layer="39"/>
+<wire x1="2.5" y1="-4.25" x2="2.5" y2="-2.5" width="0.0508" layer="39"/>
+<wire x1="2.5" y1="-2.5" x2="4.25" y2="-2.5" width="0.0508" layer="39"/>
+<wire x1="4.25" y1="-2.5" x2="4.25" y2="2.5" width="0.0508" layer="39"/>
+<wire x1="4.25" y1="2.5" x2="2.5" y2="2.5" width="0.0508" layer="39"/>
+<wire x1="2.5" y1="2.5" x2="2.5" y2="4.25" width="0.0508" layer="39"/>
+<wire x1="2.5" y1="4.25" x2="-2.5" y2="4.25" width="0.0508" layer="39"/>
 <polygon width="0.2032" layer="1">
 <vertex x="1.75" y="-1.75"/>
 <vertex x="-1.75" y="-1.75"/>
 <vertex x="-1.75" y="1.75"/>
 <vertex x="1.75" y="1.75"/>
 </polygon>
-<wire x1="-2.25" y1="-3" x2="-2.25" y2="-4.5" width="0.127" layer="21"/>
-<wire x1="-2.25" y1="-4.5" x2="-2" y2="-4.5" width="0.127" layer="21"/>
+<wire x1="-2.25" y1="-3" x2="-2.25" y2="-4.25" width="0.127" layer="21"/>
+<wire x1="-2.25" y1="-4.25" x2="-2" y2="-4.25" width="0.127" layer="21"/>
 </package>
 <package name="SOT23-6">
 <description>&lt;b&gt;5-Lead Small Outline Transistor&lt;/b&gt; Package SOT-23&lt;p&gt;
