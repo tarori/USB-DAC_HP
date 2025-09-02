@@ -8,34 +8,34 @@
 </settings>
 <grid distance="0.05" unitdist="inch" unit="inch" style="lines" multiple="2" display="yes" altdistance="0.01" altunitdist="inch" altunit="inch"/>
 <layers>
-<layer number="1" name="Top" color="4" fill="1" visible="yes" active="no"/>
-<layer number="2" name="Route2" color="16" fill="1" visible="yes" active="no"/>
-<layer number="3" name="Route3" color="17" fill="1" visible="yes" active="no"/>
-<layer number="4" name="Route4" color="18" fill="1" visible="yes" active="no"/>
-<layer number="5" name="Route5" color="19" fill="1" visible="yes" active="no"/>
-<layer number="6" name="Route6" color="25" fill="1" visible="yes" active="no"/>
-<layer number="7" name="Route7" color="26" fill="1" visible="yes" active="no"/>
-<layer number="8" name="Route8" color="27" fill="1" visible="yes" active="no"/>
-<layer number="9" name="Route9" color="28" fill="1" visible="yes" active="no"/>
-<layer number="10" name="Route10" color="29" fill="1" visible="yes" active="no"/>
-<layer number="11" name="Route11" color="30" fill="1" visible="yes" active="no"/>
-<layer number="12" name="Route12" color="20" fill="1" visible="yes" active="no"/>
-<layer number="13" name="Route13" color="21" fill="1" visible="yes" active="no"/>
-<layer number="14" name="Route14" color="22" fill="1" visible="yes" active="no"/>
-<layer number="15" name="Route15" color="23" fill="1" visible="yes" active="no"/>
-<layer number="16" name="Bottom" color="1" fill="1" visible="yes" active="no"/>
-<layer number="17" name="Pads" color="2" fill="1" visible="yes" active="no"/>
-<layer number="18" name="Vias" color="2" fill="1" visible="yes" active="no"/>
-<layer number="19" name="Unrouted" color="6" fill="1" visible="yes" active="no"/>
-<layer number="20" name="Dimension" color="24" fill="1" visible="yes" active="no"/>
-<layer number="21" name="tPlace" color="7" fill="1" visible="yes" active="no"/>
-<layer number="22" name="bPlace" color="7" fill="1" visible="yes" active="no"/>
-<layer number="23" name="tOrigins" color="15" fill="1" visible="yes" active="no"/>
-<layer number="24" name="bOrigins" color="15" fill="1" visible="yes" active="no"/>
-<layer number="25" name="tNames" color="7" fill="1" visible="yes" active="no"/>
-<layer number="26" name="bNames" color="7" fill="1" visible="yes" active="no"/>
-<layer number="27" name="tValues" color="7" fill="1" visible="yes" active="no"/>
-<layer number="28" name="bValues" color="7" fill="1" visible="yes" active="no"/>
+<layer number="1" name="Top" color="4" fill="1" visible="no" active="no"/>
+<layer number="2" name="Route2" color="16" fill="1" visible="no" active="no"/>
+<layer number="3" name="Route3" color="17" fill="1" visible="no" active="no"/>
+<layer number="4" name="Route4" color="18" fill="1" visible="no" active="no"/>
+<layer number="5" name="Route5" color="19" fill="1" visible="no" active="no"/>
+<layer number="6" name="Route6" color="25" fill="1" visible="no" active="no"/>
+<layer number="7" name="Route7" color="26" fill="1" visible="no" active="no"/>
+<layer number="8" name="Route8" color="27" fill="1" visible="no" active="no"/>
+<layer number="9" name="Route9" color="28" fill="1" visible="no" active="no"/>
+<layer number="10" name="Route10" color="29" fill="1" visible="no" active="no"/>
+<layer number="11" name="Route11" color="30" fill="1" visible="no" active="no"/>
+<layer number="12" name="Route12" color="20" fill="1" visible="no" active="no"/>
+<layer number="13" name="Route13" color="21" fill="1" visible="no" active="no"/>
+<layer number="14" name="Route14" color="22" fill="1" visible="no" active="no"/>
+<layer number="15" name="Route15" color="23" fill="1" visible="no" active="no"/>
+<layer number="16" name="Bottom" color="1" fill="1" visible="no" active="no"/>
+<layer number="17" name="Pads" color="2" fill="1" visible="no" active="no"/>
+<layer number="18" name="Vias" color="2" fill="1" visible="no" active="no"/>
+<layer number="19" name="Unrouted" color="6" fill="1" visible="no" active="no"/>
+<layer number="20" name="Dimension" color="24" fill="1" visible="no" active="no"/>
+<layer number="21" name="tPlace" color="7" fill="1" visible="no" active="no"/>
+<layer number="22" name="bPlace" color="7" fill="1" visible="no" active="no"/>
+<layer number="23" name="tOrigins" color="15" fill="1" visible="no" active="no"/>
+<layer number="24" name="bOrigins" color="15" fill="1" visible="no" active="no"/>
+<layer number="25" name="tNames" color="7" fill="1" visible="no" active="no"/>
+<layer number="26" name="bNames" color="7" fill="1" visible="no" active="no"/>
+<layer number="27" name="tValues" color="7" fill="1" visible="no" active="no"/>
+<layer number="28" name="bValues" color="7" fill="1" visible="no" active="no"/>
 <layer number="29" name="tStop" color="7" fill="3" visible="no" active="no"/>
 <layer number="30" name="bStop" color="7" fill="6" visible="no" active="no"/>
 <layer number="31" name="tCream" color="7" fill="4" visible="no" active="no"/>
@@ -44,8 +44,8 @@
 <layer number="34" name="bFinish" color="6" fill="6" visible="no" active="no"/>
 <layer number="35" name="tGlue" color="7" fill="4" visible="no" active="no"/>
 <layer number="36" name="bGlue" color="7" fill="5" visible="no" active="no"/>
-<layer number="37" name="tTest" color="7" fill="1" visible="yes" active="no"/>
-<layer number="38" name="bTest" color="7" fill="1" visible="yes" active="no"/>
+<layer number="37" name="tTest" color="7" fill="1" visible="no" active="no"/>
+<layer number="38" name="bTest" color="7" fill="1" visible="no" active="no"/>
 <layer number="39" name="tKeepout" color="4" fill="11" visible="no" active="no"/>
 <layer number="40" name="bKeepout" color="1" fill="11" visible="no" active="no"/>
 <layer number="41" name="tRestrict" color="4" fill="10" visible="no" active="no"/>
@@ -53,19 +53,19 @@
 <layer number="43" name="vRestrict" color="2" fill="10" visible="no" active="no"/>
 <layer number="44" name="Drills" color="7" fill="1" visible="no" active="no"/>
 <layer number="45" name="Holes" color="7" fill="1" visible="no" active="no"/>
-<layer number="46" name="Milling" color="3" fill="1" visible="yes" active="no"/>
-<layer number="47" name="Measures" color="7" fill="1" visible="yes" active="no"/>
-<layer number="48" name="Document" color="7" fill="1" visible="yes" active="no"/>
-<layer number="49" name="Reference" color="7" fill="1" visible="yes" active="no"/>
-<layer number="50" name="dxf" color="7" fill="1" visible="yes" active="no"/>
-<layer number="51" name="tDocu" color="7" fill="1" visible="yes" active="no"/>
-<layer number="52" name="bDocu" color="7" fill="1" visible="yes" active="no"/>
-<layer number="53" name="tGND_GNDA" color="7" fill="1" visible="yes" active="no"/>
-<layer number="54" name="bGND_GNDA" color="7" fill="1" visible="yes" active="no"/>
-<layer number="56" name="wert" color="7" fill="1" visible="yes" active="no"/>
-<layer number="57" name="tCAD" color="7" fill="1" visible="yes" active="no"/>
-<layer number="59" name="tCarbon" color="7" fill="1" visible="yes" active="no"/>
-<layer number="60" name="bCarbon" color="7" fill="1" visible="yes" active="no"/>
+<layer number="46" name="Milling" color="3" fill="1" visible="no" active="no"/>
+<layer number="47" name="Measures" color="7" fill="1" visible="no" active="no"/>
+<layer number="48" name="Document" color="7" fill="1" visible="no" active="no"/>
+<layer number="49" name="Reference" color="7" fill="1" visible="no" active="no"/>
+<layer number="50" name="dxf" color="7" fill="1" visible="no" active="no"/>
+<layer number="51" name="tDocu" color="7" fill="1" visible="no" active="no"/>
+<layer number="52" name="bDocu" color="7" fill="1" visible="no" active="no"/>
+<layer number="53" name="tGND_GNDA" color="7" fill="1" visible="no" active="no"/>
+<layer number="54" name="bGND_GNDA" color="7" fill="1" visible="no" active="no"/>
+<layer number="56" name="wert" color="7" fill="1" visible="no" active="no"/>
+<layer number="57" name="tCAD" color="7" fill="1" visible="no" active="no"/>
+<layer number="59" name="tCarbon" color="7" fill="1" visible="no" active="no"/>
+<layer number="60" name="bCarbon" color="7" fill="1" visible="no" active="no"/>
 <layer number="88" name="SimResults" color="9" fill="1" visible="yes" active="yes"/>
 <layer number="89" name="SimProbes" color="9" fill="1" visible="yes" active="yes"/>
 <layer number="90" name="Modules" color="5" fill="1" visible="yes" active="yes"/>
@@ -2776,7 +2776,7 @@ www.fma.fujitsu.com/pdf/e713717.pdf</description>
 <smd name="62" x="-4.9" y="-2.75" dx="1.6" dy="0.25" layer="1"/>
 <text x="-3.5" y="6" size="0.8128" layer="25">&gt;NAME</text>
 <text x="-3.5" y="-7" size="0.8128" layer="27">&gt;VALUE</text>
-<pad name="HT" x="0" y="0" drill="2" diameter="3.6" shape="square" thermals="no"/>
+<pad name="HT" x="0" y="0" drill="2.4" diameter="3.6" shape="square" thermals="no"/>
 <wire x1="-4.5" y1="4.5" x2="-4.5" y2="-4.5" width="0.127" layer="21"/>
 <wire x1="-4.5" y1="-4.5" x2="4.5" y2="-4.5" width="0.127" layer="21"/>
 <wire x1="4.5" y1="4.5" x2="-4.5" y2="4.5" width="0.127" layer="21"/>
@@ -3039,7 +3039,7 @@ www.fma.fujitsu.com/pdf/e713717.pdf</description>
 <smd name="62" x="-6" y="-2.75" dx="1.6" dy="0.305" layer="1"/>
 <text x="-3.5" y="7.5" size="0.8128" layer="25">&gt;NAME</text>
 <text x="-3.5" y="-8" size="0.8128" layer="27">&gt;VALUE</text>
-<pad name="HT" x="0" y="0" drill="2" diameter="3.6" shape="square" thermals="no"/>
+<pad name="HT" x="0" y="0" drill="2.4" diameter="3.6" shape="square" thermals="no"/>
 <wire x1="-5" y1="5" x2="-5" y2="-4.5" width="0.127" layer="21"/>
 <wire x1="-4.5" y1="-5" x2="5" y2="-5" width="0.127" layer="21"/>
 <wire x1="5" y1="5" x2="-5" y2="5" width="0.127" layer="21"/>
@@ -3507,16 +3507,16 @@ Source: http://www.rohm.com/products/databook/motor/pdf/bd623x_series-e.pdf</des
 <text x="-2.54" y="2.54" size="1.778" layer="95">&gt;VALUE</text>
 </symbol>
 <symbol name="AK1110">
-<pin name="VOUT_LDO2" x="-20.32" y="7.62" length="middle" direction="out"/>
-<pin name="VIN_LDO2" x="-20.32" y="5.08" length="middle" direction="in"/>
+<pin name="VOUT2" x="-20.32" y="7.62" length="middle" direction="out"/>
+<pin name="VIN2" x="-20.32" y="5.08" length="middle" direction="in"/>
 <pin name="EN" x="-20.32" y="2.54" length="middle" direction="in"/>
-<pin name="VIN_LDO1" x="-20.32" y="0" length="middle" direction="in"/>
-<pin name="VOUT_LDO1" x="-20.32" y="-2.54" length="middle" direction="out"/>
-<pin name="GND_LDO1" x="20.32" y="-2.54" length="middle" direction="in" rot="R180"/>
-<pin name="NP_LDO1" x="20.32" y="0" length="middle" direction="pas" rot="R180"/>
+<pin name="VIN1" x="-20.32" y="0" length="middle" direction="in"/>
+<pin name="VOUT1" x="-20.32" y="-2.54" length="middle" direction="out"/>
+<pin name="GND1" x="20.32" y="-2.54" length="middle" direction="in" rot="R180"/>
+<pin name="NP1" x="20.32" y="0" length="middle" direction="pas" rot="R180"/>
 <pin name="GND_REG" x="20.32" y="2.54" length="middle" direction="in" rot="R180"/>
-<pin name="NP_LDO2" x="20.32" y="5.08" length="middle" direction="pas" rot="R180"/>
-<pin name="GND_LDO2" x="20.32" y="7.62" length="middle" direction="in" rot="R180"/>
+<pin name="NP2" x="20.32" y="5.08" length="middle" direction="pas" rot="R180"/>
+<pin name="GND2" x="20.32" y="7.62" length="middle" direction="in" rot="R180"/>
 <pin name="HT" x="-20.32" y="-5.08" length="middle" direction="pas"/>
 <wire x1="15.24" y1="10.16" x2="-15.24" y2="10.16" width="0.254" layer="94"/>
 <wire x1="-15.24" y1="10.16" x2="-15.24" y2="-7.62" width="0.254" layer="94"/>
@@ -3524,6 +3524,8 @@ Source: http://www.rohm.com/products/databook/motor/pdf/bd623x_series-e.pdf</des
 <wire x1="15.24" y1="-7.62" x2="15.24" y2="10.16" width="0.254" layer="94"/>
 <text x="-15.24" y="10.16" size="1.778" layer="95">&gt;NAME</text>
 <text x="0" y="10.16" size="1.778" layer="96">&gt;VALUE</text>
+<text x="-5.08" y="7.62" size="1.778" layer="94" align="center-left">LN</text>
+<text x="-5.08" y="-2.54" size="1.778" layer="94" align="center-left">HC</text>
 </symbol>
 <symbol name="OPAMP-DIFF">
 <wire x1="-5.08" y1="5.08" x2="-5.08" y2="-5.08" width="0.4064" layer="94"/>
@@ -4043,16 +4045,16 @@ Source: http://www.rohm.com/products/databook/motor/pdf/bd623x_series-e.pdf</des
 <device name="" package="PLP10">
 <connects>
 <connect gate="G$1" pin="EN" pad="3"/>
-<connect gate="G$1" pin="GND_LDO1" pad="6"/>
-<connect gate="G$1" pin="GND_LDO2" pad="10"/>
+<connect gate="G$1" pin="GND1" pad="6"/>
+<connect gate="G$1" pin="GND2" pad="10"/>
 <connect gate="G$1" pin="GND_REG" pad="8"/>
 <connect gate="G$1" pin="HT" pad="HT HT2"/>
-<connect gate="G$1" pin="NP_LDO1" pad="7"/>
-<connect gate="G$1" pin="NP_LDO2" pad="9"/>
-<connect gate="G$1" pin="VIN_LDO1" pad="4"/>
-<connect gate="G$1" pin="VIN_LDO2" pad="2"/>
-<connect gate="G$1" pin="VOUT_LDO1" pad="5"/>
-<connect gate="G$1" pin="VOUT_LDO2" pad="1"/>
+<connect gate="G$1" pin="NP1" pad="7"/>
+<connect gate="G$1" pin="NP2" pad="9"/>
+<connect gate="G$1" pin="VIN1" pad="4"/>
+<connect gate="G$1" pin="VIN2" pad="2"/>
+<connect gate="G$1" pin="VOUT1" pad="5"/>
+<connect gate="G$1" pin="VOUT2" pad="1"/>
 </connects>
 <technologies>
 <technology name=""/>
@@ -4061,16 +4063,16 @@ Source: http://www.rohm.com/products/databook/motor/pdf/bd623x_series-e.pdf</des
 <device name="-SMD" package="PLP10-SMD">
 <connects>
 <connect gate="G$1" pin="EN" pad="3"/>
-<connect gate="G$1" pin="GND_LDO1" pad="6"/>
-<connect gate="G$1" pin="GND_LDO2" pad="10"/>
+<connect gate="G$1" pin="GND1" pad="6"/>
+<connect gate="G$1" pin="GND2" pad="10"/>
 <connect gate="G$1" pin="GND_REG" pad="8"/>
 <connect gate="G$1" pin="HT" pad="HT"/>
-<connect gate="G$1" pin="NP_LDO1" pad="7"/>
-<connect gate="G$1" pin="NP_LDO2" pad="9"/>
-<connect gate="G$1" pin="VIN_LDO1" pad="4"/>
-<connect gate="G$1" pin="VIN_LDO2" pad="2"/>
-<connect gate="G$1" pin="VOUT_LDO1" pad="5"/>
-<connect gate="G$1" pin="VOUT_LDO2" pad="1"/>
+<connect gate="G$1" pin="NP1" pad="7"/>
+<connect gate="G$1" pin="NP2" pad="9"/>
+<connect gate="G$1" pin="VIN1" pad="4"/>
+<connect gate="G$1" pin="VIN2" pad="2"/>
+<connect gate="G$1" pin="VOUT1" pad="5"/>
+<connect gate="G$1" pin="VOUT2" pad="1"/>
 </connects>
 <technologies>
 <technology name=""/>
@@ -5143,8 +5145,8 @@ In this library the device names are the same as the pin names of the symbols, t
 <part name="R6" library="my_rcl" deviceset="R" device="-1608" value="1k"/>
 <part name="C67" library="my_rcl" deviceset="CPOL" device="E2.5-8" value="470u"/>
 <part name="C68" library="my_rcl" deviceset="CPOL" device="E2.5-8" value="470u"/>
-<part name="FB8" library="my_rcl" deviceset="FB" device="-2012-FB" value="-5V"/>
-<part name="FB7" library="my_rcl" deviceset="FB" device="-2012-FB" value="+5V"/>
+<part name="FB8" library="my_rcl" deviceset="FB" device="-2012-FB" value="FB"/>
+<part name="FB7" library="my_rcl" deviceset="FB" device="-2012-FB" value="FB"/>
 <part name="SUPPLY90" library="my_supply" deviceset="GND" device=""/>
 <part name="SUPPLY96" library="my_supply" deviceset="GND" device=""/>
 <part name="C16" library="my_rcl" deviceset="C" device="-1608" value="0.1u"/>
@@ -5177,8 +5179,6 @@ In this library the device names are the same as the pin names of the symbols, t
 <part name="SUPPLY120" library="my_supply" deviceset="GND" device=""/>
 <part name="SUPPLY121" library="my_supply" deviceset="GND" device=""/>
 <part name="SUPPLY122" library="my_supply" deviceset="GND" device=""/>
-<part name="SUPPLY125" library="my_supply" deviceset="GND" device=""/>
-<part name="SUPPLY126" library="my_supply" deviceset="GND" device=""/>
 <part name="SUPPLY128" library="my_supply" deviceset="GND" device=""/>
 <part name="SUPPLY129" library="my_supply" deviceset="GND" device=""/>
 <part name="SUPPLY130" library="my_supply" deviceset="GND" device=""/>
@@ -5260,7 +5260,7 @@ In this library the device names are the same as the pin names of the symbols, t
 <part name="SUPPLY172" library="my_supply" deviceset="GND" device=""/>
 <part name="IC9" library="my_ic" deviceset="TLV740" device="" value="1.2V"/>
 <part name="SUPPLY173" library="my_supply" deviceset="GND" device=""/>
-<part name="C37" library="my_rcl" deviceset="C" device="-2012" value="10u"/>
+<part name="C37" library="my_rcl" deviceset="C" device="-2012" value="22u"/>
 <part name="SUPPLY174" library="my_supply" deviceset="GND" device=""/>
 <part name="IC10" library="my_ic" deviceset="TLV740" device="" value="3.3V"/>
 <part name="SUPPLY175" library="my_supply" deviceset="GND" device=""/>
@@ -5367,10 +5367,10 @@ In this library the device names are the same as the pin names of the symbols, t
 <part name="SUPPLY189" library="my_supply" deviceset="GND" device=""/>
 <part name="SUP2" library="my_supply" deviceset="-8V" device=""/>
 <part name="SUPPLY192" library="my_supply" deviceset="+8V" device=""/>
-<part name="IC17" library="my_ic" deviceset="OPA1622" device="-2" value="OPA1622-2"/>
+<part name="IC17" library="my_ic" deviceset="OPA1622" device="-2" value="OPA1622"/>
 <part name="FB9" library="my_rcl" deviceset="FB" device="-2520" value="FB"/>
-<part name="TP7" library="my_connector" deviceset="TESTPIN" device="" value="LN"/>
-<part name="TP8" library="my_connector" deviceset="TESTPIN" device="" value="LP"/>
+<part name="TP7" library="my_connector" deviceset="TESTPIN" device="" value="RN"/>
+<part name="TP8" library="my_connector" deviceset="TESTPIN" device="" value="RP"/>
 <part name="IC16" library="my_ic" deviceset="OPA-DIFF" device="" value="OPA1632"/>
 <part name="R52" library="my_rcl" deviceset="R" device="-1608" value="360"/>
 <part name="R53" library="my_rcl" deviceset="R" device="-1608" value="360"/>
@@ -5392,9 +5392,9 @@ In this library the device names are the same as the pin names of the symbols, t
 <part name="C109" library="my_rcl" deviceset="C" device="-1608W" value="1n"/>
 <part name="R75" library="my_rcl" deviceset="R" device="-1608" value="360"/>
 <part name="FB10" library="my_rcl" deviceset="FB" device="-2520" value="FB"/>
-<part name="TP9" library="my_connector" deviceset="TESTPIN" device="" value="RN"/>
-<part name="TP10" library="my_connector" deviceset="TESTPIN" device="" value="RP"/>
-<part name="IC18" library="my_ic" deviceset="OPA1622" device="-2" value="OPA1622-2"/>
+<part name="TP9" library="my_connector" deviceset="TESTPIN" device="" value="LP"/>
+<part name="TP10" library="my_connector" deviceset="TESTPIN" device="" value="LN"/>
+<part name="IC18" library="my_ic" deviceset="OPA1622" device="-2" value="OPA1622"/>
 <part name="CON3" library="my_connector" deviceset="HP-JACK" device="-6"/>
 <part name="SUPPLY193" library="my_supply" deviceset="GND" device=""/>
 <part name="SUPPLY194" library="my_supply" deviceset="GND" device=""/>
@@ -5483,8 +5483,8 @@ In this library the device names are the same as the pin names of the symbols, t
 <part name="SUPPLY229" library="my_supply" deviceset="GND" device=""/>
 <part name="SUPPLY230" library="my_supply" deviceset="GND" device=""/>
 <part name="SUPPLY231" library="my_supply" deviceset="GND" device=""/>
-<part name="TP11" library="my_connector" deviceset="TESTPIN" device="" value="OUTR"/>
-<part name="TP12" library="my_connector" deviceset="TESTPIN" device="" value="OUTL"/>
+<part name="TP11" library="my_connector" deviceset="TESTPIN" device="" value="OUTL"/>
+<part name="TP12" library="my_connector" deviceset="TESTPIN" device="" value="OUTR"/>
 <part name="X2" library="my_rcl" deviceset="OSC" device="-KC3225" value="22.5792MHz"/>
 <part name="SUPPLY232" library="supply2" library_urn="urn:adsk.eagle:library:372" deviceset="GND" device=""/>
 <part name="C27" library="my_rcl" deviceset="C" device="-1005" value="0.1u"/>
@@ -5511,6 +5511,34 @@ In this library the device names are the same as the pin names of the symbols, t
 <part name="SUPPLY104" library="my_supply" deviceset="GND" device=""/>
 <part name="C119" library="my_rcl" deviceset="C" device="-1005" value="10p"/>
 <part name="SUPPLY105" library="my_supply" deviceset="GND" device=""/>
+<part name="TP3" library="my_connector" deviceset="TESTPIN" device="-MID" value="+8V"/>
+<part name="TP4" library="my_connector" deviceset="TESTPIN" device="-MID" value="GND"/>
+<part name="TP5" library="my_connector" deviceset="TESTPIN" device="-MID" value="-8V"/>
+<part name="SUPPLY108" library="my_supply" deviceset="GND" device=""/>
+<part name="TP6" library="my_connector" deviceset="TESTPIN" device="" value="G"/>
+<part name="TP13" library="my_connector" deviceset="TESTPIN" device="" value="G"/>
+<part name="SUPPLY109" library="my_supply" deviceset="GND" device=""/>
+<part name="SUPPLY116" library="my_supply" deviceset="GND" device=""/>
+<part name="TP14" library="my_connector" deviceset="TESTPIN" device="" value="GND"/>
+<part name="TP15" library="my_connector" deviceset="TESTPIN" device="" value="GND"/>
+<part name="SUPPLY123" library="my_supply" deviceset="GND" device=""/>
+<part name="SUPPLY124" library="my_supply" deviceset="GND" device=""/>
+<part name="TP16" library="my_connector" deviceset="TESTPIN" device="" value="G"/>
+<part name="SUPPLY196" library="my_supply" deviceset="GND" device=""/>
+<part name="TP17" library="my_connector" deviceset="TESTPIN" device="" value="G"/>
+<part name="SUPPLY197" library="my_supply" deviceset="GND" device=""/>
+<part name="TP18" library="my_connector" deviceset="TESTPIN" device="" value="G"/>
+<part name="SUPPLY237" library="my_supply" deviceset="GND" device=""/>
+<part name="TP19" library="my_connector" deviceset="TESTPIN" device="" value="G"/>
+<part name="SUPPLY238" library="my_supply" deviceset="GND" device=""/>
+<part name="TP20" library="my_connector" deviceset="TESTPIN" device="" value="G"/>
+<part name="SUPPLY239" library="my_supply" deviceset="GND" device=""/>
+<part name="TP21" library="my_connector" deviceset="TESTPIN" device="" value="G"/>
+<part name="SUPPLY240" library="my_supply" deviceset="GND" device=""/>
+<part name="TP22" library="my_connector" deviceset="TESTPIN" device="" value="G"/>
+<part name="SUPPLY241" library="my_supply" deviceset="GND" device=""/>
+<part name="TP23" library="my_connector" deviceset="TESTPIN" device="" value="G"/>
+<part name="SUPPLY242" library="my_supply" deviceset="GND" device=""/>
 </parts>
 <sheets>
 <sheet>
@@ -6000,8 +6028,6 @@ to GND here</text>
 <instance part="SUPPLY120" gate="GND" x="457.2" y="27.94" smashed="yes"/>
 <instance part="SUPPLY121" gate="GND" x="459.74" y="27.94" smashed="yes"/>
 <instance part="SUPPLY122" gate="GND" x="462.28" y="27.94" smashed="yes"/>
-<instance part="SUPPLY125" gate="GND" x="487.68" y="58.42" smashed="yes" rot="R90"/>
-<instance part="SUPPLY126" gate="GND" x="487.68" y="60.96" smashed="yes" rot="R90"/>
 <instance part="SUPPLY128" gate="GND" x="487.68" y="66.04" smashed="yes" rot="R90"/>
 <instance part="SUPPLY129" gate="GND" x="403.86" y="60.96" smashed="yes" rot="R270"/>
 <instance part="SUPPLY130" gate="GND" x="403.86" y="53.34" smashed="yes" rot="R270"/>
@@ -6906,6 +6932,64 @@ to GND here</text>
 <attribute name="VALUE" x="648.97" y="101.6" size="1.778" layer="96"/>
 </instance>
 <instance part="SUPPLY105" gate="GND" x="647.7" y="99.06" smashed="yes"/>
+<instance part="TP3" gate="G$1" x="444.5" y="226.06" smashed="yes" rot="R270">
+<attribute name="VALUE" x="448.945" y="225.425" size="1.778" layer="95"/>
+</instance>
+<instance part="TP4" gate="G$1" x="444.5" y="218.44" smashed="yes" rot="R270">
+<attribute name="VALUE" x="448.945" y="217.805" size="1.778" layer="95"/>
+</instance>
+<instance part="TP5" gate="G$1" x="444.5" y="210.82" smashed="yes" rot="R270">
+<attribute name="VALUE" x="448.945" y="210.185" size="1.778" layer="95"/>
+</instance>
+<instance part="SUPPLY108" gate="GND" x="441.96" y="215.9" smashed="yes"/>
+<instance part="TP6" gate="G$1" x="599.44" y="88.9" smashed="yes">
+<attribute name="VALUE" x="600.075" y="93.345" size="1.778" layer="95" rot="R90"/>
+</instance>
+<instance part="TP13" gate="G$1" x="604.52" y="88.9" smashed="yes">
+<attribute name="VALUE" x="605.155" y="93.345" size="1.778" layer="95" rot="R90"/>
+</instance>
+<instance part="SUPPLY109" gate="GND" x="599.44" y="83.82" smashed="yes"/>
+<instance part="SUPPLY116" gate="GND" x="604.52" y="83.82" smashed="yes"/>
+<instance part="TP14" gate="G$1" x="685.8" y="38.1" smashed="yes">
+<attribute name="VALUE" x="686.435" y="42.545" size="1.778" layer="95" rot="R90"/>
+</instance>
+<instance part="TP15" gate="G$1" x="690.88" y="38.1" smashed="yes">
+<attribute name="VALUE" x="691.515" y="42.545" size="1.778" layer="95" rot="R90"/>
+</instance>
+<instance part="SUPPLY123" gate="GND" x="685.8" y="33.02" smashed="yes"/>
+<instance part="SUPPLY124" gate="GND" x="690.88" y="33.02" smashed="yes"/>
+<instance part="TP16" gate="G$1" x="594.36" y="88.9" smashed="yes">
+<attribute name="VALUE" x="594.995" y="93.345" size="1.778" layer="95" rot="R90"/>
+</instance>
+<instance part="SUPPLY196" gate="GND" x="594.36" y="83.82" smashed="yes"/>
+<instance part="TP17" gate="G$1" x="589.28" y="88.9" smashed="yes">
+<attribute name="VALUE" x="589.915" y="93.345" size="1.778" layer="95" rot="R90"/>
+</instance>
+<instance part="SUPPLY197" gate="GND" x="589.28" y="83.82" smashed="yes"/>
+<instance part="TP18" gate="G$1" x="114.3" y="177.8" smashed="yes">
+<attribute name="VALUE" x="114.935" y="182.245" size="1.778" layer="95" rot="R90"/>
+</instance>
+<instance part="SUPPLY237" gate="GND" x="114.3" y="172.72" smashed="yes"/>
+<instance part="TP19" gate="G$1" x="119.38" y="177.8" smashed="yes">
+<attribute name="VALUE" x="120.015" y="182.245" size="1.778" layer="95" rot="R90"/>
+</instance>
+<instance part="SUPPLY238" gate="GND" x="119.38" y="172.72" smashed="yes"/>
+<instance part="TP20" gate="G$1" x="386.08" y="-7.62" smashed="yes">
+<attribute name="VALUE" x="386.715" y="-3.175" size="1.778" layer="95" rot="R90"/>
+</instance>
+<instance part="SUPPLY239" gate="GND" x="386.08" y="-12.7" smashed="yes"/>
+<instance part="TP21" gate="G$1" x="381" y="-7.62" smashed="yes">
+<attribute name="VALUE" x="381.635" y="-3.175" size="1.778" layer="95" rot="R90"/>
+</instance>
+<instance part="SUPPLY240" gate="GND" x="381" y="-12.7" smashed="yes"/>
+<instance part="TP22" gate="G$1" x="391.16" y="-7.62" smashed="yes">
+<attribute name="VALUE" x="391.795" y="-3.175" size="1.778" layer="95" rot="R90"/>
+</instance>
+<instance part="SUPPLY241" gate="GND" x="391.16" y="-12.7" smashed="yes"/>
+<instance part="TP23" gate="G$1" x="396.24" y="-7.62" smashed="yes">
+<attribute name="VALUE" x="396.875" y="-3.175" size="1.778" layer="95" rot="R90"/>
+</instance>
+<instance part="SUPPLY242" gate="GND" x="396.24" y="-12.7" smashed="yes"/>
 </instances>
 <busses>
 </busses>
@@ -7160,14 +7244,6 @@ to GND here</text>
 <segment>
 <pinref part="IC14" gate="G$1" pin="SC1"/>
 <pinref part="SUPPLY122" gate="GND" pin="GND"/>
-</segment>
-<segment>
-<pinref part="IC14" gate="G$1" pin="INVL"/>
-<pinref part="SUPPLY125" gate="GND" pin="GND"/>
-</segment>
-<segment>
-<pinref part="IC14" gate="G$1" pin="INVR"/>
-<pinref part="SUPPLY126" gate="GND" pin="GND"/>
 </segment>
 <segment>
 <pinref part="IC14" gate="G$1" pin="TESTE1"/>
@@ -7463,11 +7539,11 @@ to GND here</text>
 <pinref part="SUPPLY182" gate="GND" pin="GND"/>
 </segment>
 <segment>
-<pinref part="IC13" gate="G$1" pin="GND_LDO2"/>
+<pinref part="IC13" gate="G$1" pin="GND2"/>
 <wire x1="398.78" y1="226.06" x2="401.32" y2="226.06" width="0.1524" layer="91"/>
 <pinref part="SUPPLY184" gate="GND" pin="GND"/>
 <wire x1="401.32" y1="226.06" x2="401.32" y2="220.98" width="0.1524" layer="91"/>
-<pinref part="IC13" gate="G$1" pin="GND_LDO1"/>
+<pinref part="IC13" gate="G$1" pin="GND1"/>
 <wire x1="401.32" y1="220.98" x2="401.32" y2="215.9" width="0.1524" layer="91"/>
 <wire x1="401.32" y1="215.9" x2="401.32" y2="213.36" width="0.1524" layer="91"/>
 <wire x1="398.78" y1="215.9" x2="401.32" y2="215.9" width="0.1524" layer="91"/>
@@ -7477,11 +7553,11 @@ to GND here</text>
 <junction x="401.32" y="220.98"/>
 </segment>
 <segment>
-<pinref part="IC12" gate="G$1" pin="GND_LDO2"/>
+<pinref part="IC12" gate="G$1" pin="GND2"/>
 <wire x1="398.78" y1="251.46" x2="401.32" y2="251.46" width="0.1524" layer="91"/>
 <pinref part="SUPPLY183" gate="GND" pin="GND"/>
 <wire x1="401.32" y1="251.46" x2="401.32" y2="246.38" width="0.1524" layer="91"/>
-<pinref part="IC12" gate="G$1" pin="GND_LDO1"/>
+<pinref part="IC12" gate="G$1" pin="GND1"/>
 <wire x1="401.32" y1="246.38" x2="401.32" y2="241.3" width="0.1524" layer="91"/>
 <wire x1="401.32" y1="241.3" x2="401.32" y2="238.76" width="0.1524" layer="91"/>
 <wire x1="398.78" y1="241.3" x2="401.32" y2="241.3" width="0.1524" layer="91"/>
@@ -7808,6 +7884,58 @@ to GND here</text>
 <segment>
 <pinref part="C119" gate="G$1" pin="2"/>
 <pinref part="SUPPLY105" gate="GND" pin="GND"/>
+</segment>
+<segment>
+<pinref part="TP4" gate="G$1" pin="1"/>
+<pinref part="SUPPLY108" gate="GND" pin="GND"/>
+</segment>
+<segment>
+<pinref part="TP6" gate="G$1" pin="1"/>
+<pinref part="SUPPLY109" gate="GND" pin="GND"/>
+</segment>
+<segment>
+<pinref part="TP13" gate="G$1" pin="1"/>
+<pinref part="SUPPLY116" gate="GND" pin="GND"/>
+</segment>
+<segment>
+<pinref part="TP14" gate="G$1" pin="1"/>
+<pinref part="SUPPLY123" gate="GND" pin="GND"/>
+</segment>
+<segment>
+<pinref part="TP15" gate="G$1" pin="1"/>
+<pinref part="SUPPLY124" gate="GND" pin="GND"/>
+</segment>
+<segment>
+<pinref part="TP16" gate="G$1" pin="1"/>
+<pinref part="SUPPLY196" gate="GND" pin="GND"/>
+</segment>
+<segment>
+<pinref part="TP17" gate="G$1" pin="1"/>
+<pinref part="SUPPLY197" gate="GND" pin="GND"/>
+</segment>
+<segment>
+<pinref part="TP18" gate="G$1" pin="1"/>
+<pinref part="SUPPLY237" gate="GND" pin="GND"/>
+</segment>
+<segment>
+<pinref part="TP19" gate="G$1" pin="1"/>
+<pinref part="SUPPLY238" gate="GND" pin="GND"/>
+</segment>
+<segment>
+<pinref part="TP20" gate="G$1" pin="1"/>
+<pinref part="SUPPLY239" gate="GND" pin="GND"/>
+</segment>
+<segment>
+<pinref part="TP21" gate="G$1" pin="1"/>
+<pinref part="SUPPLY240" gate="GND" pin="GND"/>
+</segment>
+<segment>
+<pinref part="TP22" gate="G$1" pin="1"/>
+<pinref part="SUPPLY241" gate="GND" pin="GND"/>
+</segment>
+<segment>
+<pinref part="TP23" gate="G$1" pin="1"/>
+<pinref part="SUPPLY242" gate="GND" pin="GND"/>
 </segment>
 </net>
 <net name="USB_VBUS" class="0">
@@ -8528,6 +8656,11 @@ to GND here</text>
 <wire x1="530.86" y1="254" x2="530.86" y2="256.54" width="0.1524" layer="91"/>
 <junction x="530.86" y="256.54"/>
 </segment>
+<segment>
+<pinref part="TP3" gate="G$1" pin="1"/>
+<wire x1="441.96" y1="226.06" x2="439.42" y2="226.06" width="0.1524" layer="91"/>
+<label x="439.42" y="226.06" size="1.27" layer="95" rot="R180" xref="yes"/>
+</segment>
 </net>
 <net name="LDO_V-" class="0">
 <segment>
@@ -8572,6 +8705,11 @@ to GND here</text>
 <pinref part="C85" gate="G$1" pin="2"/>
 <wire x1="530.86" y1="180.34" x2="530.86" y2="177.8" width="0.1524" layer="91"/>
 <junction x="530.86" y="177.8"/>
+</segment>
+<segment>
+<pinref part="TP5" gate="G$1" pin="1"/>
+<wire x1="441.96" y1="210.82" x2="439.42" y2="210.82" width="0.1524" layer="91"/>
+<label x="439.42" y="210.82" size="1.27" layer="95" rot="R180" xref="yes"/>
 </segment>
 </net>
 <net name="N$13" class="0">
@@ -8833,6 +8971,14 @@ to GND here</text>
 <wire x1="485.14" y1="55.88" x2="487.68" y2="55.88" width="0.1524" layer="91"/>
 <wire x1="487.68" y1="55.88" x2="487.68" y2="53.34" width="0.1524" layer="91"/>
 <junction x="487.68" y="53.34"/>
+<pinref part="IC14" gate="G$1" pin="INVR"/>
+<wire x1="485.14" y1="60.96" x2="487.68" y2="60.96" width="0.1524" layer="91"/>
+<wire x1="487.68" y1="60.96" x2="487.68" y2="58.42" width="0.1524" layer="91"/>
+<junction x="487.68" y="55.88"/>
+<pinref part="IC14" gate="G$1" pin="INVL"/>
+<wire x1="487.68" y1="58.42" x2="487.68" y2="55.88" width="0.1524" layer="91"/>
+<wire x1="485.14" y1="58.42" x2="487.68" y2="58.42" width="0.1524" layer="91"/>
+<junction x="487.68" y="58.42"/>
 </segment>
 <segment>
 <wire x1="500.38" y1="58.42" x2="502.92" y2="58.42" width="0.1524" layer="91"/>
@@ -8932,7 +9078,7 @@ to GND here</text>
 <junction x="383.54" y="71.12"/>
 </segment>
 <segment>
-<pinref part="IC12" gate="G$1" pin="VOUT_LDO2"/>
+<pinref part="IC12" gate="G$1" pin="VOUT2"/>
 <wire x1="358.14" y1="251.46" x2="355.6" y2="251.46" width="0.1524" layer="91"/>
 <label x="353.06" y="251.46" size="1.27" layer="95" rot="R180" xref="yes"/>
 <pinref part="R39" gate="G$1" pin="2"/>
@@ -8993,7 +9139,7 @@ to GND here</text>
 <label x="391.16" y="86.36" size="1.27" layer="95"/>
 </segment>
 </net>
-<net name="DAC_LN" class="0">
+<net name="DAC_RP" class="0">
 <segment>
 <pinref part="IC14" gate="G$1" pin="AOUTLN@2"/>
 <wire x1="406.4" y1="86.36" x2="403.86" y2="86.36" width="0.1524" layer="91"/>
@@ -9010,7 +9156,7 @@ to GND here</text>
 <label x="548.64" y="124.46" size="1.27" layer="95" rot="R180" xref="yes"/>
 </segment>
 </net>
-<net name="DAC_LP" class="0">
+<net name="DAC_RN" class="0">
 <segment>
 <pinref part="IC14" gate="G$1" pin="AOUTLP@"/>
 <wire x1="429.26" y1="109.22" x2="429.26" y2="111.76" width="0.1524" layer="91"/>
@@ -9105,7 +9251,7 @@ to GND here</text>
 <junction x="508" y="71.12"/>
 </segment>
 <segment>
-<pinref part="IC13" gate="G$1" pin="VOUT_LDO2"/>
+<pinref part="IC13" gate="G$1" pin="VOUT2"/>
 <wire x1="358.14" y1="226.06" x2="355.6" y2="226.06" width="0.1524" layer="91"/>
 <label x="353.06" y="226.06" size="1.27" layer="95" rot="R180" xref="yes"/>
 <pinref part="R40" gate="G$1" pin="2"/>
@@ -9115,7 +9261,7 @@ to GND here</text>
 <junction x="355.6" y="226.06"/>
 </segment>
 </net>
-<net name="DAC_RN" class="0">
+<net name="DAC_LP" class="0">
 <segment>
 <pinref part="IC14" gate="G$1" pin="AOUTRN@2"/>
 <wire x1="485.14" y1="86.36" x2="487.68" y2="86.36" width="0.1524" layer="91"/>
@@ -9132,7 +9278,7 @@ to GND here</text>
 <label x="548.64" y="53.34" size="1.27" layer="95" rot="R180" xref="yes"/>
 </segment>
 </net>
-<net name="DAC_RP" class="0">
+<net name="DAC_LN" class="0">
 <segment>
 <pinref part="IC14" gate="G$1" pin="AOUTRP@1"/>
 <wire x1="462.28" y1="109.22" x2="462.28" y2="111.76" width="0.1524" layer="91"/>
@@ -9176,7 +9322,7 @@ to GND here</text>
 <label x="434.34" y="132.08" size="1.27" layer="95" rot="R90" xref="yes"/>
 </segment>
 <segment>
-<pinref part="IC12" gate="G$1" pin="VOUT_LDO1"/>
+<pinref part="IC12" gate="G$1" pin="VOUT1"/>
 <wire x1="358.14" y1="241.3" x2="355.6" y2="241.3" width="0.1524" layer="91"/>
 <label x="355.6" y="241.3" size="1.27" layer="95" rot="R180" xref="yes"/>
 </segment>
@@ -9208,7 +9354,7 @@ to GND here</text>
 <label x="457.2" y="132.08" size="1.27" layer="95" rot="R90" xref="yes"/>
 </segment>
 <segment>
-<pinref part="IC13" gate="G$1" pin="VOUT_LDO1"/>
+<pinref part="IC13" gate="G$1" pin="VOUT1"/>
 <wire x1="358.14" y1="215.9" x2="355.6" y2="215.9" width="0.1524" layer="91"/>
 <label x="355.6" y="215.9" size="1.27" layer="95" rot="R180" xref="yes"/>
 </segment>
@@ -9228,36 +9374,36 @@ to GND here</text>
 <net name="N$4" class="0">
 <segment>
 <pinref part="C63" gate="G$1" pin="1"/>
-<pinref part="IC12" gate="G$1" pin="NP_LDO2"/>
+<pinref part="IC12" gate="G$1" pin="NP2"/>
 <wire x1="403.86" y1="248.92" x2="398.78" y2="248.92" width="0.1524" layer="91"/>
 </segment>
 </net>
 <net name="N$21" class="0">
 <segment>
 <pinref part="C64" gate="G$1" pin="1"/>
-<pinref part="IC12" gate="G$1" pin="NP_LDO1"/>
+<pinref part="IC12" gate="G$1" pin="NP1"/>
 <wire x1="403.86" y1="243.84" x2="398.78" y2="243.84" width="0.1524" layer="91"/>
 </segment>
 </net>
 <net name="N$26" class="0">
 <segment>
 <pinref part="C65" gate="G$1" pin="1"/>
-<pinref part="IC13" gate="G$1" pin="NP_LDO2"/>
+<pinref part="IC13" gate="G$1" pin="NP2"/>
 <wire x1="403.86" y1="223.52" x2="398.78" y2="223.52" width="0.1524" layer="91"/>
 </segment>
 </net>
 <net name="N$30" class="0">
 <segment>
 <pinref part="C66" gate="G$1" pin="1"/>
-<pinref part="IC13" gate="G$1" pin="NP_LDO1"/>
+<pinref part="IC13" gate="G$1" pin="NP1"/>
 <wire x1="403.86" y1="218.44" x2="398.78" y2="218.44" width="0.1524" layer="91"/>
 </segment>
 </net>
 <net name="DAC_+8V" class="0">
 <segment>
-<pinref part="IC13" gate="G$1" pin="VIN_LDO1"/>
+<pinref part="IC13" gate="G$1" pin="VIN1"/>
 <wire x1="358.14" y1="218.44" x2="355.6" y2="218.44" width="0.1524" layer="91"/>
-<pinref part="IC13" gate="G$1" pin="VIN_LDO2"/>
+<pinref part="IC13" gate="G$1" pin="VIN2"/>
 <wire x1="355.6" y1="218.44" x2="355.6" y2="220.98" width="0.1524" layer="91"/>
 <wire x1="355.6" y1="220.98" x2="355.6" y2="223.52" width="0.1524" layer="91"/>
 <wire x1="355.6" y1="223.52" x2="358.14" y2="223.52" width="0.1524" layer="91"/>
@@ -9270,9 +9416,9 @@ to GND here</text>
 <wire x1="340.36" y1="223.52" x2="332.74" y2="223.52" width="0.1524" layer="91"/>
 <wire x1="340.36" y1="220.98" x2="340.36" y2="223.52" width="0.1524" layer="91"/>
 <junction x="340.36" y="223.52"/>
-<pinref part="IC12" gate="G$1" pin="VIN_LDO1"/>
+<pinref part="IC12" gate="G$1" pin="VIN1"/>
 <wire x1="358.14" y1="243.84" x2="355.6" y2="243.84" width="0.1524" layer="91"/>
-<pinref part="IC12" gate="G$1" pin="VIN_LDO2"/>
+<pinref part="IC12" gate="G$1" pin="VIN2"/>
 <wire x1="355.6" y1="243.84" x2="355.6" y2="246.38" width="0.1524" layer="91"/>
 <wire x1="355.6" y1="246.38" x2="355.6" y2="248.92" width="0.1524" layer="91"/>
 <wire x1="355.6" y1="248.92" x2="358.14" y2="248.92" width="0.1524" layer="91"/>
@@ -9430,7 +9576,7 @@ to GND here</text>
 <junction x="581.66" y="109.22"/>
 </segment>
 </net>
-<net name="OPA_LN" class="0">
+<net name="OPA_RN" class="0">
 <segment>
 <pinref part="IC15" gate="G$1" pin="-OUT"/>
 <wire x1="596.9" y1="124.46" x2="599.44" y2="124.46" width="0.1524" layer="91"/>
@@ -9452,7 +9598,7 @@ to GND here</text>
 <pinref part="R66" gate="G$1" pin="1"/>
 </segment>
 </net>
-<net name="OPA_LP" class="0">
+<net name="OPA_RP" class="0">
 <segment>
 <pinref part="R63" gate="G$1" pin="2"/>
 <wire x1="594.36" y1="109.22" x2="596.9" y2="109.22" width="0.1524" layer="91"/>
@@ -9508,7 +9654,7 @@ to GND here</text>
 <pinref part="IC17" gate="G$1" pin="-IN"/>
 </segment>
 </net>
-<net name="GND_L" class="0">
+<net name="GND_R" class="0">
 <segment>
 <pinref part="C107" gate="G$1" pin="1"/>
 <wire x1="640.08" y1="104.14" x2="645.16" y2="104.14" width="0.1524" layer="91"/>
@@ -9749,7 +9895,7 @@ to GND here</text>
 <junction x="647.7" y="121.92"/>
 </segment>
 </net>
-<net name="HP_OUTL" class="0">
+<net name="HP_OUTR" class="0">
 <segment>
 <pinref part="FB9" gate="G$1" pin="2"/>
 <wire x1="660.4" y1="121.92" x2="662.94" y2="121.92" width="0.1524" layer="91"/>
@@ -9902,31 +10048,7 @@ to GND here</text>
 <pinref part="IC18" gate="G$1" pin="OUT"/>
 </segment>
 </net>
-<net name="OPA_RN" class="0">
-<segment>
-<pinref part="IC16" gate="G$1" pin="-OUT"/>
-<wire x1="596.9" y1="58.42" x2="599.44" y2="58.42" width="0.1524" layer="91"/>
-<pinref part="R64" gate="G$1" pin="2"/>
-<wire x1="599.44" y1="58.42" x2="599.44" y2="68.58" width="0.1524" layer="91"/>
-<wire x1="599.44" y1="68.58" x2="596.9" y2="68.58" width="0.1524" layer="91"/>
-<pinref part="C98" gate="G$1" pin="1"/>
-<wire x1="596.9" y1="68.58" x2="594.36" y2="68.58" width="0.1524" layer="91"/>
-<wire x1="591.82" y1="73.66" x2="596.9" y2="73.66" width="0.1524" layer="91"/>
-<wire x1="596.9" y1="73.66" x2="596.9" y2="68.58" width="0.1524" layer="91"/>
-<junction x="596.9" y="68.58"/>
-<junction x="599.44" y="58.42"/>
-<label x="601.98" y="58.42" size="1.27" layer="95"/>
-<pinref part="TP9" gate="G$1" pin="1"/>
-<wire x1="604.52" y1="58.42" x2="599.44" y2="58.42" width="0.1524" layer="91"/>
-<wire x1="604.52" y1="63.5" x2="604.52" y2="58.42" width="0.1524" layer="91"/>
-<pinref part="R69" gate="G$1" pin="1"/>
-<wire x1="614.68" y1="53.34" x2="612.14" y2="53.34" width="0.1524" layer="91"/>
-<wire x1="612.14" y1="53.34" x2="607.06" y2="58.42" width="0.1524" layer="91"/>
-<wire x1="607.06" y1="58.42" x2="604.52" y2="58.42" width="0.1524" layer="91"/>
-<junction x="604.52" y="58.42"/>
-</segment>
-</net>
-<net name="OPA_RP" class="0">
+<net name="OPA_LN" class="0">
 <segment>
 <pinref part="R65" gate="G$1" pin="2"/>
 <wire x1="594.36" y1="43.18" x2="596.9" y2="43.18" width="0.1524" layer="91"/>
@@ -9950,7 +10072,7 @@ to GND here</text>
 <wire x1="612.14" y1="58.42" x2="614.68" y2="58.42" width="0.1524" layer="91"/>
 </segment>
 </net>
-<net name="HP_OUTR" class="0">
+<net name="HP_OUTL" class="0">
 <segment>
 <pinref part="FB10" gate="G$1" pin="2"/>
 <wire x1="660.4" y1="55.88" x2="662.94" y2="55.88" width="0.1524" layer="91"/>
@@ -9966,7 +10088,7 @@ to GND here</text>
 <label x="683.26" y="86.36" size="1.27" layer="95" rot="R180" xref="yes"/>
 </segment>
 </net>
-<net name="GND_R" class="0">
+<net name="GND_L" class="0">
 <segment>
 <pinref part="C109" gate="G$1" pin="1"/>
 <wire x1="640.08" y1="38.1" x2="645.16" y2="38.1" width="0.1524" layer="91"/>
@@ -10319,6 +10441,30 @@ to GND here</text>
 <wire x1="627.38" y1="86.36" x2="629.92" y2="86.36" width="0.1524" layer="91"/>
 </segment>
 </net>
+<net name="OPA_LP" class="0">
+<segment>
+<pinref part="IC16" gate="G$1" pin="-OUT"/>
+<wire x1="596.9" y1="58.42" x2="599.44" y2="58.42" width="0.1524" layer="91"/>
+<pinref part="R64" gate="G$1" pin="2"/>
+<wire x1="599.44" y1="58.42" x2="599.44" y2="68.58" width="0.1524" layer="91"/>
+<wire x1="599.44" y1="68.58" x2="596.9" y2="68.58" width="0.1524" layer="91"/>
+<pinref part="C98" gate="G$1" pin="1"/>
+<wire x1="596.9" y1="68.58" x2="594.36" y2="68.58" width="0.1524" layer="91"/>
+<wire x1="591.82" y1="73.66" x2="596.9" y2="73.66" width="0.1524" layer="91"/>
+<wire x1="596.9" y1="73.66" x2="596.9" y2="68.58" width="0.1524" layer="91"/>
+<junction x="596.9" y="68.58"/>
+<junction x="599.44" y="58.42"/>
+<label x="601.98" y="58.42" size="1.27" layer="95"/>
+<pinref part="TP9" gate="G$1" pin="1"/>
+<wire x1="604.52" y1="58.42" x2="599.44" y2="58.42" width="0.1524" layer="91"/>
+<wire x1="604.52" y1="63.5" x2="604.52" y2="58.42" width="0.1524" layer="91"/>
+<pinref part="R69" gate="G$1" pin="1"/>
+<wire x1="614.68" y1="53.34" x2="612.14" y2="53.34" width="0.1524" layer="91"/>
+<wire x1="612.14" y1="53.34" x2="607.06" y2="58.42" width="0.1524" layer="91"/>
+<wire x1="607.06" y1="58.42" x2="604.52" y2="58.42" width="0.1524" layer="91"/>
+<junction x="604.52" y="58.42"/>
+</segment>
+</net>
 </nets>
 </sheet>
 </sheets>
@@ -10412,8 +10558,6 @@ to GND here</text>
 <approved hash="208,1,457.2,30.48,GND,sup,,,,"/>
 <approved hash="208,1,459.74,30.48,GND,sup,,,,"/>
 <approved hash="208,1,462.28,30.48,GND,sup,,,,"/>
-<approved hash="208,1,485.14,58.42,GND,sup,,,,"/>
-<approved hash="208,1,485.14,60.96,GND,sup,,,,"/>
 <approved hash="208,1,485.14,66.04,GND,sup,,,,"/>
 <approved hash="208,1,406.4,60.96,GND,sup,,,,"/>
 <approved hash="208,1,406.4,53.34,GND,sup,,,,"/>
@@ -10558,6 +10702,19 @@ to GND here</text>
 <approved hash="208,1,93.98,175.26,GND,sup,,,,"/>
 <approved hash="208,1,647.7,35.56,GND,sup,,,,"/>
 <approved hash="208,1,647.7,101.6,GND,sup,,,,"/>
+<approved hash="208,1,441.96,218.44,GND,sup,,,,"/>
+<approved hash="208,1,599.44,86.36,GND,sup,,,,"/>
+<approved hash="208,1,604.52,86.36,GND,sup,,,,"/>
+<approved hash="208,1,685.8,35.56,GND,sup,,,,"/>
+<approved hash="208,1,690.88,35.56,GND,sup,,,,"/>
+<approved hash="208,1,594.36,86.36,GND,sup,,,,"/>
+<approved hash="208,1,589.28,86.36,GND,sup,,,,"/>
+<approved hash="208,1,114.3,175.26,GND,sup,,,,"/>
+<approved hash="208,1,119.38,175.26,GND,sup,,,,"/>
+<approved hash="208,1,386.08,-10.16,GND,sup,,,,"/>
+<approved hash="208,1,381,-10.16,GND,sup,,,,"/>
+<approved hash="208,1,391.16,-10.16,GND,sup,,,,"/>
+<approved hash="208,1,396.24,-10.16,GND,sup,,,,"/>
 <approved hash="106,1,154.94,15.24,STM_SWCLK,,,,,"/>
 <approved hash="106,1,154.94,12.7,STM_SWDIO,,,,,"/>
 </errors>

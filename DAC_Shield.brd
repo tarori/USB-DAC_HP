@@ -175,16 +175,16 @@
 </layers>
 <board>
 <plain>
-<wire x1="0" y1="2" x2="0" y2="48" width="0.127" layer="20"/>
-<wire x1="2" y1="50" x2="60" y2="50" width="0.127" layer="20"/>
-<wire x1="62" y1="48" x2="62" y2="2" width="0.127" layer="20"/>
-<wire x1="60" y1="0" x2="2" y2="0" width="0.127" layer="20"/>
-<wire x1="0" y1="48" x2="2" y2="50" width="0.127" layer="20" curve="-90"/>
-<wire x1="60" y1="50" x2="62" y2="48" width="0.127" layer="20" curve="-90"/>
+<wire x1="0" y1="2" x2="0" y2="62" width="0.127" layer="20"/>
+<wire x1="2" y1="64" x2="93" y2="64" width="0.127" layer="20"/>
+<wire x1="95" y1="62" x2="95" y2="2" width="0.127" layer="20"/>
+<wire x1="93" y1="0" x2="2" y2="0" width="0.127" layer="20"/>
+<wire x1="0" y1="62" x2="2" y2="64" width="0.127" layer="20" curve="-90"/>
+<wire x1="93" y1="64" x2="95" y2="62" width="0.127" layer="20" curve="-90"/>
 <wire x1="2" y1="0" x2="0" y2="2" width="0.127" layer="20" curve="-90"/>
-<wire x1="62" y1="2" x2="60" y2="0" width="0.127" layer="20" curve="-90"/>
-<dimension x1="0" y1="50" x2="0" y2="0" x3="-2" y3="25" textsize="1.778" layer="47"/>
-<dimension x1="0" y1="0" x2="62" y2="0" x3="31" y3="-4" textsize="1.778" layer="47" dtype="horizontal"/>
+<wire x1="95" y1="2" x2="93" y2="0" width="0.127" layer="20" curve="-90"/>
+<dimension x1="0" y1="64" x2="0" y2="0" x3="-2" y3="32" textsize="1.778" layer="47"/>
+<dimension x1="0" y1="0" x2="95" y2="0" x3="47.5" y3="-4" textsize="1.778" layer="47" dtype="horizontal"/>
 </plain>
 <libraries>
 <library name="my_connector">
@@ -391,48 +391,25 @@ design rules under a new name.</description>
 </pass>
 </autorouter>
 <elements>
-<element name="DR1" library="my_connector" package="HOLE_3.2_CON2" value="HOLE-3.2C" x="3" y="47" smashed="yes"/>
+<element name="DR1" library="my_connector" package="HOLE_3.2_CON2" value="HOLE-3.2C" x="3" y="61" smashed="yes"/>
 <element name="DR2" library="my_connector" package="HOLE_3.2_CON2" value="HOLE-3.2C" x="3" y="3" smashed="yes"/>
-<element name="DR3" library="my_connector" package="HOLE_3.2_CON2" value="HOLE-3.2C" x="59" y="47" smashed="yes"/>
-<element name="DR4" library="my_connector" package="HOLE_3.2_CON2" value="HOLE-3.2C" x="59" y="3" smashed="yes"/>
+<element name="DR3" library="my_connector" package="HOLE_3.2_CON2" value="HOLE-3.2C" x="92" y="61" smashed="yes"/>
+<element name="DR4" library="my_connector" package="HOLE_3.2_CON2" value="HOLE-3.2C" x="92" y="3" smashed="yes"/>
 </elements>
 <signals>
 <signal name="GND">
 <polygon width="0.2032" layer="16">
-<vertex x="0" y="50"/>
+<vertex x="0" y="64"/>
 <vertex x="0" y="0"/>
-<vertex x="62" y="0"/>
-<vertex x="62" y="50"/>
+<vertex x="95" y="0"/>
+<vertex x="95" y="64"/>
 </polygon>
 <polygon width="0.2032" layer="1">
-<vertex x="0" y="50"/>
+<vertex x="0" y="64"/>
 <vertex x="0" y="0"/>
-<vertex x="62" y="0"/>
-<vertex x="62" y="50"/>
+<vertex x="95" y="0"/>
+<vertex x="95" y="64"/>
 </polygon>
-<via x="8" y="48" extent="1-16" drill="0.35"/>
-<via x="12" y="48" extent="1-16" drill="0.35"/>
-<via x="16" y="48" extent="1-16" drill="0.35"/>
-<via x="20" y="48" extent="1-16" drill="0.35"/>
-<via x="24" y="48" extent="1-16" drill="0.35"/>
-<via x="28" y="48" extent="1-16" drill="0.35"/>
-<via x="32" y="48" extent="1-16" drill="0.35"/>
-<via x="36" y="48" extent="1-16" drill="0.35"/>
-<via x="40" y="48" extent="1-16" drill="0.35"/>
-<via x="44" y="48" extent="1-16" drill="0.35"/>
-<via x="48" y="48" extent="1-16" drill="0.35"/>
-<via x="52" y="48" extent="1-16" drill="0.35"/>
-<via x="10" y="46" extent="1-16" drill="0.35"/>
-<via x="14" y="46" extent="1-16" drill="0.35"/>
-<via x="18" y="46" extent="1-16" drill="0.35"/>
-<via x="22" y="46" extent="1-16" drill="0.35"/>
-<via x="26" y="46" extent="1-16" drill="0.35"/>
-<via x="30" y="46" extent="1-16" drill="0.35"/>
-<via x="34" y="46" extent="1-16" drill="0.35"/>
-<via x="38" y="46" extent="1-16" drill="0.35"/>
-<via x="42" y="46" extent="1-16" drill="0.35"/>
-<via x="46" y="46" extent="1-16" drill="0.35"/>
-<via x="50" y="46" extent="1-16" drill="0.35"/>
 <via x="8" y="44" extent="1-16" drill="0.35"/>
 <via x="12" y="44" extent="1-16" drill="0.35"/>
 <via x="16" y="44" extent="1-16" drill="0.35"/>
@@ -472,8 +449,6 @@ design rules under a new name.</description>
 <via x="44" y="40" extent="1-16" drill="0.35"/>
 <via x="48" y="40" extent="1-16" drill="0.35"/>
 <via x="52" y="40" extent="1-16" drill="0.35"/>
-<via x="56" y="40" extent="1-16" drill="0.35"/>
-<via x="58" y="42" extent="1-16" drill="0.35"/>
 <via x="2" y="38" extent="1-16" drill="0.35"/>
 <via x="6" y="38" extent="1-16" drill="0.35"/>
 <via x="10" y="38" extent="1-16" drill="0.35"/>
@@ -501,8 +476,6 @@ design rules under a new name.</description>
 <via x="44" y="36" extent="1-16" drill="0.35"/>
 <via x="48" y="36" extent="1-16" drill="0.35"/>
 <via x="52" y="36" extent="1-16" drill="0.35"/>
-<via x="56" y="36" extent="1-16" drill="0.35"/>
-<via x="58" y="38" extent="1-16" drill="0.35"/>
 <via x="2" y="18" extent="1-16" drill="0.35"/>
 <via x="6" y="18" extent="1-16" drill="0.35"/>
 <via x="10" y="18" extent="1-16" drill="0.35"/>
@@ -530,8 +503,6 @@ design rules under a new name.</description>
 <via x="44" y="16" extent="1-16" drill="0.35"/>
 <via x="48" y="16" extent="1-16" drill="0.35"/>
 <via x="52" y="16" extent="1-16" drill="0.35"/>
-<via x="56" y="16" extent="1-16" drill="0.35"/>
-<via x="58" y="18" extent="1-16" drill="0.35"/>
 <via x="2" y="14" extent="1-16" drill="0.35"/>
 <via x="6" y="14" extent="1-16" drill="0.35"/>
 <via x="10" y="14" extent="1-16" drill="0.35"/>
@@ -559,8 +530,6 @@ design rules under a new name.</description>
 <via x="44" y="12" extent="1-16" drill="0.35"/>
 <via x="48" y="12" extent="1-16" drill="0.35"/>
 <via x="52" y="12" extent="1-16" drill="0.35"/>
-<via x="56" y="12" extent="1-16" drill="0.35"/>
-<via x="58" y="14" extent="1-16" drill="0.35"/>
 <via x="2" y="26" extent="1-16" drill="0.35"/>
 <via x="6" y="26" extent="1-16" drill="0.35"/>
 <via x="10" y="26" extent="1-16" drill="0.35"/>
@@ -588,8 +557,6 @@ design rules under a new name.</description>
 <via x="44" y="24" extent="1-16" drill="0.35"/>
 <via x="48" y="24" extent="1-16" drill="0.35"/>
 <via x="52" y="24" extent="1-16" drill="0.35"/>
-<via x="56" y="24" extent="1-16" drill="0.35"/>
-<via x="58" y="26" extent="1-16" drill="0.35"/>
 <via x="2" y="22" extent="1-16" drill="0.35"/>
 <via x="6" y="22" extent="1-16" drill="0.35"/>
 <via x="10" y="22" extent="1-16" drill="0.35"/>
@@ -617,8 +584,6 @@ design rules under a new name.</description>
 <via x="44" y="20" extent="1-16" drill="0.35"/>
 <via x="48" y="20" extent="1-16" drill="0.35"/>
 <via x="52" y="20" extent="1-16" drill="0.35"/>
-<via x="56" y="20" extent="1-16" drill="0.35"/>
-<via x="58" y="22" extent="1-16" drill="0.35"/>
 <via x="2" y="34" extent="1-16" drill="0.35"/>
 <via x="6" y="34" extent="1-16" drill="0.35"/>
 <via x="10" y="34" extent="1-16" drill="0.35"/>
@@ -646,8 +611,6 @@ design rules under a new name.</description>
 <via x="44" y="32" extent="1-16" drill="0.35"/>
 <via x="48" y="32" extent="1-16" drill="0.35"/>
 <via x="52" y="32" extent="1-16" drill="0.35"/>
-<via x="56" y="32" extent="1-16" drill="0.35"/>
-<via x="58" y="34" extent="1-16" drill="0.35"/>
 <via x="2" y="30" extent="1-16" drill="0.35"/>
 <via x="6" y="30" extent="1-16" drill="0.35"/>
 <via x="10" y="30" extent="1-16" drill="0.35"/>
@@ -675,8 +638,6 @@ design rules under a new name.</description>
 <via x="44" y="28" extent="1-16" drill="0.35"/>
 <via x="48" y="28" extent="1-16" drill="0.35"/>
 <via x="52" y="28" extent="1-16" drill="0.35"/>
-<via x="56" y="28" extent="1-16" drill="0.35"/>
-<via x="58" y="30" extent="1-16" drill="0.35"/>
 <via x="2" y="10" extent="1-16" drill="0.35"/>
 <via x="6" y="10" extent="1-16" drill="0.35"/>
 <via x="10" y="10" extent="1-16" drill="0.35"/>
@@ -704,8 +665,6 @@ design rules under a new name.</description>
 <via x="44" y="8" extent="1-16" drill="0.35"/>
 <via x="48" y="8" extent="1-16" drill="0.35"/>
 <via x="52" y="8" extent="1-16" drill="0.35"/>
-<via x="56" y="8" extent="1-16" drill="0.35"/>
-<via x="58" y="10" extent="1-16" drill="0.35"/>
 <via x="10" y="2" extent="1-16" drill="0.35"/>
 <via x="14" y="2" extent="1-16" drill="0.35"/>
 <via x="18" y="2" extent="1-16" drill="0.35"/>
@@ -742,22 +701,416 @@ design rules under a new name.</description>
 <via x="52" y="4" extent="1-16" drill="0.35"/>
 <via x="6" y="6" extent="1-16" drill="0.35"/>
 <via x="54" y="6" extent="1-16" drill="0.35"/>
-<via x="54" y="46" extent="1-16" drill="0.35"/>
-<via x="56" y="44" extent="1-16" drill="0.35"/>
-<via x="60" y="40" extent="1-16" drill="0.35"/>
-<via x="60" y="36" extent="1-16" drill="0.35"/>
-<via x="60" y="32" extent="1-16" drill="0.35"/>
-<via x="60" y="28" extent="1-16" drill="0.35"/>
-<via x="60" y="24" extent="1-16" drill="0.35"/>
-<via x="60" y="20" extent="1-16" drill="0.35"/>
-<via x="60" y="16" extent="1-16" drill="0.35"/>
-<via x="60" y="12" extent="1-16" drill="0.35"/>
-<via x="60" y="8" extent="1-16" drill="0.35"/>
 <via x="54" y="2" extent="1-16" drill="0.35"/>
 <contactref element="DR2" pad="T"/>
 <contactref element="DR1" pad="T"/>
 <contactref element="DR3" pad="T"/>
 <contactref element="DR4" pad="T"/>
+<via x="4" y="44" extent="1-16" drill="0.35"/>
+<via x="10" y="62" extent="1-16" drill="0.35"/>
+<via x="14" y="62" extent="1-16" drill="0.35"/>
+<via x="18" y="62" extent="1-16" drill="0.35"/>
+<via x="22" y="62" extent="1-16" drill="0.35"/>
+<via x="26" y="62" extent="1-16" drill="0.35"/>
+<via x="30" y="62" extent="1-16" drill="0.35"/>
+<via x="34" y="62" extent="1-16" drill="0.35"/>
+<via x="38" y="62" extent="1-16" drill="0.35"/>
+<via x="42" y="62" extent="1-16" drill="0.35"/>
+<via x="46" y="62" extent="1-16" drill="0.35"/>
+<via x="50" y="62" extent="1-16" drill="0.35"/>
+<via x="54" y="62" extent="1-16" drill="0.35"/>
+<via x="8" y="60" extent="1-16" drill="0.35"/>
+<via x="12" y="60" extent="1-16" drill="0.35"/>
+<via x="16" y="60" extent="1-16" drill="0.35"/>
+<via x="20" y="60" extent="1-16" drill="0.35"/>
+<via x="24" y="60" extent="1-16" drill="0.35"/>
+<via x="28" y="60" extent="1-16" drill="0.35"/>
+<via x="32" y="60" extent="1-16" drill="0.35"/>
+<via x="36" y="60" extent="1-16" drill="0.35"/>
+<via x="40" y="60" extent="1-16" drill="0.35"/>
+<via x="44" y="60" extent="1-16" drill="0.35"/>
+<via x="48" y="60" extent="1-16" drill="0.35"/>
+<via x="52" y="60" extent="1-16" drill="0.35"/>
+<via x="6" y="58" extent="1-16" drill="0.35"/>
+<via x="10" y="58" extent="1-16" drill="0.35"/>
+<via x="14" y="58" extent="1-16" drill="0.35"/>
+<via x="18" y="58" extent="1-16" drill="0.35"/>
+<via x="22" y="58" extent="1-16" drill="0.35"/>
+<via x="26" y="58" extent="1-16" drill="0.35"/>
+<via x="30" y="58" extent="1-16" drill="0.35"/>
+<via x="34" y="58" extent="1-16" drill="0.35"/>
+<via x="38" y="58" extent="1-16" drill="0.35"/>
+<via x="42" y="58" extent="1-16" drill="0.35"/>
+<via x="46" y="58" extent="1-16" drill="0.35"/>
+<via x="50" y="58" extent="1-16" drill="0.35"/>
+<via x="54" y="58" extent="1-16" drill="0.35"/>
+<via x="8" y="56" extent="1-16" drill="0.35"/>
+<via x="12" y="56" extent="1-16" drill="0.35"/>
+<via x="16" y="56" extent="1-16" drill="0.35"/>
+<via x="20" y="56" extent="1-16" drill="0.35"/>
+<via x="24" y="56" extent="1-16" drill="0.35"/>
+<via x="28" y="56" extent="1-16" drill="0.35"/>
+<via x="32" y="56" extent="1-16" drill="0.35"/>
+<via x="36" y="56" extent="1-16" drill="0.35"/>
+<via x="40" y="56" extent="1-16" drill="0.35"/>
+<via x="44" y="56" extent="1-16" drill="0.35"/>
+<via x="48" y="56" extent="1-16" drill="0.35"/>
+<via x="52" y="56" extent="1-16" drill="0.35"/>
+<via x="2" y="54" extent="1-16" drill="0.35"/>
+<via x="6" y="54" extent="1-16" drill="0.35"/>
+<via x="10" y="54" extent="1-16" drill="0.35"/>
+<via x="14" y="54" extent="1-16" drill="0.35"/>
+<via x="18" y="54" extent="1-16" drill="0.35"/>
+<via x="22" y="54" extent="1-16" drill="0.35"/>
+<via x="26" y="54" extent="1-16" drill="0.35"/>
+<via x="30" y="54" extent="1-16" drill="0.35"/>
+<via x="34" y="54" extent="1-16" drill="0.35"/>
+<via x="38" y="54" extent="1-16" drill="0.35"/>
+<via x="42" y="54" extent="1-16" drill="0.35"/>
+<via x="46" y="54" extent="1-16" drill="0.35"/>
+<via x="50" y="54" extent="1-16" drill="0.35"/>
+<via x="54" y="54" extent="1-16" drill="0.35"/>
+<via x="4" y="52" extent="1-16" drill="0.35"/>
+<via x="8" y="52" extent="1-16" drill="0.35"/>
+<via x="12" y="52" extent="1-16" drill="0.35"/>
+<via x="16" y="52" extent="1-16" drill="0.35"/>
+<via x="20" y="52" extent="1-16" drill="0.35"/>
+<via x="24" y="52" extent="1-16" drill="0.35"/>
+<via x="28" y="52" extent="1-16" drill="0.35"/>
+<via x="32" y="52" extent="1-16" drill="0.35"/>
+<via x="36" y="52" extent="1-16" drill="0.35"/>
+<via x="40" y="52" extent="1-16" drill="0.35"/>
+<via x="44" y="52" extent="1-16" drill="0.35"/>
+<via x="48" y="52" extent="1-16" drill="0.35"/>
+<via x="52" y="52" extent="1-16" drill="0.35"/>
+<via x="2" y="50" extent="1-16" drill="0.35"/>
+<via x="6" y="50" extent="1-16" drill="0.35"/>
+<via x="10" y="50" extent="1-16" drill="0.35"/>
+<via x="14" y="50" extent="1-16" drill="0.35"/>
+<via x="18" y="50" extent="1-16" drill="0.35"/>
+<via x="22" y="50" extent="1-16" drill="0.35"/>
+<via x="26" y="50" extent="1-16" drill="0.35"/>
+<via x="30" y="50" extent="1-16" drill="0.35"/>
+<via x="34" y="50" extent="1-16" drill="0.35"/>
+<via x="38" y="50" extent="1-16" drill="0.35"/>
+<via x="42" y="50" extent="1-16" drill="0.35"/>
+<via x="46" y="50" extent="1-16" drill="0.35"/>
+<via x="50" y="50" extent="1-16" drill="0.35"/>
+<via x="54" y="50" extent="1-16" drill="0.35"/>
+<via x="4" y="48" extent="1-16" drill="0.35"/>
+<via x="8" y="48" extent="1-16" drill="0.35"/>
+<via x="12" y="48" extent="1-16" drill="0.35"/>
+<via x="16" y="48" extent="1-16" drill="0.35"/>
+<via x="20" y="48" extent="1-16" drill="0.35"/>
+<via x="24" y="48" extent="1-16" drill="0.35"/>
+<via x="28" y="48" extent="1-16" drill="0.35"/>
+<via x="32" y="48" extent="1-16" drill="0.35"/>
+<via x="36" y="48" extent="1-16" drill="0.35"/>
+<via x="40" y="48" extent="1-16" drill="0.35"/>
+<via x="44" y="48" extent="1-16" drill="0.35"/>
+<via x="48" y="48" extent="1-16" drill="0.35"/>
+<via x="52" y="48" extent="1-16" drill="0.35"/>
+<via x="2" y="46" extent="1-16" drill="0.35"/>
+<via x="6" y="46" extent="1-16" drill="0.35"/>
+<via x="10" y="46" extent="1-16" drill="0.35"/>
+<via x="14" y="46" extent="1-16" drill="0.35"/>
+<via x="18" y="46" extent="1-16" drill="0.35"/>
+<via x="22" y="46" extent="1-16" drill="0.35"/>
+<via x="26" y="46" extent="1-16" drill="0.35"/>
+<via x="30" y="46" extent="1-16" drill="0.35"/>
+<via x="34" y="46" extent="1-16" drill="0.35"/>
+<via x="38" y="46" extent="1-16" drill="0.35"/>
+<via x="42" y="46" extent="1-16" drill="0.35"/>
+<via x="46" y="46" extent="1-16" drill="0.35"/>
+<via x="50" y="46" extent="1-16" drill="0.35"/>
+<via x="54" y="46" extent="1-16" drill="0.35"/>
+<via x="4" y="56" extent="1-16" drill="0.35"/>
+<via x="56" y="44" extent="1-16" drill="0.35"/>
+<via x="60" y="44" extent="1-16" drill="0.35"/>
+<via x="64" y="44" extent="1-16" drill="0.35"/>
+<via x="68" y="44" extent="1-16" drill="0.35"/>
+<via x="58" y="42" extent="1-16" drill="0.35"/>
+<via x="62" y="42" extent="1-16" drill="0.35"/>
+<via x="66" y="42" extent="1-16" drill="0.35"/>
+<via x="70" y="42" extent="1-16" drill="0.35"/>
+<via x="56" y="40" extent="1-16" drill="0.35"/>
+<via x="60" y="40" extent="1-16" drill="0.35"/>
+<via x="64" y="40" extent="1-16" drill="0.35"/>
+<via x="68" y="40" extent="1-16" drill="0.35"/>
+<via x="58" y="38" extent="1-16" drill="0.35"/>
+<via x="62" y="38" extent="1-16" drill="0.35"/>
+<via x="66" y="38" extent="1-16" drill="0.35"/>
+<via x="70" y="38" extent="1-16" drill="0.35"/>
+<via x="56" y="36" extent="1-16" drill="0.35"/>
+<via x="60" y="36" extent="1-16" drill="0.35"/>
+<via x="64" y="36" extent="1-16" drill="0.35"/>
+<via x="68" y="36" extent="1-16" drill="0.35"/>
+<via x="58" y="18" extent="1-16" drill="0.35"/>
+<via x="62" y="18" extent="1-16" drill="0.35"/>
+<via x="66" y="18" extent="1-16" drill="0.35"/>
+<via x="70" y="18" extent="1-16" drill="0.35"/>
+<via x="56" y="16" extent="1-16" drill="0.35"/>
+<via x="60" y="16" extent="1-16" drill="0.35"/>
+<via x="64" y="16" extent="1-16" drill="0.35"/>
+<via x="68" y="16" extent="1-16" drill="0.35"/>
+<via x="58" y="14" extent="1-16" drill="0.35"/>
+<via x="62" y="14" extent="1-16" drill="0.35"/>
+<via x="66" y="14" extent="1-16" drill="0.35"/>
+<via x="70" y="14" extent="1-16" drill="0.35"/>
+<via x="56" y="12" extent="1-16" drill="0.35"/>
+<via x="60" y="12" extent="1-16" drill="0.35"/>
+<via x="64" y="12" extent="1-16" drill="0.35"/>
+<via x="68" y="12" extent="1-16" drill="0.35"/>
+<via x="58" y="26" extent="1-16" drill="0.35"/>
+<via x="62" y="26" extent="1-16" drill="0.35"/>
+<via x="66" y="26" extent="1-16" drill="0.35"/>
+<via x="70" y="26" extent="1-16" drill="0.35"/>
+<via x="56" y="24" extent="1-16" drill="0.35"/>
+<via x="60" y="24" extent="1-16" drill="0.35"/>
+<via x="64" y="24" extent="1-16" drill="0.35"/>
+<via x="68" y="24" extent="1-16" drill="0.35"/>
+<via x="58" y="22" extent="1-16" drill="0.35"/>
+<via x="62" y="22" extent="1-16" drill="0.35"/>
+<via x="66" y="22" extent="1-16" drill="0.35"/>
+<via x="70" y="22" extent="1-16" drill="0.35"/>
+<via x="56" y="20" extent="1-16" drill="0.35"/>
+<via x="60" y="20" extent="1-16" drill="0.35"/>
+<via x="64" y="20" extent="1-16" drill="0.35"/>
+<via x="68" y="20" extent="1-16" drill="0.35"/>
+<via x="58" y="34" extent="1-16" drill="0.35"/>
+<via x="62" y="34" extent="1-16" drill="0.35"/>
+<via x="66" y="34" extent="1-16" drill="0.35"/>
+<via x="70" y="34" extent="1-16" drill="0.35"/>
+<via x="56" y="32" extent="1-16" drill="0.35"/>
+<via x="60" y="32" extent="1-16" drill="0.35"/>
+<via x="64" y="32" extent="1-16" drill="0.35"/>
+<via x="68" y="32" extent="1-16" drill="0.35"/>
+<via x="58" y="30" extent="1-16" drill="0.35"/>
+<via x="62" y="30" extent="1-16" drill="0.35"/>
+<via x="66" y="30" extent="1-16" drill="0.35"/>
+<via x="70" y="30" extent="1-16" drill="0.35"/>
+<via x="56" y="28" extent="1-16" drill="0.35"/>
+<via x="60" y="28" extent="1-16" drill="0.35"/>
+<via x="64" y="28" extent="1-16" drill="0.35"/>
+<via x="68" y="28" extent="1-16" drill="0.35"/>
+<via x="58" y="10" extent="1-16" drill="0.35"/>
+<via x="62" y="10" extent="1-16" drill="0.35"/>
+<via x="66" y="10" extent="1-16" drill="0.35"/>
+<via x="70" y="10" extent="1-16" drill="0.35"/>
+<via x="56" y="8" extent="1-16" drill="0.35"/>
+<via x="60" y="8" extent="1-16" drill="0.35"/>
+<via x="64" y="8" extent="1-16" drill="0.35"/>
+<via x="68" y="8" extent="1-16" drill="0.35"/>
+<via x="58" y="2" extent="1-16" drill="0.35"/>
+<via x="62" y="2" extent="1-16" drill="0.35"/>
+<via x="66" y="2" extent="1-16" drill="0.35"/>
+<via x="58" y="6" extent="1-16" drill="0.35"/>
+<via x="62" y="6" extent="1-16" drill="0.35"/>
+<via x="66" y="6" extent="1-16" drill="0.35"/>
+<via x="56" y="4" extent="1-16" drill="0.35"/>
+<via x="60" y="4" extent="1-16" drill="0.35"/>
+<via x="64" y="4" extent="1-16" drill="0.35"/>
+<via x="68" y="4" extent="1-16" drill="0.35"/>
+<via x="70" y="6" extent="1-16" drill="0.35"/>
+<via x="70" y="2" extent="1-16" drill="0.35"/>
+<via x="58" y="62" extent="1-16" drill="0.35"/>
+<via x="62" y="62" extent="1-16" drill="0.35"/>
+<via x="66" y="62" extent="1-16" drill="0.35"/>
+<via x="70" y="62" extent="1-16" drill="0.35"/>
+<via x="56" y="60" extent="1-16" drill="0.35"/>
+<via x="60" y="60" extent="1-16" drill="0.35"/>
+<via x="64" y="60" extent="1-16" drill="0.35"/>
+<via x="68" y="60" extent="1-16" drill="0.35"/>
+<via x="58" y="58" extent="1-16" drill="0.35"/>
+<via x="62" y="58" extent="1-16" drill="0.35"/>
+<via x="66" y="58" extent="1-16" drill="0.35"/>
+<via x="70" y="58" extent="1-16" drill="0.35"/>
+<via x="56" y="56" extent="1-16" drill="0.35"/>
+<via x="60" y="56" extent="1-16" drill="0.35"/>
+<via x="64" y="56" extent="1-16" drill="0.35"/>
+<via x="68" y="56" extent="1-16" drill="0.35"/>
+<via x="58" y="54" extent="1-16" drill="0.35"/>
+<via x="62" y="54" extent="1-16" drill="0.35"/>
+<via x="66" y="54" extent="1-16" drill="0.35"/>
+<via x="70" y="54" extent="1-16" drill="0.35"/>
+<via x="56" y="52" extent="1-16" drill="0.35"/>
+<via x="60" y="52" extent="1-16" drill="0.35"/>
+<via x="64" y="52" extent="1-16" drill="0.35"/>
+<via x="68" y="52" extent="1-16" drill="0.35"/>
+<via x="58" y="50" extent="1-16" drill="0.35"/>
+<via x="62" y="50" extent="1-16" drill="0.35"/>
+<via x="66" y="50" extent="1-16" drill="0.35"/>
+<via x="70" y="50" extent="1-16" drill="0.35"/>
+<via x="56" y="48" extent="1-16" drill="0.35"/>
+<via x="60" y="48" extent="1-16" drill="0.35"/>
+<via x="64" y="48" extent="1-16" drill="0.35"/>
+<via x="68" y="48" extent="1-16" drill="0.35"/>
+<via x="58" y="46" extent="1-16" drill="0.35"/>
+<via x="62" y="46" extent="1-16" drill="0.35"/>
+<via x="66" y="46" extent="1-16" drill="0.35"/>
+<via x="70" y="46" extent="1-16" drill="0.35"/>
+<via x="72" y="44" extent="1-16" drill="0.35"/>
+<via x="76" y="44" extent="1-16" drill="0.35"/>
+<via x="80" y="44" extent="1-16" drill="0.35"/>
+<via x="84" y="44" extent="1-16" drill="0.35"/>
+<via x="74" y="42" extent="1-16" drill="0.35"/>
+<via x="78" y="42" extent="1-16" drill="0.35"/>
+<via x="82" y="42" extent="1-16" drill="0.35"/>
+<via x="86" y="42" extent="1-16" drill="0.35"/>
+<via x="72" y="40" extent="1-16" drill="0.35"/>
+<via x="76" y="40" extent="1-16" drill="0.35"/>
+<via x="80" y="40" extent="1-16" drill="0.35"/>
+<via x="84" y="40" extent="1-16" drill="0.35"/>
+<via x="74" y="38" extent="1-16" drill="0.35"/>
+<via x="78" y="38" extent="1-16" drill="0.35"/>
+<via x="82" y="38" extent="1-16" drill="0.35"/>
+<via x="86" y="38" extent="1-16" drill="0.35"/>
+<via x="72" y="36" extent="1-16" drill="0.35"/>
+<via x="76" y="36" extent="1-16" drill="0.35"/>
+<via x="80" y="36" extent="1-16" drill="0.35"/>
+<via x="84" y="36" extent="1-16" drill="0.35"/>
+<via x="74" y="18" extent="1-16" drill="0.35"/>
+<via x="78" y="18" extent="1-16" drill="0.35"/>
+<via x="82" y="18" extent="1-16" drill="0.35"/>
+<via x="86" y="18" extent="1-16" drill="0.35"/>
+<via x="72" y="16" extent="1-16" drill="0.35"/>
+<via x="76" y="16" extent="1-16" drill="0.35"/>
+<via x="80" y="16" extent="1-16" drill="0.35"/>
+<via x="84" y="16" extent="1-16" drill="0.35"/>
+<via x="74" y="14" extent="1-16" drill="0.35"/>
+<via x="78" y="14" extent="1-16" drill="0.35"/>
+<via x="82" y="14" extent="1-16" drill="0.35"/>
+<via x="86" y="14" extent="1-16" drill="0.35"/>
+<via x="72" y="12" extent="1-16" drill="0.35"/>
+<via x="76" y="12" extent="1-16" drill="0.35"/>
+<via x="80" y="12" extent="1-16" drill="0.35"/>
+<via x="84" y="12" extent="1-16" drill="0.35"/>
+<via x="74" y="26" extent="1-16" drill="0.35"/>
+<via x="78" y="26" extent="1-16" drill="0.35"/>
+<via x="82" y="26" extent="1-16" drill="0.35"/>
+<via x="86" y="26" extent="1-16" drill="0.35"/>
+<via x="72" y="24" extent="1-16" drill="0.35"/>
+<via x="76" y="24" extent="1-16" drill="0.35"/>
+<via x="80" y="24" extent="1-16" drill="0.35"/>
+<via x="84" y="24" extent="1-16" drill="0.35"/>
+<via x="74" y="22" extent="1-16" drill="0.35"/>
+<via x="78" y="22" extent="1-16" drill="0.35"/>
+<via x="82" y="22" extent="1-16" drill="0.35"/>
+<via x="86" y="22" extent="1-16" drill="0.35"/>
+<via x="72" y="20" extent="1-16" drill="0.35"/>
+<via x="76" y="20" extent="1-16" drill="0.35"/>
+<via x="80" y="20" extent="1-16" drill="0.35"/>
+<via x="84" y="20" extent="1-16" drill="0.35"/>
+<via x="74" y="34" extent="1-16" drill="0.35"/>
+<via x="78" y="34" extent="1-16" drill="0.35"/>
+<via x="82" y="34" extent="1-16" drill="0.35"/>
+<via x="86" y="34" extent="1-16" drill="0.35"/>
+<via x="72" y="32" extent="1-16" drill="0.35"/>
+<via x="76" y="32" extent="1-16" drill="0.35"/>
+<via x="80" y="32" extent="1-16" drill="0.35"/>
+<via x="84" y="32" extent="1-16" drill="0.35"/>
+<via x="74" y="30" extent="1-16" drill="0.35"/>
+<via x="78" y="30" extent="1-16" drill="0.35"/>
+<via x="82" y="30" extent="1-16" drill="0.35"/>
+<via x="86" y="30" extent="1-16" drill="0.35"/>
+<via x="72" y="28" extent="1-16" drill="0.35"/>
+<via x="76" y="28" extent="1-16" drill="0.35"/>
+<via x="80" y="28" extent="1-16" drill="0.35"/>
+<via x="84" y="28" extent="1-16" drill="0.35"/>
+<via x="74" y="10" extent="1-16" drill="0.35"/>
+<via x="78" y="10" extent="1-16" drill="0.35"/>
+<via x="82" y="10" extent="1-16" drill="0.35"/>
+<via x="86" y="10" extent="1-16" drill="0.35"/>
+<via x="72" y="8" extent="1-16" drill="0.35"/>
+<via x="76" y="8" extent="1-16" drill="0.35"/>
+<via x="80" y="8" extent="1-16" drill="0.35"/>
+<via x="84" y="8" extent="1-16" drill="0.35"/>
+<via x="74" y="2" extent="1-16" drill="0.35"/>
+<via x="78" y="2" extent="1-16" drill="0.35"/>
+<via x="82" y="2" extent="1-16" drill="0.35"/>
+<via x="74" y="6" extent="1-16" drill="0.35"/>
+<via x="78" y="6" extent="1-16" drill="0.35"/>
+<via x="82" y="6" extent="1-16" drill="0.35"/>
+<via x="72" y="4" extent="1-16" drill="0.35"/>
+<via x="76" y="4" extent="1-16" drill="0.35"/>
+<via x="80" y="4" extent="1-16" drill="0.35"/>
+<via x="84" y="4" extent="1-16" drill="0.35"/>
+<via x="86" y="6" extent="1-16" drill="0.35"/>
+<via x="86" y="2" extent="1-16" drill="0.35"/>
+<via x="74" y="62" extent="1-16" drill="0.35"/>
+<via x="78" y="62" extent="1-16" drill="0.35"/>
+<via x="82" y="62" extent="1-16" drill="0.35"/>
+<via x="86" y="62" extent="1-16" drill="0.35"/>
+<via x="72" y="60" extent="1-16" drill="0.35"/>
+<via x="76" y="60" extent="1-16" drill="0.35"/>
+<via x="80" y="60" extent="1-16" drill="0.35"/>
+<via x="84" y="60" extent="1-16" drill="0.35"/>
+<via x="74" y="58" extent="1-16" drill="0.35"/>
+<via x="78" y="58" extent="1-16" drill="0.35"/>
+<via x="82" y="58" extent="1-16" drill="0.35"/>
+<via x="86" y="58" extent="1-16" drill="0.35"/>
+<via x="72" y="56" extent="1-16" drill="0.35"/>
+<via x="76" y="56" extent="1-16" drill="0.35"/>
+<via x="80" y="56" extent="1-16" drill="0.35"/>
+<via x="84" y="56" extent="1-16" drill="0.35"/>
+<via x="74" y="54" extent="1-16" drill="0.35"/>
+<via x="78" y="54" extent="1-16" drill="0.35"/>
+<via x="82" y="54" extent="1-16" drill="0.35"/>
+<via x="86" y="54" extent="1-16" drill="0.35"/>
+<via x="72" y="52" extent="1-16" drill="0.35"/>
+<via x="76" y="52" extent="1-16" drill="0.35"/>
+<via x="80" y="52" extent="1-16" drill="0.35"/>
+<via x="84" y="52" extent="1-16" drill="0.35"/>
+<via x="74" y="50" extent="1-16" drill="0.35"/>
+<via x="78" y="50" extent="1-16" drill="0.35"/>
+<via x="82" y="50" extent="1-16" drill="0.35"/>
+<via x="86" y="50" extent="1-16" drill="0.35"/>
+<via x="72" y="48" extent="1-16" drill="0.35"/>
+<via x="76" y="48" extent="1-16" drill="0.35"/>
+<via x="80" y="48" extent="1-16" drill="0.35"/>
+<via x="84" y="48" extent="1-16" drill="0.35"/>
+<via x="74" y="46" extent="1-16" drill="0.35"/>
+<via x="78" y="46" extent="1-16" drill="0.35"/>
+<via x="82" y="46" extent="1-16" drill="0.35"/>
+<via x="86" y="46" extent="1-16" drill="0.35"/>
+<via x="90" y="46" extent="1-16" drill="0.35"/>
+<via x="88" y="44" extent="1-16" drill="0.35"/>
+<via x="92" y="44" extent="1-16" drill="0.35"/>
+<via x="90" y="42" extent="1-16" drill="0.35"/>
+<via x="88" y="40" extent="1-16" drill="0.35"/>
+<via x="92" y="40" extent="1-16" drill="0.35"/>
+<via x="90" y="38" extent="1-16" drill="0.35"/>
+<via x="88" y="20" extent="1-16" drill="0.35"/>
+<via x="92" y="20" extent="1-16" drill="0.35"/>
+<via x="90" y="18" extent="1-16" drill="0.35"/>
+<via x="88" y="16" extent="1-16" drill="0.35"/>
+<via x="92" y="16" extent="1-16" drill="0.35"/>
+<via x="90" y="14" extent="1-16" drill="0.35"/>
+<via x="88" y="28" extent="1-16" drill="0.35"/>
+<via x="92" y="28" extent="1-16" drill="0.35"/>
+<via x="90" y="26" extent="1-16" drill="0.35"/>
+<via x="88" y="24" extent="1-16" drill="0.35"/>
+<via x="92" y="24" extent="1-16" drill="0.35"/>
+<via x="90" y="22" extent="1-16" drill="0.35"/>
+<via x="88" y="36" extent="1-16" drill="0.35"/>
+<via x="92" y="36" extent="1-16" drill="0.35"/>
+<via x="90" y="34" extent="1-16" drill="0.35"/>
+<via x="88" y="32" extent="1-16" drill="0.35"/>
+<via x="92" y="32" extent="1-16" drill="0.35"/>
+<via x="90" y="30" extent="1-16" drill="0.35"/>
+<via x="88" y="12" extent="1-16" drill="0.35"/>
+<via x="92" y="12" extent="1-16" drill="0.35"/>
+<via x="90" y="10" extent="1-16" drill="0.35"/>
+<via x="88" y="8" extent="1-16" drill="0.35"/>
+<via x="92" y="8" extent="1-16" drill="0.35"/>
+<via x="88" y="56" extent="1-16" drill="0.35"/>
+<via x="92" y="56" extent="1-16" drill="0.35"/>
+<via x="90" y="54" extent="1-16" drill="0.35"/>
+<via x="88" y="52" extent="1-16" drill="0.35"/>
+<via x="92" y="52" extent="1-16" drill="0.35"/>
+<via x="90" y="50" extent="1-16" drill="0.35"/>
+<via x="88" y="48" extent="1-16" drill="0.35"/>
+<via x="92" y="48" extent="1-16" drill="0.35"/>
 </signal>
 </signals>
 <mfgpreviewcolors>
