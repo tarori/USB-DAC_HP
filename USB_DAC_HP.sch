@@ -1658,10 +1658,10 @@ grid 5.08 mm, diameter 13 mm</description>
 <wire x1="6.5" y1="2.5" x2="6.5" y2="-2.5" width="0.127" layer="21"/>
 </package>
 <package name="2012-CM">
-<smd name="4" x="-1" y="0.4" dx="0.9" dy="0.4" layer="1"/>
-<smd name="1" x="-1" y="-0.4" dx="0.9" dy="0.4" layer="1"/>
-<smd name="2" x="1" y="-0.4" dx="0.9" dy="0.4" layer="1"/>
-<smd name="3" x="1" y="0.4" dx="0.9" dy="0.4" layer="1"/>
+<smd name="4" x="-1" y="0.4" dx="0.9" dy="0.36" layer="1"/>
+<smd name="1" x="-1" y="-0.4" dx="0.9" dy="0.36" layer="1"/>
+<smd name="2" x="1" y="-0.4" dx="0.9" dy="0.36" layer="1"/>
+<smd name="3" x="1" y="0.4" dx="0.9" dy="0.36" layer="1"/>
 <wire x1="-1" y1="0.6" x2="-1" y2="-0.6" width="0.127" layer="21"/>
 <wire x1="-1" y1="-0.6" x2="1" y2="-0.6" width="0.127" layer="21"/>
 <wire x1="1" y1="-0.6" x2="1" y2="0.6" width="0.127" layer="21"/>
@@ -4088,7 +4088,7 @@ Source: http://www.rohm.com/products/databook/motor/pdf/bd623x_series-e.pdf</des
 <pin name="+IN" x="-7.62" y="2.54" visible="pad" length="short" direction="in"/>
 <pin name="OUT" x="7.62" y="0" visible="pad" length="short" direction="out" rot="R180"/>
 </symbol>
-<symbol name="OPA1622_PWR">
+<symbol name="PWR+-GEN">
 <text x="1.27" y="3.175" size="0.8128" layer="94" rot="R90">V+</text>
 <text x="1.27" y="-4.445" size="0.8128" layer="94" rot="R90">V-</text>
 <pin name="V+" x="0" y="7.62" visible="pad" length="middle" direction="in" rot="R270"/>
@@ -4710,7 +4710,7 @@ Source: http://www.rohm.com/products/databook/motor/pdf/bd623x_series-e.pdf</des
 <gates>
 <gate name="G$1" symbol="OPAMP" x="0" y="0"/>
 <gate name="G$2" symbol="OPAMP" x="0" y="-12.7"/>
-<gate name="G$3" symbol="OPA1622_PWR" x="15.24" y="-7.62" addlevel="request"/>
+<gate name="G$3" symbol="PWR+-GEN" x="15.24" y="-7.62" addlevel="request"/>
 </gates>
 <devices>
 <device name="" package="OPA1622">
@@ -5850,7 +5850,7 @@ In this library the device names are the same as the pin names of the symbols, t
 <part name="R23" library="my_rcl" deviceset="R" device="-1608" value="330"/>
 <part name="R21" library="my_rcl" deviceset="R" device="-1608" value="3.3k"/>
 <part name="SUPPLY54" library="my_supply" deviceset="GND" device=""/>
-<part name="IC15" library="my_ic" deviceset="OPA-DIFF" device="" value="OPA1632"/>
+<part name="IC15" library="my_ic" deviceset="OPA-DIFF" device="" value="OPA1633"/>
 <part name="R50" library="my_rcl" deviceset="R" device="-1608" value="360"/>
 <part name="R51" library="my_rcl" deviceset="R" device="-1608" value="360"/>
 <part name="C89" library="my_rcl" deviceset="C" device="-2012W" value="10n"/>
@@ -5927,7 +5927,7 @@ In this library the device names are the same as the pin names of the symbols, t
 <part name="FB9" library="my_rcl" deviceset="FB" device="-2520" value="FB"/>
 <part name="TP7" library="my_connector" deviceset="TESTPIN" device="" value="RN"/>
 <part name="TP8" library="my_connector" deviceset="TESTPIN" device="" value="RP"/>
-<part name="IC16" library="my_ic" deviceset="OPA-DIFF" device="" value="OPA1632"/>
+<part name="IC16" library="my_ic" deviceset="OPA-DIFF" device="" value="OPA1633"/>
 <part name="R52" library="my_rcl" deviceset="R" device="-1608" value="360"/>
 <part name="R53" library="my_rcl" deviceset="R" device="-1608" value="360"/>
 <part name="C91" library="my_rcl" deviceset="C" device="-2012W" value="10n"/>
@@ -6101,7 +6101,6 @@ In this library the device names are the same as the pin names of the symbols, t
 <part name="SUPPLY125" library="my_supply" deviceset="GND" device=""/>
 <part name="SUPPLY126" library="my_supply" deviceset="GND" device=""/>
 <part name="IC19" library="my_ic" deviceset="TPS7A47" device=""/>
-<part name="SUPPLY243" library="my_supply" deviceset="GND" device=""/>
 <part name="SUPPLY244" library="my_supply" deviceset="GND" device=""/>
 <part name="C120" library="my_rcl" deviceset="C" device="-3216" value="10u"/>
 <part name="R31" library="my_rcl" deviceset="R" device="-1005" value="39"/>
@@ -6127,6 +6126,9 @@ In this library the device names are the same as the pin names of the symbols, t
 <part name="DR3" library="my_connector" deviceset="HOLE-3.2C" device=""/>
 <part name="R34" library="my_rcl" deviceset="R" device="-1005" value="50"/>
 <part name="SUPPLY250" library="my_supply" deviceset="GND" device=""/>
+<part name="SUPPLY243" library="my_supply" deviceset="GND" device=""/>
+<part name="SUPPLY251" library="my_supply" deviceset="GND" device=""/>
+<part name="SUPPLY252" library="my_supply" deviceset="GND" device=""/>
 </parts>
 <sheets>
 <sheet>
@@ -7571,7 +7573,6 @@ to GND here</text>
 <attribute name="NAME" x="317.5" y="252.73" size="1.778" layer="95"/>
 <attribute name="VALUE" x="317.5" y="218.44" size="1.778" layer="96"/>
 </instance>
-<instance part="SUPPLY243" gate="GND" x="307.34" y="226.06" smashed="yes" rot="R270"/>
 <instance part="SUPPLY244" gate="GND" x="340.36" y="220.98" smashed="yes"/>
 <instance part="C120" gate="G$1" x="342.9" y="226.06" smashed="yes">
 <attribute name="NAME" x="344.17" y="226.695" size="1.778" layer="95"/>
@@ -7648,6 +7649,9 @@ to GND here</text>
 <attribute name="VALUE" x="165.735" y="203.2" size="1.778" layer="96" rot="R90"/>
 </instance>
 <instance part="SUPPLY250" gate="GND" x="162.56" y="198.12" smashed="yes"/>
+<instance part="SUPPLY243" gate="GND" x="307.34" y="241.3" smashed="yes" rot="R270"/>
+<instance part="SUPPLY251" gate="GND" x="307.34" y="231.14" smashed="yes" rot="R270"/>
+<instance part="SUPPLY252" gate="GND" x="307.34" y="228.6" smashed="yes" rot="R270"/>
 </instances>
 <busses>
 </busses>
@@ -8600,10 +8604,6 @@ to GND here</text>
 <pinref part="SUPPLY126" gate="GND" pin="GND"/>
 </segment>
 <segment>
-<pinref part="IC19" gate="G$1" pin="6V4@1"/>
-<pinref part="SUPPLY243" gate="GND" pin="GND"/>
-</segment>
-<segment>
 <pinref part="IC19" gate="G$1" pin="GND"/>
 <pinref part="SUPPLY244" gate="GND" pin="GND"/>
 <pinref part="C120" gate="G$1" pin="2"/>
@@ -8637,6 +8637,18 @@ to GND here</text>
 <segment>
 <pinref part="R34" gate="G$1" pin="1"/>
 <pinref part="SUPPLY250" gate="GND" pin="GND"/>
+</segment>
+<segment>
+<pinref part="IC19" gate="G$1" pin="0P1"/>
+<pinref part="SUPPLY243" gate="GND" pin="GND"/>
+</segment>
+<segment>
+<pinref part="IC19" gate="G$1" pin="1V6"/>
+<pinref part="SUPPLY251" gate="GND" pin="GND"/>
+</segment>
+<segment>
+<pinref part="IC19" gate="G$1" pin="3V2"/>
+<pinref part="SUPPLY252" gate="GND" pin="GND"/>
 </segment>
 </net>
 <net name="USB_VBUS" class="0">
