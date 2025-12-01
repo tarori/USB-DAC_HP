@@ -175,14 +175,14 @@
 </layers>
 <board>
 <plain>
-<wire x1="0" y1="2" x2="0" y2="62" width="0.127" layer="20"/>
-<wire x1="2" y1="64" x2="93" y2="64" width="0.127" layer="20"/>
-<wire x1="95" y1="62" x2="95" y2="2" width="0.127" layer="20"/>
-<wire x1="93" y1="0" x2="2" y2="0" width="0.127" layer="20"/>
-<wire x1="0" y1="62" x2="2" y2="64" width="0.127" layer="20" curve="-90"/>
-<wire x1="93" y1="64" x2="95" y2="62" width="0.127" layer="20" curve="-90"/>
-<wire x1="2" y1="0" x2="0" y2="2" width="0.127" layer="20" curve="-90"/>
-<wire x1="95" y1="2" x2="93" y2="0" width="0.127" layer="20" curve="-90"/>
+<wire x1="0" y1="3" x2="0" y2="61" width="0.127" layer="20"/>
+<wire x1="3" y1="64" x2="92" y2="64" width="0.127" layer="20"/>
+<wire x1="95" y1="61" x2="95" y2="3" width="0.127" layer="20"/>
+<wire x1="92" y1="0" x2="3" y2="0" width="0.127" layer="20"/>
+<wire x1="0" y1="61" x2="3" y2="64" width="0.127" layer="20" curve="-90"/>
+<wire x1="92" y1="64" x2="95" y2="61" width="0.127" layer="20" curve="-90"/>
+<wire x1="3" y1="0" x2="0" y2="3" width="0.127" layer="20" curve="-90"/>
+<wire x1="95" y1="3" x2="92" y2="0" width="0.127" layer="20" curve="-90"/>
 <dimension x1="0" y1="64" x2="0" y2="0" x3="-2" y3="32" textsize="1.778" layer="47"/>
 <dimension x1="0" y1="0" x2="95" y2="0" x3="47.5" y3="-4" textsize="1.778" layer="47" dtype="horizontal"/>
 </plain>
