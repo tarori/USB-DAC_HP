@@ -4956,6 +4956,8 @@ In this library the device names are the same as the pin names of the symbols, t
 <part name="C34" library="my_rcl" deviceset="C" device="-1005" value="0.1u"/>
 <part name="C35" library="my_rcl" deviceset="C" device="-1005" value="0.1u"/>
 <part name="DR1" library="my_connector" deviceset="HOLE-3.2" device=""/>
+<part name="DR2" library="my_connector" deviceset="HOLE-3.2" device=""/>
+<part name="DR5" library="my_connector" deviceset="HOLE-3.2" device=""/>
 </parts>
 <sheets>
 <sheet>
@@ -5836,6 +5838,14 @@ to GND here</text>
 <instance part="DR1" gate="G$1" x="271.78" y="198.12" smashed="yes">
 <attribute name="NAME" x="271.78" y="199.39" size="1.778" layer="95"/>
 <attribute name="VALUE" x="271.78" y="195.58" size="1.778" layer="96"/>
+</instance>
+<instance part="DR2" gate="G$1" x="271.78" y="187.96" smashed="yes">
+<attribute name="NAME" x="271.78" y="189.23" size="1.778" layer="95"/>
+<attribute name="VALUE" x="271.78" y="185.42" size="1.778" layer="96"/>
+</instance>
+<instance part="DR5" gate="G$1" x="259.08" y="198.12" smashed="yes">
+<attribute name="NAME" x="259.08" y="199.39" size="1.778" layer="95"/>
+<attribute name="VALUE" x="259.08" y="195.58" size="1.778" layer="96"/>
 </instance>
 </instances>
 <busses>
