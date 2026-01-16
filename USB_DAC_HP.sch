@@ -5712,7 +5712,7 @@ In this library the device names are the same as the pin names of the symbols, t
 <part name="Q5" library="my_ic" deviceset="NPN" device="2SC3325" value="NPN"/>
 <part name="SUPPLY5" library="my_supply" deviceset="GND" device=""/>
 <part name="SUPPLY6" library="my_supply" deviceset="GND" device=""/>
-<part name="R42" library="my_rcl" deviceset="R" device="-1608" value="1k"/>
+<part name="R42" library="my_rcl" deviceset="R" device="-1608" value="510"/>
 <part name="R46" library="my_rcl" deviceset="R" device="-1608W" value="360"/>
 <part name="SUPPLY70" library="my_supply" deviceset="GND" device=""/>
 <part name="D5" library="my_rcl" deviceset="ZENER" device="-SMD" value="5.1V"/>
@@ -5720,7 +5720,7 @@ In this library the device names are the same as the pin names of the symbols, t
 <part name="SUPPLY71" library="my_supply" deviceset="GND" device=""/>
 <part name="Q2" library="my_ic" deviceset="NPN" device="2SC3325" value="NPN"/>
 <part name="Q4" library="my_ic" deviceset="NPN" device="-SOT89" value="NPN"/>
-<part name="R43" library="my_rcl" deviceset="R" device="-1608" value="1k"/>
+<part name="R43" library="my_rcl" deviceset="R" device="-1608" value="510"/>
 <part name="Q6" library="my_ic" deviceset="PNP" device="2SA1313" value="PNP"/>
 <part name="R47" library="my_rcl" deviceset="R" device="-1608W" value="360"/>
 <part name="D6" library="my_rcl" deviceset="ZENER" device="-SMD" value="5.1V"/>
@@ -6028,7 +6028,7 @@ In this library the device names are the same as the pin names of the symbols, t
 <part name="Q11" library="my_ic" deviceset="NPN" device="2SC3325" value="NPN"/>
 <part name="SUPPLY214" library="my_supply" deviceset="GND" device=""/>
 <part name="SUPPLY215" library="my_supply" deviceset="GND" device=""/>
-<part name="R48" library="my_rcl" deviceset="R" device="-1608" value="1k"/>
+<part name="R48" library="my_rcl" deviceset="R" device="-1608" value="510"/>
 <part name="R60" library="my_rcl" deviceset="R" device="-1608W" value="360"/>
 <part name="SUPPLY216" library="my_supply" deviceset="GND" device=""/>
 <part name="D7" library="my_rcl" deviceset="ZENER" device="-SMD" value="5.1V"/>
@@ -6036,7 +6036,7 @@ In this library the device names are the same as the pin names of the symbols, t
 <part name="SUPPLY217" library="my_supply" deviceset="GND" device=""/>
 <part name="Q8" library="my_ic" deviceset="NPN" device="2SC3325" value="NPN"/>
 <part name="Q10" library="my_ic" deviceset="NPN" device="-SOT89" value="NPN"/>
-<part name="R49" library="my_rcl" deviceset="R" device="-1608" value="1k"/>
+<part name="R49" library="my_rcl" deviceset="R" device="-1608" value="510"/>
 <part name="Q12" library="my_ic" deviceset="PNP" device="2SA1313" value="PNP"/>
 <part name="R61" library="my_rcl" deviceset="R" device="-1608W" value="360"/>
 <part name="D8" library="my_rcl" deviceset="ZENER" device="-SMD" value="5.1V"/>
@@ -6201,6 +6201,7 @@ In this library the device names are the same as the pin names of the symbols, t
 <part name="C134" library="my_rcl" deviceset="C" device="-1608" value="100p"/>
 <part name="R79" library="my_rcl" deviceset="R" device="-1608" value="51"/>
 <part name="SUPPLY261" library="my_supply" deviceset="GND" device=""/>
+<part name="SUPPLY262" library="my_supply" deviceset="PGND" device=""/>
 </parts>
 <sheets>
 <sheet>
@@ -7803,6 +7804,7 @@ to GND here</text>
 <attribute name="VALUE" x="678.815" y="45.72" size="1.778" layer="96" rot="R90"/>
 </instance>
 <instance part="SUPPLY261" gate="GND" x="675.64" y="35.56" smashed="yes"/>
+<instance part="SUPPLY262" gate="G$1" x="33.02" y="200.66" smashed="yes"/>
 </instances>
 <busses>
 </busses>
@@ -11573,6 +11575,10 @@ to GND here</text>
 <wire x1="60.96" y1="172.72" x2="63.5" y2="172.72" width="0.1524" layer="91"/>
 <pinref part="SUPPLY223" gate="G$1" pin="PGND"/>
 <wire x1="63.5" y1="172.72" x2="63.5" y2="170.18" width="0.1524" layer="91"/>
+</segment>
+<segment>
+<pinref part="IC1" gate="G$1" pin="GND"/>
+<pinref part="SUPPLY262" gate="G$1" pin="PGND"/>
 </segment>
 </net>
 <net name="N$39" class="0">
