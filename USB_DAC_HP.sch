@@ -8,34 +8,34 @@
 </settings>
 <grid distance="0.05" unitdist="inch" unit="inch" style="lines" multiple="2" display="yes" altdistance="0.01" altunitdist="inch" altunit="inch"/>
 <layers>
-<layer number="1" name="Top" color="4" fill="1" visible="no" active="no"/>
-<layer number="2" name="Route2" color="16" fill="1" visible="no" active="no"/>
-<layer number="3" name="Route3" color="17" fill="1" visible="no" active="no"/>
-<layer number="4" name="Route4" color="18" fill="1" visible="no" active="no"/>
-<layer number="5" name="Route5" color="19" fill="1" visible="no" active="no"/>
-<layer number="6" name="Route6" color="25" fill="1" visible="no" active="no"/>
-<layer number="7" name="Route7" color="26" fill="1" visible="no" active="no"/>
-<layer number="8" name="Route8" color="27" fill="1" visible="no" active="no"/>
-<layer number="9" name="Route9" color="28" fill="1" visible="no" active="no"/>
-<layer number="10" name="Route10" color="29" fill="1" visible="no" active="no"/>
-<layer number="11" name="Route11" color="30" fill="1" visible="no" active="no"/>
-<layer number="12" name="Route12" color="20" fill="1" visible="no" active="no"/>
-<layer number="13" name="Route13" color="21" fill="1" visible="no" active="no"/>
-<layer number="14" name="Route14" color="22" fill="1" visible="no" active="no"/>
-<layer number="15" name="Route15" color="23" fill="1" visible="no" active="no"/>
-<layer number="16" name="Bottom" color="1" fill="1" visible="no" active="no"/>
-<layer number="17" name="Pads" color="2" fill="1" visible="no" active="no"/>
-<layer number="18" name="Vias" color="2" fill="1" visible="no" active="no"/>
-<layer number="19" name="Unrouted" color="6" fill="1" visible="no" active="no"/>
-<layer number="20" name="Dimension" color="24" fill="1" visible="no" active="no"/>
-<layer number="21" name="tPlace" color="7" fill="1" visible="no" active="no"/>
-<layer number="22" name="bPlace" color="7" fill="1" visible="no" active="no"/>
-<layer number="23" name="tOrigins" color="15" fill="1" visible="no" active="no"/>
-<layer number="24" name="bOrigins" color="15" fill="1" visible="no" active="no"/>
-<layer number="25" name="tNames" color="7" fill="1" visible="no" active="no"/>
-<layer number="26" name="bNames" color="7" fill="1" visible="no" active="no"/>
-<layer number="27" name="tValues" color="7" fill="1" visible="no" active="no"/>
-<layer number="28" name="bValues" color="7" fill="1" visible="no" active="no"/>
+<layer number="1" name="Top" color="4" fill="1" visible="yes" active="no"/>
+<layer number="2" name="Route2" color="16" fill="1" visible="yes" active="no"/>
+<layer number="3" name="Route3" color="17" fill="1" visible="yes" active="no"/>
+<layer number="4" name="Route4" color="18" fill="1" visible="yes" active="no"/>
+<layer number="5" name="Route5" color="19" fill="1" visible="yes" active="no"/>
+<layer number="6" name="Route6" color="25" fill="1" visible="yes" active="no"/>
+<layer number="7" name="Route7" color="26" fill="1" visible="yes" active="no"/>
+<layer number="8" name="Route8" color="27" fill="1" visible="yes" active="no"/>
+<layer number="9" name="Route9" color="28" fill="1" visible="yes" active="no"/>
+<layer number="10" name="Route10" color="29" fill="1" visible="yes" active="no"/>
+<layer number="11" name="Route11" color="30" fill="1" visible="yes" active="no"/>
+<layer number="12" name="Route12" color="20" fill="1" visible="yes" active="no"/>
+<layer number="13" name="Route13" color="21" fill="1" visible="yes" active="no"/>
+<layer number="14" name="Route14" color="22" fill="1" visible="yes" active="no"/>
+<layer number="15" name="Route15" color="23" fill="1" visible="yes" active="no"/>
+<layer number="16" name="Bottom" color="1" fill="1" visible="yes" active="no"/>
+<layer number="17" name="Pads" color="2" fill="1" visible="yes" active="no"/>
+<layer number="18" name="Vias" color="2" fill="1" visible="yes" active="no"/>
+<layer number="19" name="Unrouted" color="6" fill="1" visible="yes" active="no"/>
+<layer number="20" name="Dimension" color="24" fill="1" visible="yes" active="no"/>
+<layer number="21" name="tPlace" color="7" fill="1" visible="yes" active="no"/>
+<layer number="22" name="bPlace" color="7" fill="1" visible="yes" active="no"/>
+<layer number="23" name="tOrigins" color="15" fill="1" visible="yes" active="no"/>
+<layer number="24" name="bOrigins" color="15" fill="1" visible="yes" active="no"/>
+<layer number="25" name="tNames" color="7" fill="1" visible="yes" active="no"/>
+<layer number="26" name="bNames" color="7" fill="1" visible="yes" active="no"/>
+<layer number="27" name="tValues" color="7" fill="1" visible="yes" active="no"/>
+<layer number="28" name="bValues" color="7" fill="1" visible="yes" active="no"/>
 <layer number="29" name="tStop" color="7" fill="3" visible="no" active="no"/>
 <layer number="30" name="bStop" color="7" fill="6" visible="no" active="no"/>
 <layer number="31" name="tCream" color="7" fill="4" visible="no" active="no"/>
@@ -44,8 +44,8 @@
 <layer number="34" name="bFinish" color="6" fill="6" visible="no" active="no"/>
 <layer number="35" name="tGlue" color="7" fill="4" visible="no" active="no"/>
 <layer number="36" name="bGlue" color="7" fill="5" visible="no" active="no"/>
-<layer number="37" name="tTest" color="7" fill="1" visible="no" active="no"/>
-<layer number="38" name="bTest" color="7" fill="1" visible="no" active="no"/>
+<layer number="37" name="tTest" color="7" fill="1" visible="yes" active="no"/>
+<layer number="38" name="bTest" color="7" fill="1" visible="yes" active="no"/>
 <layer number="39" name="tKeepout" color="4" fill="11" visible="no" active="no"/>
 <layer number="40" name="bKeepout" color="1" fill="11" visible="no" active="no"/>
 <layer number="41" name="tRestrict" color="4" fill="10" visible="no" active="no"/>
@@ -53,19 +53,19 @@
 <layer number="43" name="vRestrict" color="2" fill="10" visible="no" active="no"/>
 <layer number="44" name="Drills" color="7" fill="1" visible="no" active="no"/>
 <layer number="45" name="Holes" color="7" fill="1" visible="no" active="no"/>
-<layer number="46" name="Milling" color="3" fill="1" visible="no" active="no"/>
-<layer number="47" name="Measures" color="7" fill="1" visible="no" active="no"/>
-<layer number="48" name="Document" color="7" fill="1" visible="no" active="no"/>
-<layer number="49" name="Reference" color="7" fill="1" visible="no" active="no"/>
-<layer number="50" name="dxf" color="7" fill="1" visible="no" active="no"/>
-<layer number="51" name="tDocu" color="7" fill="1" visible="no" active="no"/>
-<layer number="52" name="bDocu" color="7" fill="1" visible="no" active="no"/>
-<layer number="53" name="tGND_GNDA" color="7" fill="1" visible="no" active="no"/>
-<layer number="54" name="bGND_GNDA" color="7" fill="1" visible="no" active="no"/>
-<layer number="56" name="wert" color="7" fill="1" visible="no" active="no"/>
-<layer number="57" name="tCAD" color="7" fill="1" visible="no" active="no"/>
-<layer number="59" name="tCarbon" color="7" fill="1" visible="no" active="no"/>
-<layer number="60" name="bCarbon" color="7" fill="1" visible="no" active="no"/>
+<layer number="46" name="Milling" color="3" fill="1" visible="yes" active="no"/>
+<layer number="47" name="Measures" color="7" fill="1" visible="yes" active="no"/>
+<layer number="48" name="Document" color="7" fill="1" visible="yes" active="no"/>
+<layer number="49" name="Reference" color="7" fill="1" visible="yes" active="no"/>
+<layer number="50" name="dxf" color="7" fill="1" visible="yes" active="no"/>
+<layer number="51" name="tDocu" color="7" fill="1" visible="yes" active="no"/>
+<layer number="52" name="bDocu" color="7" fill="1" visible="yes" active="no"/>
+<layer number="53" name="tGND_GNDA" color="7" fill="1" visible="yes" active="no"/>
+<layer number="54" name="bGND_GNDA" color="7" fill="1" visible="yes" active="no"/>
+<layer number="56" name="wert" color="7" fill="1" visible="yes" active="no"/>
+<layer number="57" name="tCAD" color="7" fill="1" visible="yes" active="no"/>
+<layer number="59" name="tCarbon" color="7" fill="1" visible="yes" active="no"/>
+<layer number="60" name="bCarbon" color="7" fill="1" visible="yes" active="no"/>
 <layer number="88" name="SimResults" color="9" fill="1" visible="yes" active="yes"/>
 <layer number="89" name="SimProbes" color="9" fill="1" visible="yes" active="yes"/>
 <layer number="90" name="Modules" color="5" fill="1" visible="yes" active="yes"/>
@@ -5150,48 +5150,6 @@ Source: http://www.rohm.com/products/databook/motor/pdf/bd623x_series-e.pdf</des
 <circle x="0" y="0" radius="3" width="0.127" layer="40"/>
 <pad name="T" x="0" y="0" drill="3.2" diameter="5.4" thermals="no"/>
 </package>
-<package name="5077CR-16-SMC2-BK-TR-2OZ">
-<smd name="A6:DP1" x="-0.25" y="0.3" dx="0.28" dy="1.34" layer="1" roundness="12"/>
-<smd name="A7:DN1" x="0.25" y="0.3" dx="0.28" dy="1.34" layer="1" roundness="12"/>
-<smd name="B7:DN2" x="-0.75" y="0.3" dx="0.28" dy="1.34" layer="1" roundness="12"/>
-<smd name="B6:DP2" x="0.75" y="0.3" dx="0.28" dy="1.34" layer="1" roundness="12"/>
-<smd name="A5:CC1" x="-1.25" y="0.3" dx="0.28" dy="1.34" layer="1" roundness="12"/>
-<smd name="A8:SBU1" x="1.25" y="0.3" dx="0.28" dy="1.34" layer="1" roundness="12"/>
-<smd name="B8:SBU2" x="-1.75" y="0.3" dx="0.28" dy="1.34" layer="1" roundness="12"/>
-<smd name="B5:CC2" x="1.75" y="0.3" dx="0.28" dy="1.34" layer="1" roundness="12"/>
-<smd name="A1,B12:GND" x="-3.2" y="0.3" dx="0.58" dy="1.34" layer="1" roundness="12"/>
-<smd name="B1,A12:GND" x="3.2" y="0.3" dx="0.58" dy="1.34" layer="1" roundness="12"/>
-<smd name="A4,B9:VBUS" x="-2.4" y="0.3" dx="0.58" dy="1.34" layer="1" roundness="12"/>
-<smd name="B4,A9:VBUS" x="2.4" y="0.3" dx="0.58" dy="1.34" layer="1" roundness="12"/>
-<wire x1="-4.42" y1="-5.05" x2="-4.42" y2="-4.45" width="0.8" layer="46"/>
-<wire x1="4.42" y1="-5.05" x2="4.42" y2="-4.45" width="0.8" layer="46"/>
-<wire x1="-4.42" y1="-1.02" x2="-4.42" y2="-0.12" width="0.8" layer="46"/>
-<wire x1="4.42" y1="-1.02" x2="4.42" y2="-0.12" width="0.8" layer="46"/>
-<wire x1="-4.47" y1="0.32" x2="4.47" y2="0.32" width="0.127" layer="48"/>
-<wire x1="4.47" y1="0.32" x2="4.47" y2="-7.67" width="0.127" layer="21"/>
-<wire x1="4.47" y1="-7.67" x2="-4.47" y2="-7.67" width="0.1016" layer="21"/>
-<wire x1="-4.47" y1="-7.67" x2="-4.47" y2="0.32" width="0.127" layer="21"/>
-<hole x="-2.89" y="-1.07" drill="0.65"/>
-<hole x="2.89" y="-1.07" drill="0.65"/>
-<smd name="SHILED1" x="-4.42" y="-0.57" dx="1.3" dy="2.3" layer="1" roundness="100"/>
-<smd name="SHILED2" x="4.42" y="-0.57" dx="1.3" dy="2.3" layer="1" roundness="100"/>
-<smd name="SHILED3" x="-4.42" y="-4.75" dx="1.4" dy="2.1" layer="1" roundness="100"/>
-<smd name="SHILED4" x="4.42" y="-4.75" dx="1.4" dy="2.1" layer="1" roundness="100"/>
-<smd name="SHILED5" x="-4.42" y="-0.57" dx="1.3" dy="2.3" layer="16" roundness="100"/>
-<smd name="SHILED6" x="-4.42" y="-4.75" dx="1.4" dy="2.1" layer="16" roundness="100"/>
-<smd name="SHILED7" x="4.42" y="-0.57" dx="1.3" dy="2.3" layer="16" roundness="100"/>
-<smd name="SHILED8" x="4.42" y="-4.75" dx="1.4" dy="2.1" layer="16" roundness="100"/>
-<wire x1="-2.8" y1="0" x2="-2.8" y2="0.6" width="0.127" layer="41"/>
-<wire x1="2.8" y1="0" x2="2.8" y2="0.6" width="0.127" layer="41"/>
-<wire x1="3.6" y1="0" x2="3.6" y2="0.4" width="0.127" layer="41"/>
-<wire x1="-3.6" y1="0" x2="-3.6" y2="0.4" width="0.127" layer="41"/>
-<wire x1="-3.2" y1="-0.5" x2="-3" y2="-0.5" width="0.127" layer="41"/>
-<wire x1="3" y1="-0.5" x2="3.2" y2="-0.5" width="0.127" layer="41"/>
-<wire x1="-4.32" y1="-6" x2="-4.32" y2="-7.5" width="0.254" layer="39"/>
-<wire x1="4.32" y1="-6" x2="4.32" y2="-7.5" width="0.254" layer="39"/>
-<wire x1="-4.32" y1="-6" x2="-4.32" y2="-7.5" width="0.254" layer="40"/>
-<wire x1="4.32" y1="-6" x2="4.32" y2="-7.5" width="0.254" layer="40"/>
-</package>
 <package name="TESTPIN-LARGE">
 <pad name="1" x="0" y="0" drill="1.8"/>
 <text x="-1.905" y="1.905" size="1.016" layer="25">&gt;VALUE</text>
@@ -5303,6 +5261,50 @@ Source: http://www.rohm.com/products/databook/motor/pdf/bd623x_series-e.pdf</des
 <wire x1="0" y1="-1.6" x2="1.2" y2="-1.6" width="0.127" layer="21"/>
 <wire x1="1.2" y1="-1.6" x2="1.2" y2="1.6" width="0.127" layer="21"/>
 <wire x1="1.2" y1="1.6" x2="0" y2="1.6" width="0.127" layer="21"/>
+</package>
+<package name="5077CR-16-SMC2-BK-TR-2OZ">
+<smd name="A6:DP1" x="-0.25" y="0.3" dx="0.28" dy="1.34" layer="1" roundness="12"/>
+<smd name="A7:DN1" x="0.25" y="0.3" dx="0.28" dy="1.34" layer="1" roundness="12"/>
+<smd name="B7:DN2" x="-0.75" y="0.3" dx="0.28" dy="1.34" layer="1" roundness="12"/>
+<smd name="B6:DP2" x="0.75" y="0.3" dx="0.28" dy="1.34" layer="1" roundness="12"/>
+<smd name="A5:CC1" x="-1.25" y="0.3" dx="0.28" dy="1.34" layer="1" roundness="12"/>
+<smd name="A8:SBU1" x="1.25" y="0.3" dx="0.28" dy="1.34" layer="1" roundness="12"/>
+<smd name="B8:SBU2" x="-1.75" y="0.3" dx="0.28" dy="1.34" layer="1" roundness="12"/>
+<smd name="B5:CC2" x="1.75" y="0.3" dx="0.28" dy="1.34" layer="1" roundness="12"/>
+<smd name="A1,B12:GND" x="-3.2" y="0.3" dx="0.58" dy="1.34" layer="1" roundness="12"/>
+<smd name="B1,A12:GND" x="3.2" y="0.3" dx="0.58" dy="1.34" layer="1" roundness="12"/>
+<smd name="A4,B9:VBUS" x="-2.4" y="0.3" dx="0.58" dy="1.34" layer="1" roundness="12"/>
+<smd name="B4,A9:VBUS" x="2.4" y="0.3" dx="0.58" dy="1.34" layer="1" roundness="12"/>
+<wire x1="-4.42" y1="-5.05" x2="-4.42" y2="-4.45" width="0.8" layer="46"/>
+<wire x1="4.42" y1="-5.05" x2="4.42" y2="-4.45" width="0.8" layer="46"/>
+<wire x1="-4.42" y1="-1.02" x2="-4.42" y2="-0.12" width="0.8" layer="46"/>
+<wire x1="4.42" y1="-1.02" x2="4.42" y2="-0.12" width="0.8" layer="46"/>
+<wire x1="-4.47" y1="0.32" x2="4.47" y2="0.32" width="0.127" layer="48"/>
+<wire x1="4.47" y1="0.32" x2="4.47" y2="-7.67" width="0.127" layer="21"/>
+<wire x1="4.47" y1="-7.67" x2="-4.47" y2="-7.67" width="0.1016" layer="21"/>
+<wire x1="-4.47" y1="-7.67" x2="-4.47" y2="0.32" width="0.127" layer="21"/>
+<hole x="-2.89" y="-1.07" drill="0.65"/>
+<hole x="2.89" y="-1.07" drill="0.65"/>
+<smd name="SHILED1" x="-4.42" y="-0.57" dx="1.3" dy="2.3" layer="1" roundness="100"/>
+<smd name="SHILED2" x="4.42" y="-0.57" dx="1.3" dy="2.3" layer="1" roundness="100"/>
+<smd name="SHILED3" x="-4.42" y="-4.75" dx="1.4" dy="2.1" layer="1" roundness="100"/>
+<smd name="SHILED4" x="4.42" y="-4.75" dx="1.4" dy="2.1" layer="1" roundness="100"/>
+<smd name="SHILED5" x="-4.42" y="-0.57" dx="1.3" dy="2.3" layer="16" roundness="100"/>
+<smd name="SHILED6" x="-4.42" y="-4.75" dx="1.4" dy="2.1" layer="16" roundness="100"/>
+<smd name="SHILED7" x="4.42" y="-0.57" dx="1.3" dy="2.3" layer="16" roundness="100"/>
+<smd name="SHILED8" x="4.42" y="-4.75" dx="1.4" dy="2.1" layer="16" roundness="100"/>
+<wire x1="-2.8" y1="0" x2="-2.8" y2="0.6" width="0.127" layer="41"/>
+<wire x1="2.8" y1="0" x2="2.8" y2="0.6" width="0.127" layer="41"/>
+<wire x1="3.6" y1="0" x2="3.6" y2="0.4" width="0.127" layer="41"/>
+<wire x1="-3.6" y1="0" x2="-3.6" y2="0.4" width="0.127" layer="41"/>
+<wire x1="-3.2" y1="-0.5" x2="-3" y2="-0.5" width="0.127" layer="41"/>
+<wire x1="3" y1="-0.5" x2="3.2" y2="-0.5" width="0.127" layer="41"/>
+<wire x1="-4.32" y1="-6" x2="-4.32" y2="-7.5" width="0.254" layer="39"/>
+<wire x1="4.32" y1="-6" x2="4.32" y2="-7.5" width="0.254" layer="39"/>
+<wire x1="-4.32" y1="-6" x2="-4.32" y2="-7.5" width="0.254" layer="40"/>
+<wire x1="4.32" y1="-6" x2="4.32" y2="-7.5" width="0.254" layer="40"/>
+<text x="6.5" y="-6" size="1.016" layer="27" rot="R90">&gt;VALUE</text>
+<text x="-5.5" y="-6" size="1.016" layer="25" rot="R90">&gt;NAME</text>
 </package>
 </packages>
 <symbols>
@@ -6129,7 +6131,6 @@ In this library the device names are the same as the pin names of the symbols, t
 <part name="C124" library="my_rcl" deviceset="C" device="-2012" value="1u"/>
 <part name="SUPPLY248" library="my_supply" deviceset="GND" device=""/>
 <part name="SUPPLY249" library="my_supply" deviceset="GND" device=""/>
-<part name="T4" library="my_rcl" deviceset="COMMON_FILTER" device="-2012" value="CMF"/>
 <part name="Q13" library="my_ic" deviceset="NMOS" device="-SMD" value="NMOS"/>
 <part name="SUPPLY246" library="my_supply" deviceset="GND" device=""/>
 <part name="R32" library="my_rcl" deviceset="R" device="-1608" value="20k"/>
@@ -6195,10 +6196,10 @@ In this library the device names are the same as the pin names of the symbols, t
 <part name="R77" library="my_rcl" deviceset="R" device="-1005" value="51"/>
 <part name="C132" library="my_rcl" deviceset="C" device="-1005" value="10p"/>
 <part name="SUPPLY259" library="my_supply" deviceset="GND" device=""/>
-<part name="C133" library="my_rcl" deviceset="C" device="-1608" value="100p"/>
+<part name="C133" library="my_rcl" deviceset="C" device="-1608W" value="100p"/>
 <part name="R78" library="my_rcl" deviceset="R" device="-1608" value="51"/>
 <part name="SUPPLY260" library="my_supply" deviceset="GND" device=""/>
-<part name="C134" library="my_rcl" deviceset="C" device="-1608" value="100p"/>
+<part name="C134" library="my_rcl" deviceset="C" device="-1608W" value="100p"/>
 <part name="R79" library="my_rcl" deviceset="R" device="-1608" value="51"/>
 <part name="SUPPLY261" library="my_supply" deviceset="GND" device=""/>
 <part name="SUPPLY262" library="my_supply" deviceset="PGND" device=""/>
@@ -7611,10 +7612,6 @@ to GND here</text>
 </instance>
 <instance part="SUPPLY248" gate="GND" x="388.62" y="261.62" smashed="yes" rot="R180"/>
 <instance part="SUPPLY249" gate="GND" x="388.62" y="231.14" smashed="yes" rot="R180"/>
-<instance part="T4" gate="G$1" x="60.96" y="113.03" smashed="yes" rot="R90">
-<attribute name="NAME" x="53.975" y="110.49" size="1.778" layer="95" rot="R90"/>
-<attribute name="VALUE" x="68.58" y="110.49" size="1.778" layer="96" rot="R90"/>
-</instance>
 <instance part="Q13" gate="G$1" x="91.44" y="236.22" smashed="yes" rot="MR0">
 <attribute name="VALUE" x="86.36" y="236.22" size="1.778" layer="96" rot="R180"/>
 <attribute name="NAME" x="86.36" y="238.76" size="1.778" layer="95" rot="R180"/>
@@ -8846,9 +8843,9 @@ to GND here</text>
 <label x="177.8" y="63.5" size="1.27" layer="95" xref="yes"/>
 </segment>
 <segment>
-<pinref part="T4" gate="G$1" pin="3"/>
-<wire x1="66.04" y1="118.11" x2="68.58" y2="118.11" width="0.1524" layer="91"/>
-<label x="68.58" y="118.11" size="1.27" layer="95" xref="yes"/>
+<wire x1="40.64" y1="114.3" x2="48.26" y2="114.3" width="0.1524" layer="91"/>
+<label x="48.26" y="114.3" size="1.27" layer="95" xref="yes"/>
+<pinref part="CON1" gate="G$1" pin="D-"/>
 </segment>
 </net>
 <net name="USB_D+" class="2">
@@ -8858,9 +8855,9 @@ to GND here</text>
 <label x="177.8" y="66.04" size="1.27" layer="95" xref="yes"/>
 </segment>
 <segment>
-<pinref part="T4" gate="G$1" pin="2"/>
-<wire x1="66.04" y1="107.95" x2="68.58" y2="107.95" width="0.1524" layer="91"/>
-<label x="68.58" y="107.95" size="1.27" layer="95" xref="yes"/>
+<wire x1="40.64" y1="111.76" x2="48.26" y2="111.76" width="0.1524" layer="91"/>
+<label x="48.26" y="111.76" size="1.27" layer="95" xref="yes"/>
+<pinref part="CON1" gate="G$1" pin="D+"/>
 </segment>
 </net>
 <net name="MCLK" class="0">
@@ -11463,24 +11460,6 @@ to GND here</text>
 <wire x1="561.34" y1="58.42" x2="561.34" y2="60.96" width="0.1524" layer="91"/>
 <pinref part="T3" gate="G$1" pin="3"/>
 <wire x1="561.34" y1="60.96" x2="558.8" y2="60.96" width="0.1524" layer="91"/>
-</segment>
-</net>
-<net name="USB_D-_EXT" class="2">
-<segment>
-<pinref part="CON1" gate="G$1" pin="D-"/>
-<wire x1="40.64" y1="114.3" x2="53.34" y2="114.3" width="0.1524" layer="91"/>
-<wire x1="53.34" y1="114.3" x2="53.34" y2="118.11" width="0.1524" layer="91"/>
-<pinref part="T4" gate="G$1" pin="4"/>
-<wire x1="53.34" y1="118.11" x2="55.88" y2="118.11" width="0.1524" layer="91"/>
-</segment>
-</net>
-<net name="USB_D+_EXT" class="2">
-<segment>
-<pinref part="CON1" gate="G$1" pin="D+"/>
-<wire x1="40.64" y1="111.76" x2="53.34" y2="111.76" width="0.1524" layer="91"/>
-<wire x1="53.34" y1="111.76" x2="53.34" y2="107.95" width="0.1524" layer="91"/>
-<pinref part="T4" gate="G$1" pin="1"/>
-<wire x1="53.34" y1="107.95" x2="55.88" y2="107.95" width="0.1524" layer="91"/>
 </segment>
 </net>
 <net name="N$70" class="0">
