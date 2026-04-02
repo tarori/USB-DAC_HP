@@ -6,7 +6,7 @@
 <setting alwaysvectorfont="no"/>
 <setting verticaltext="up"/>
 </settings>
-<grid distance="6.25" unitdist="mil" unit="mm" style="lines" multiple="4" display="yes" altdistance="5" altunitdist="mil" altunit="mil"/>
+<grid distance="6.25" unitdist="mil" unit="mil" style="lines" multiple="4" display="yes" altdistance="5" altunitdist="mil" altunit="mil"/>
 <layers>
 <layer number="1" name="Top" color="4" fill="1" visible="yes" active="yes"/>
 <layer number="2" name="Route2" color="16" fill="1" visible="no" active="no"/>
@@ -192,10 +192,10 @@
 <vertex x="1.11125" y="-1.42875"/>
 </polygon>
 <polygon width="0.254" layer="29">
-<vertex x="-1.5875" y="0.9525"/>
-<vertex x="-1.5875" y="-0.9525"/>
-<vertex x="1.5875" y="-0.9525"/>
-<vertex x="1.5875" y="0.9525"/>
+<vertex x="-1.74625" y="0.9525"/>
+<vertex x="-1.74625" y="-0.9525"/>
+<vertex x="1.74625" y="-0.9525"/>
+<vertex x="1.74625" y="0.9525"/>
 </polygon>
 <polygon width="0.254" layer="30">
 <vertex x="-1.11125" y="1.11125"/>
@@ -208,68 +208,68 @@
 <wire x1="-2.54" y1="0.47625" x2="-2.54" y2="1.27" width="0.1524" layer="21"/>
 <wire x1="-2.54" y1="0.47625" x2="-2.54" y2="-0.47625" width="0.1524" layer="21" curve="-180"/>
 <polygon width="0.1524" layer="30">
-<vertex x="-2.2225" y="3.4925"/>
-<vertex x="-1.5875" y="3.4925"/>
-<vertex x="-1.5875" y="2.54"/>
+<vertex x="-2.143125" y="3.4925"/>
+<vertex x="-1.666875" y="3.4925"/>
+<vertex x="-1.666875" y="2.460625"/>
 <vertex x="-1.74625" y="2.38125"/>
 <vertex x="-2.06375" y="2.38125"/>
-<vertex x="-2.2225" y="2.54"/>
+<vertex x="-2.143125" y="2.460625"/>
 </polygon>
 <polygon width="0.1524" layer="30">
-<vertex x="-0.9525" y="3.4925"/>
-<vertex x="-0.3175" y="3.4925"/>
-<vertex x="-0.3175" y="2.54"/>
+<vertex x="-0.873125" y="3.4925"/>
+<vertex x="-0.396875" y="3.4925"/>
+<vertex x="-0.396875" y="2.460625"/>
 <vertex x="-0.47625" y="2.38125"/>
 <vertex x="-0.79375" y="2.38125"/>
-<vertex x="-0.9525" y="2.54"/>
+<vertex x="-0.873125" y="2.460625"/>
 </polygon>
 <polygon width="0.1524" layer="30">
-<vertex x="0.3175" y="3.4925"/>
-<vertex x="0.9525" y="3.4925"/>
-<vertex x="0.9525" y="2.54"/>
+<vertex x="0.396875" y="3.4925"/>
+<vertex x="0.873125" y="3.4925"/>
+<vertex x="0.873125" y="2.460625"/>
 <vertex x="0.79375" y="2.38125"/>
 <vertex x="0.47625" y="2.38125"/>
-<vertex x="0.3175" y="2.54"/>
+<vertex x="0.396875" y="2.460625"/>
 </polygon>
 <polygon width="0.1524" layer="30">
-<vertex x="1.5875" y="3.4925"/>
-<vertex x="2.2225" y="3.4925"/>
-<vertex x="2.2225" y="2.54"/>
+<vertex x="1.666875" y="3.4925"/>
+<vertex x="2.143125" y="3.4925"/>
+<vertex x="2.143125" y="2.460625"/>
 <vertex x="2.06375" y="2.38125"/>
 <vertex x="1.74625" y="2.38125"/>
-<vertex x="1.5875" y="2.54"/>
+<vertex x="1.666875" y="2.460625"/>
 </polygon>
 <polygon width="0.1524" layer="30">
-<vertex x="1.5875" y="-3.4925"/>
-<vertex x="2.2225" y="-3.4925"/>
-<vertex x="2.2225" y="-2.54"/>
+<vertex x="1.666875" y="-3.4925"/>
+<vertex x="2.143125" y="-3.4925"/>
+<vertex x="2.143125" y="-2.460625"/>
 <vertex x="2.06375" y="-2.38125"/>
 <vertex x="1.74625" y="-2.38125"/>
-<vertex x="1.5875" y="-2.54"/>
+<vertex x="1.666875" y="-2.460625"/>
 </polygon>
 <polygon width="0.1524" layer="30">
-<vertex x="0.9525" y="-3.4925"/>
-<vertex x="0.3175" y="-3.4925"/>
-<vertex x="0.3175" y="-2.54"/>
+<vertex x="0.873125" y="-3.4925"/>
+<vertex x="0.396875" y="-3.4925"/>
+<vertex x="0.396875" y="-2.460625"/>
 <vertex x="0.47625" y="-2.38125"/>
 <vertex x="0.79375" y="-2.38125"/>
-<vertex x="0.9525" y="-2.54"/>
+<vertex x="0.873125" y="-2.460625"/>
 </polygon>
 <polygon width="0.1524" layer="30">
-<vertex x="-0.9525" y="-3.4925"/>
-<vertex x="-0.3175" y="-3.4925"/>
-<vertex x="-0.3175" y="-2.54"/>
+<vertex x="-0.873125" y="-3.4925"/>
+<vertex x="-0.396875" y="-3.4925"/>
+<vertex x="-0.396875" y="-2.460625"/>
 <vertex x="-0.47625" y="-2.38125"/>
 <vertex x="-0.79375" y="-2.38125"/>
-<vertex x="-0.9525" y="-2.54"/>
+<vertex x="-0.873125" y="-2.460625"/>
 </polygon>
 <polygon width="0.1524" layer="30">
-<vertex x="-2.2225" y="-3.4925"/>
-<vertex x="-1.5875" y="-3.4925"/>
-<vertex x="-1.5875" y="-2.54"/>
+<vertex x="-2.143125" y="-3.4925"/>
+<vertex x="-1.666875" y="-3.4925"/>
+<vertex x="-1.666875" y="-2.460625"/>
 <vertex x="-1.74625" y="-2.38125"/>
 <vertex x="-2.06375" y="-2.38125"/>
-<vertex x="-2.2225" y="-2.54"/>
+<vertex x="-2.143125" y="-2.460625"/>
 </polygon>
 </plain>
 <libraries>
@@ -471,139 +471,139 @@ design rules under a new name.</description>
 </elements>
 <signals>
 <signal name="7">
-<via x="-0.635" y="3.33375" extent="1-16" drill="0.6" alwaysstop="yes"/>
+<via x="-0.635" y="3.175" extent="1-16" drill="0.6" alwaysstop="yes"/>
 <polygon width="0.0508" layer="1">
 <vertex x="-0.47625" y="1.42875"/>
 <vertex x="-0.15875" y="1.42875"/>
 <vertex x="-0.15875" y="2.8575"/>
 <vertex x="-0.3175" y="3.01625"/>
-<vertex x="-0.3175" y="3.4925"/>
-<vertex x="-0.9525" y="3.4925"/>
+<vertex x="-0.3175" y="3.33375"/>
+<vertex x="-0.9525" y="3.33375"/>
 <vertex x="-0.9525" y="3.175"/>
 <vertex x="-0.47625" y="2.69875"/>
 </polygon>
 <polygon width="0.0508" layer="16">
-<vertex x="-0.3175" y="3.4925"/>
-<vertex x="-0.9525" y="3.4925"/>
-<vertex x="-0.9525" y="2.54"/>
+<vertex x="-0.396875" y="3.33375"/>
+<vertex x="-0.873125" y="3.33375"/>
+<vertex x="-0.873125" y="2.460625"/>
 <vertex x="-0.79375" y="2.38125"/>
 <vertex x="-0.47625" y="2.38125"/>
-<vertex x="-0.3175" y="2.54"/>
+<vertex x="-0.396875" y="2.460625"/>
 </polygon>
 </signal>
 <signal name="6">
-<via x="0.635" y="3.33375" extent="1-16" drill="0.6" alwaysstop="yes"/>
+<via x="0.635" y="3.175" extent="1-16" drill="0.6" alwaysstop="yes"/>
 <polygon width="0.0508" layer="1">
 <vertex x="0.47625" y="1.42875"/>
 <vertex x="0.15875" y="1.42875"/>
 <vertex x="0.15875" y="2.8575"/>
 <vertex x="0.3175" y="3.01625"/>
-<vertex x="0.3175" y="3.4925"/>
-<vertex x="0.9525" y="3.4925"/>
+<vertex x="0.3175" y="3.33375"/>
+<vertex x="0.9525" y="3.33375"/>
 <vertex x="0.9525" y="3.175"/>
 <vertex x="0.47625" y="2.69875"/>
 </polygon>
 <polygon width="0.0508" layer="16">
-<vertex x="0.9525" y="3.4925"/>
-<vertex x="0.3175" y="3.4925"/>
-<vertex x="0.3175" y="2.54"/>
+<vertex x="0.873125" y="3.33375"/>
+<vertex x="0.396875" y="3.33375"/>
+<vertex x="0.396875" y="2.460625"/>
 <vertex x="0.47625" y="2.38125"/>
 <vertex x="0.79375" y="2.38125"/>
-<vertex x="0.9525" y="2.54"/>
+<vertex x="0.873125" y="2.460625"/>
 </polygon>
 </signal>
 <signal name="4">
-<via x="1.905" y="-3.33375" extent="1-16" drill="0.6" alwaysstop="yes"/>
+<via x="1.905" y="-3.175" extent="1-16" drill="0.6" alwaysstop="yes"/>
 <polygon width="0.0508" layer="1">
 <vertex x="1.11125" y="-1.42875"/>
 <vertex x="0.79375" y="-1.42875"/>
 <vertex x="0.79375" y="-2.54"/>
 <vertex x="1.11125" y="-2.54"/>
 <vertex x="1.5875" y="-3.01625"/>
-<vertex x="1.5875" y="-3.4925"/>
-<vertex x="2.2225" y="-3.4925"/>
+<vertex x="1.5875" y="-3.33375"/>
+<vertex x="2.2225" y="-3.33375"/>
 <vertex x="2.2225" y="-3.175"/>
 <vertex x="1.11125" y="-2.06375"/>
 </polygon>
 <polygon width="0.0508" layer="16">
-<vertex x="1.5875" y="-3.4925"/>
-<vertex x="2.2225" y="-3.4925"/>
-<vertex x="2.2225" y="-2.54"/>
+<vertex x="1.666875" y="-3.33375"/>
+<vertex x="2.143125" y="-3.33375"/>
+<vertex x="2.143125" y="-2.460625"/>
 <vertex x="2.06375" y="-2.38125"/>
 <vertex x="1.74625" y="-2.38125"/>
-<vertex x="1.5875" y="-2.54"/>
+<vertex x="1.666875" y="-2.460625"/>
 </polygon>
 </signal>
 <signal name="3" airwireshidden="yes">
-<via x="0.635" y="-3.33375" extent="1-16" drill="0.6" alwaysstop="yes"/>
+<via x="0.635" y="-3.175" extent="1-16" drill="0.6" alwaysstop="yes"/>
 <polygon width="0.0508" layer="1">
 <vertex x="0.47625" y="-1.42875"/>
 <vertex x="0.15875" y="-1.42875"/>
 <vertex x="0.15875" y="-2.8575"/>
 <vertex x="0.3175" y="-3.01625"/>
-<vertex x="0.3175" y="-3.4925"/>
-<vertex x="0.9525" y="-3.4925"/>
+<vertex x="0.3175" y="-3.33375"/>
+<vertex x="0.9525" y="-3.33375"/>
 <vertex x="0.9525" y="-3.175"/>
 <vertex x="0.47625" y="-2.69875"/>
 </polygon>
 <polygon width="0.0508" layer="16">
-<vertex x="0.3175" y="-3.4925"/>
-<vertex x="0.9525" y="-3.4925"/>
-<vertex x="0.9525" y="-2.54"/>
+<vertex x="0.396875" y="-3.33375"/>
+<vertex x="0.873125" y="-3.33375"/>
+<vertex x="0.873125" y="-2.460625"/>
 <vertex x="0.79375" y="-2.38125"/>
 <vertex x="0.47625" y="-2.38125"/>
-<vertex x="0.3175" y="-2.54"/>
+<vertex x="0.396875" y="-2.460625"/>
 </polygon>
 </signal>
 <signal name="2">
-<via x="-0.635" y="-3.33375" extent="1-16" drill="0.6" alwaysstop="yes"/>
+<via x="-0.635" y="-3.175" extent="1-16" drill="0.6" alwaysstop="yes"/>
 <polygon width="0.0508" layer="1">
 <vertex x="-0.47625" y="-1.42875"/>
 <vertex x="-0.15875" y="-1.42875"/>
 <vertex x="-0.15875" y="-2.8575"/>
 <vertex x="-0.3175" y="-3.01625"/>
-<vertex x="-0.3175" y="-3.4925"/>
-<vertex x="-0.9525" y="-3.4925"/>
+<vertex x="-0.3175" y="-3.33375"/>
+<vertex x="-0.9525" y="-3.33375"/>
 <vertex x="-0.9525" y="-3.175"/>
 <vertex x="-0.47625" y="-2.69875"/>
 </polygon>
 <polygon width="0.0508" layer="16">
-<vertex x="-0.9525" y="-3.4925"/>
-<vertex x="-0.3175" y="-3.4925"/>
-<vertex x="-0.3175" y="-2.54"/>
+<vertex x="-0.873125" y="-3.33375"/>
+<vertex x="-0.396875" y="-3.33375"/>
+<vertex x="-0.396875" y="-2.460625"/>
 <vertex x="-0.47625" y="-2.38125"/>
 <vertex x="-0.79375" y="-2.38125"/>
-<vertex x="-0.9525" y="-2.54"/>
+<vertex x="-0.873125" y="-2.460625"/>
 </polygon>
 </signal>
 <signal name="1">
-<via x="-1.905" y="-3.33375" extent="1-16" drill="0.6" alwaysstop="yes"/>
+<via x="-1.905" y="-3.175" extent="1-16" drill="0.6" alwaysstop="yes"/>
 <polygon width="0.0508" layer="1">
 <vertex x="-1.11125" y="-1.42875"/>
 <vertex x="-0.79375" y="-1.42875"/>
 <vertex x="-0.79375" y="-2.54"/>
 <vertex x="-1.11125" y="-2.54"/>
 <vertex x="-1.5875" y="-3.01625"/>
-<vertex x="-1.5875" y="-3.4925"/>
-<vertex x="-2.2225" y="-3.4925"/>
+<vertex x="-1.5875" y="-3.33375"/>
+<vertex x="-2.2225" y="-3.33375"/>
 <vertex x="-2.2225" y="-3.175"/>
 <vertex x="-1.11125" y="-2.06375"/>
 </polygon>
 <polygon width="0.0508" layer="16">
-<vertex x="-2.2225" y="-3.4925"/>
-<vertex x="-1.5875" y="-3.4925"/>
-<vertex x="-1.5875" y="-2.54"/>
+<vertex x="-2.143125" y="-3.33375"/>
+<vertex x="-1.666875" y="-3.33375"/>
+<vertex x="-1.666875" y="-2.460625"/>
 <vertex x="-1.74625" y="-2.38125"/>
 <vertex x="-2.06375" y="-2.38125"/>
-<vertex x="-2.2225" y="-2.54"/>
+<vertex x="-2.143125" y="-2.460625"/>
 </polygon>
 </signal>
 <signal name="HT">
 <polygon width="0.1524" layer="1">
-<vertex x="-1.5875" y="0.9525"/>
-<vertex x="-1.5875" y="-0.9525"/>
-<vertex x="1.5875" y="-0.9525"/>
-<vertex x="1.5875" y="0.9525"/>
+<vertex x="-1.74625" y="0.9525"/>
+<vertex x="-1.74625" y="-0.9525"/>
+<vertex x="1.74625" y="-0.9525"/>
+<vertex x="1.74625" y="0.9525"/>
 </polygon>
 <polygon width="0.1524" layer="16">
 <vertex x="1.11125" y="1.11125"/>
@@ -623,41 +623,41 @@ design rules under a new name.</description>
 <vertex x="-0.79375" y="2.54"/>
 <vertex x="-1.11125" y="2.54"/>
 <vertex x="-1.5875" y="3.01625"/>
-<vertex x="-1.5875" y="3.4925"/>
-<vertex x="-2.2225" y="3.4925"/>
+<vertex x="-1.5875" y="3.33375"/>
+<vertex x="-2.2225" y="3.33375"/>
 <vertex x="-2.2225" y="3.175"/>
 <vertex x="-1.11125" y="2.06375"/>
 </polygon>
-<via x="-1.905" y="3.33375" extent="1-16" drill="0.6" alwaysstop="yes"/>
+<via x="-1.905" y="3.175" extent="1-16" drill="0.6" alwaysstop="yes"/>
 <polygon width="0.0508" layer="16">
-<vertex x="-1.5875" y="3.4925"/>
-<vertex x="-2.2225" y="3.4925"/>
-<vertex x="-2.2225" y="2.54"/>
+<vertex x="-1.666875" y="3.33375"/>
+<vertex x="-2.143125" y="3.33375"/>
+<vertex x="-2.143125" y="2.460625"/>
 <vertex x="-2.06375" y="2.38125"/>
 <vertex x="-1.74625" y="2.38125"/>
-<vertex x="-1.5875" y="2.54"/>
+<vertex x="-1.666875" y="2.460625"/>
 </polygon>
 </signal>
 <signal name="5">
-<via x="1.905" y="3.33375" extent="1-16" drill="0.6" alwaysstop="yes"/>
+<via x="1.905" y="3.175" extent="1-16" drill="0.6" alwaysstop="yes"/>
 <polygon width="0.0508" layer="1">
 <vertex x="1.11125" y="1.42875"/>
 <vertex x="0.79375" y="1.42875"/>
 <vertex x="0.79375" y="2.54"/>
 <vertex x="1.11125" y="2.54"/>
 <vertex x="1.5875" y="3.01625"/>
-<vertex x="1.5875" y="3.4925"/>
-<vertex x="2.2225" y="3.4925"/>
+<vertex x="1.5875" y="3.33375"/>
+<vertex x="2.2225" y="3.33375"/>
 <vertex x="2.2225" y="3.175"/>
 <vertex x="1.11125" y="2.06375"/>
 </polygon>
 <polygon width="0.0508" layer="16">
-<vertex x="2.2225" y="3.4925"/>
-<vertex x="1.5875" y="3.4925"/>
-<vertex x="1.5875" y="2.54"/>
+<vertex x="2.143125" y="3.33375"/>
+<vertex x="1.666875" y="3.33375"/>
+<vertex x="1.666875" y="2.460625"/>
 <vertex x="1.74625" y="2.38125"/>
 <vertex x="2.06375" y="2.38125"/>
-<vertex x="2.2225" y="2.54"/>
+<vertex x="2.143125" y="2.460625"/>
 </polygon>
 </signal>
 </signals>
