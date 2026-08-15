@@ -4075,6 +4075,13 @@ Source: http://www.rohm.com/products/databook/motor/pdf/bd623x_series-e.pdf</des
 <pin name="GND" x="2.54" y="-7.62" visible="pad" length="middle" direction="in" rot="R90"/>
 <text x="3.81" y="-4.445" size="0.8128" layer="94" rot="R90">GND</text>
 </symbol>
+<symbol name="PWR+-">
+<text x="1.27" y="3.175" size="0.8128" layer="94" rot="R90">V+</text>
+<text x="1.27" y="-4.445" size="0.8128" layer="94" rot="R90">V-</text>
+<pin name="V+" x="0" y="7.62" visible="pad" length="middle" direction="in" rot="R270"/>
+<pin name="V-" x="0" y="-7.62" visible="pad" length="middle" direction="in" rot="R90"/>
+<text x="-2.54" y="0" size="1.778" layer="95">&gt;NAME</text>
+</symbol>
 </symbols>
 <devicesets>
 <deviceset name="PIC32MZEF" prefix="IC">
@@ -4724,6 +4731,38 @@ Source: http://www.rohm.com/products/databook/motor/pdf/bd623x_series-e.pdf</des
 <connect gate="G$1" pin="OUT" pad="6"/>
 <connect gate="G$2" pin="EN" pad="8"/>
 <connect gate="G$2" pin="GND" pad="9"/>
+<connect gate="G$2" pin="V+" pad="7"/>
+<connect gate="G$2" pin="V-" pad="4"/>
+</connects>
+<technologies>
+<technology name=""/>
+</technologies>
+</device>
+</devices>
+</deviceset>
+<deviceset name="OPA-1" prefix="IC" uservalue="yes">
+<gates>
+<gate name="G$1" symbol="OPAMP" x="0" y="0"/>
+<gate name="G$2" symbol="PWR+-" x="20.32" y="0"/>
+</gates>
+<devices>
+<device name="" package="SOT23-5">
+<connects>
+<connect gate="G$1" pin="+IN" pad="3"/>
+<connect gate="G$1" pin="-IN" pad="4"/>
+<connect gate="G$1" pin="OUT" pad="1"/>
+<connect gate="G$2" pin="V+" pad="5"/>
+<connect gate="G$2" pin="V-" pad="2"/>
+</connects>
+<technologies>
+<technology name=""/>
+</technologies>
+</device>
+<device name="-SOP" package="SOP8">
+<connects>
+<connect gate="G$1" pin="+IN" pad="3"/>
+<connect gate="G$1" pin="-IN" pad="2"/>
+<connect gate="G$1" pin="OUT" pad="6"/>
 <connect gate="G$2" pin="V+" pad="7"/>
 <connect gate="G$2" pin="V-" pad="4"/>
 </connects>
@@ -5934,8 +5973,8 @@ Source: http://www.rohm.com/products/databook/motor/pdf/bd623x_series-e.pdf</des
 <part name="SUPPLY223" library="my_supply" deviceset="PGND" device=""/>
 <part name="C75" library="my_rcl" deviceset="C" device="-1005" value="0.01u"/>
 <part name="C84" library="my_rcl" deviceset="C" device="-1005" value="0.01u"/>
-<part name="C67" library="my_rcl" deviceset="C" device="-1005" value="1n"/>
-<part name="C68" library="my_rcl" deviceset="C" device="-1005" value="1n"/>
+<part name="C67" library="my_rcl" deviceset="C" device="-1005" value="1u"/>
+<part name="C68" library="my_rcl" deviceset="C" device="-1005" value="1u"/>
 <part name="C65" library="my_rcl" deviceset="C" device="-1005" value="1n"/>
 <part name="C66" library="my_rcl" deviceset="C" device="-1005" value="1n"/>
 <part name="SUPPLY254" library="my_supply" deviceset="GND" device=""/>
@@ -6025,7 +6064,14 @@ Source: http://www.rohm.com/products/databook/motor/pdf/bd623x_series-e.pdf</des
 <part name="R77" library="my_rcl" deviceset="R" device="-1005" value="24"/>
 <part name="C142" library="my_rcl" deviceset="C" device="-1005" value="100p"/>
 <part name="SUPPLY267" library="my_supply" deviceset="PGND" device=""/>
+<part name="IC20" library="my_ic" deviceset="OPA-1" device="" value="OPA"/>
+<part name="IC21" library="my_ic" deviceset="OPA-1" device="" value="OPA"/>
+<part name="SUPPLY268" library="my_supply" deviceset="GND" device=""/>
+<part name="SUPPLY269" library="my_supply" deviceset="GND" device=""/>
+<part name="C143" library="my_rcl" deviceset="C" device="-3225" value="10u"/>
+<part name="C144" library="my_rcl" deviceset="C" device="-3225" value="10u"/>
 <part name="SUPPLY251" library="my_supply" deviceset="GND" device=""/>
+<part name="SUPPLY270" library="my_supply" deviceset="GND" device=""/>
 </parts>
 <sheets>
 <sheet>
@@ -6036,23 +6082,23 @@ Source: http://www.rohm.com/products/databook/motor/pdf/bd623x_series-e.pdf</des
 <wire x1="228.6" y1="147.32" x2="17.78" y2="147.32" width="0.762" layer="97"/>
 <text x="17.78" y="149.86" size="5.08" layer="97">USB-DDC</text>
 <wire x1="238.76" y1="147.32" x2="238.76" y2="-38.1" width="0.762" layer="97"/>
-<wire x1="238.76" y1="-38.1" x2="528.32" y2="-38.1" width="0.762" layer="97"/>
-<wire x1="528.32" y1="-38.1" x2="528.32" y2="147.32" width="0.762" layer="97"/>
-<wire x1="528.32" y1="147.32" x2="238.76" y2="147.32" width="0.762" layer="97"/>
-<wire x1="533.4" y1="147.32" x2="533.4" y2="-38.1" width="0.762" layer="97"/>
-<wire x1="533.4" y1="-38.1" x2="721.36" y2="-38.1" width="0.762" layer="97"/>
-<wire x1="721.36" y1="-38.1" x2="721.36" y2="147.32" width="0.762" layer="97"/>
-<wire x1="721.36" y1="147.32" x2="533.4" y2="147.32" width="0.762" layer="97"/>
+<wire x1="238.76" y1="-38.1" x2="541.02" y2="-38.1" width="0.762" layer="97"/>
+<wire x1="541.02" y1="-38.1" x2="541.02" y2="147.32" width="0.762" layer="97"/>
+<wire x1="541.02" y1="147.32" x2="238.76" y2="147.32" width="0.762" layer="97"/>
+<wire x1="546.1" y1="147.32" x2="546.1" y2="-38.1" width="0.762" layer="97"/>
+<wire x1="546.1" y1="-38.1" x2="734.06" y2="-38.1" width="0.762" layer="97"/>
+<wire x1="734.06" y1="-38.1" x2="734.06" y2="147.32" width="0.762" layer="97"/>
+<wire x1="734.06" y1="147.32" x2="546.1" y2="147.32" width="0.762" layer="97"/>
 <text x="238.76" y="149.86" size="5.08" layer="97">DAC</text>
-<text x="533.4" y="149.86" size="5.08" layer="97">HP Amp</text>
+<text x="546.1" y="149.86" size="5.08" layer="97">HP Amp</text>
 <text x="17.78" y="269.24" size="5.08" layer="97">Power Regulation</text>
 <wire x1="17.78" y1="266.7" x2="17.78" y2="162.56" width="0.762" layer="97"/>
 <wire x1="17.78" y1="162.56" x2="657.86" y2="162.56" width="0.762" layer="97"/>
 <wire x1="657.86" y1="162.56" x2="657.86" y2="266.7" width="0.762" layer="97"/>
 <wire x1="657.86" y1="266.7" x2="17.78" y2="266.7" width="0.762" layer="97"/>
-<text x="419.1" y="193.04" size="2.54" layer="94">Connect DAC_VREFN
+<text x="431.8" y="193.04" size="2.54" layer="94">Connect DAC_VREFN
 to GND here</text>
-<text x="688.34" y="60.96" size="2.54" layer="94">Connect GND_L/R
+<text x="701.04" y="60.96" size="2.54" layer="94">Connect GND_L/R
 to GND here</text>
 </plain>
 <instances>
@@ -6461,124 +6507,124 @@ to GND here</text>
 <instance part="SUPPLY115" gate="G$1" x="38.1" y="43.18" smashed="yes">
 <attribute name="VALUE" x="35.56" y="43.18" size="1.778" layer="96"/>
 </instance>
-<instance part="IC11" gate="G$1" x="317.5" y="58.42" smashed="yes">
-<attribute name="NAME" x="312.42" y="68.58" size="1.778" layer="95"/>
-<attribute name="VALUE" x="312.42" y="66.04" size="1.778" layer="96"/>
+<instance part="IC11" gate="G$1" x="317.5" y="55.88" smashed="yes">
+<attribute name="NAME" x="312.42" y="66.04" size="1.778" layer="95"/>
+<attribute name="VALUE" x="312.42" y="63.5" size="1.778" layer="96"/>
 </instance>
-<instance part="IC15" gate="G$1" x="444.5" y="55.88" smashed="yes">
-<attribute name="NAME" x="441.96" y="60.96" size="1.778" layer="95"/>
-<attribute name="VALUE" x="441.96" y="58.42" size="1.778" layer="95"/>
+<instance part="IC15" gate="G$1" x="449.58" y="55.88" smashed="yes">
+<attribute name="NAME" x="447.04" y="60.96" size="1.778" layer="95"/>
+<attribute name="VALUE" x="447.04" y="58.42" size="1.778" layer="95"/>
 </instance>
-<instance part="SUPPLY25" gate="GND" x="426.72" y="12.7" smashed="yes"/>
-<instance part="SUPPLY45" gate="GND" x="452.12" y="12.7" smashed="yes"/>
-<instance part="SUPPLY48" gate="GND" x="454.66" y="12.7" smashed="yes"/>
-<instance part="SUPPLY120" gate="GND" x="457.2" y="12.7" smashed="yes"/>
-<instance part="SUPPLY128" gate="GND" x="487.68" y="50.8" smashed="yes" rot="R90"/>
-<instance part="SUPPLY129" gate="GND" x="403.86" y="45.72" smashed="yes" rot="R270"/>
-<instance part="SUPPLY130" gate="GND" x="403.86" y="38.1" smashed="yes" rot="R270"/>
-<instance part="SUPPLY127" gate="GND" x="309.88" y="22.86" smashed="yes"/>
-<instance part="SUPPLY131" gate="GND" x="312.42" y="22.86" smashed="yes"/>
-<instance part="SUPPLY132" gate="GND" x="314.96" y="22.86" smashed="yes"/>
-<instance part="SUPPLY133" gate="GND" x="317.5" y="22.86" smashed="yes"/>
-<instance part="SUPPLY134" gate="GND" x="320.04" y="22.86" smashed="yes"/>
-<instance part="SUPPLY135" gate="GND" x="322.58" y="22.86" smashed="yes"/>
-<instance part="SUPPLY136" gate="GND" x="325.12" y="22.86" smashed="yes"/>
-<instance part="SUPPLY137" gate="GND" x="332.74" y="22.86" smashed="yes"/>
-<instance part="SUPPLY142" gate="GND" x="355.6" y="45.72" smashed="yes" rot="R90"/>
-<instance part="SUPPLY143" gate="GND" x="355.6" y="48.26" smashed="yes" rot="R90"/>
-<instance part="SUPPLY144" gate="GND" x="355.6" y="53.34" smashed="yes" rot="R90"/>
-<instance part="SUPPLY145" gate="GND" x="355.6" y="55.88" smashed="yes" rot="R90"/>
-<instance part="SUPPLY146" gate="GND" x="355.6" y="58.42" smashed="yes" rot="R90"/>
-<instance part="SUPPLY147" gate="GND" x="335.28" y="96.52" smashed="yes" rot="R180"/>
-<instance part="SUPPLY148" gate="GND" x="332.74" y="96.52" smashed="yes" rot="R180"/>
-<instance part="SUPPLY149" gate="GND" x="330.2" y="96.52" smashed="yes" rot="R180"/>
-<instance part="SUPPLY150" gate="GND" x="327.66" y="96.52" smashed="yes" rot="R180"/>
-<instance part="SUPPLY151" gate="GND" x="325.12" y="96.52" smashed="yes" rot="R180"/>
-<instance part="SUPPLY152" gate="GND" x="299.72" y="96.52" smashed="yes" rot="R180"/>
-<instance part="SUPPLY153" gate="GND" x="281.94" y="78.74" smashed="yes" rot="R270"/>
-<instance part="SUPPLY154" gate="GND" x="281.94" y="71.12" smashed="yes" rot="R270"/>
-<instance part="SUPPLY155" gate="GND" x="281.94" y="68.58" smashed="yes" rot="R270"/>
-<instance part="SUPPLY156" gate="GND" x="281.94" y="66.04" smashed="yes" rot="R270"/>
-<instance part="SUPPLY157" gate="GND" x="281.94" y="63.5" smashed="yes" rot="R270"/>
-<instance part="SUPPLY158" gate="GND" x="281.94" y="58.42" smashed="yes" rot="R270"/>
-<instance part="SUPPLY159" gate="GND" x="281.94" y="48.26" smashed="yes" rot="R270"/>
-<instance part="SUPPLY160" gate="GND" x="281.94" y="45.72" smashed="yes" rot="R270"/>
-<instance part="SUPPLY161" gate="GND" x="355.6" y="76.2" smashed="yes" rot="R90"/>
-<instance part="SUPPLY162" gate="GND" x="355.6" y="73.66" smashed="yes" rot="R90"/>
-<instance part="SUPPLY163" gate="GND" x="355.6" y="71.12" smashed="yes" rot="R90"/>
-<instance part="SUPPLY164" gate="GND" x="355.6" y="68.58" smashed="yes" rot="R90"/>
-<instance part="SUPPLY165" gate="GND" x="355.6" y="66.04" smashed="yes" rot="R90"/>
-<instance part="SUPPLY166" gate="GND" x="355.6" y="63.5" smashed="yes" rot="R90"/>
-<instance part="SUPPLY167" gate="GND" x="355.6" y="60.96" smashed="yes" rot="R90"/>
-<instance part="SUPPLY168" gate="GND" x="355.6" y="78.74" smashed="yes" rot="R90"/>
-<instance part="C47" gate="G$1" x="276.86" y="60.96" smashed="yes" rot="MR90">
-<attribute name="NAME" x="277.495" y="62.23" size="1.778" layer="95" rot="MR90"/>
-<attribute name="VALUE" x="274.32" y="62.23" size="1.778" layer="96" rot="MR90"/>
+<instance part="SUPPLY25" gate="GND" x="431.8" y="12.7" smashed="yes"/>
+<instance part="SUPPLY45" gate="GND" x="457.2" y="12.7" smashed="yes"/>
+<instance part="SUPPLY48" gate="GND" x="459.74" y="12.7" smashed="yes"/>
+<instance part="SUPPLY120" gate="GND" x="462.28" y="12.7" smashed="yes"/>
+<instance part="SUPPLY128" gate="GND" x="492.76" y="50.8" smashed="yes" rot="R90"/>
+<instance part="SUPPLY129" gate="GND" x="408.94" y="45.72" smashed="yes" rot="R270"/>
+<instance part="SUPPLY130" gate="GND" x="408.94" y="38.1" smashed="yes" rot="R270"/>
+<instance part="SUPPLY127" gate="GND" x="309.88" y="20.32" smashed="yes"/>
+<instance part="SUPPLY131" gate="GND" x="312.42" y="20.32" smashed="yes"/>
+<instance part="SUPPLY132" gate="GND" x="314.96" y="20.32" smashed="yes"/>
+<instance part="SUPPLY133" gate="GND" x="317.5" y="20.32" smashed="yes"/>
+<instance part="SUPPLY134" gate="GND" x="320.04" y="20.32" smashed="yes"/>
+<instance part="SUPPLY135" gate="GND" x="322.58" y="20.32" smashed="yes"/>
+<instance part="SUPPLY136" gate="GND" x="325.12" y="20.32" smashed="yes"/>
+<instance part="SUPPLY137" gate="GND" x="332.74" y="20.32" smashed="yes"/>
+<instance part="SUPPLY142" gate="GND" x="355.6" y="43.18" smashed="yes" rot="R90"/>
+<instance part="SUPPLY143" gate="GND" x="355.6" y="45.72" smashed="yes" rot="R90"/>
+<instance part="SUPPLY144" gate="GND" x="355.6" y="50.8" smashed="yes" rot="R90"/>
+<instance part="SUPPLY145" gate="GND" x="355.6" y="53.34" smashed="yes" rot="R90"/>
+<instance part="SUPPLY146" gate="GND" x="355.6" y="55.88" smashed="yes" rot="R90"/>
+<instance part="SUPPLY147" gate="GND" x="335.28" y="93.98" smashed="yes" rot="R180"/>
+<instance part="SUPPLY148" gate="GND" x="332.74" y="93.98" smashed="yes" rot="R180"/>
+<instance part="SUPPLY149" gate="GND" x="330.2" y="93.98" smashed="yes" rot="R180"/>
+<instance part="SUPPLY150" gate="GND" x="327.66" y="93.98" smashed="yes" rot="R180"/>
+<instance part="SUPPLY151" gate="GND" x="325.12" y="93.98" smashed="yes" rot="R180"/>
+<instance part="SUPPLY152" gate="GND" x="299.72" y="93.98" smashed="yes" rot="R180"/>
+<instance part="SUPPLY153" gate="GND" x="281.94" y="76.2" smashed="yes" rot="R270"/>
+<instance part="SUPPLY154" gate="GND" x="281.94" y="68.58" smashed="yes" rot="R270"/>
+<instance part="SUPPLY155" gate="GND" x="281.94" y="66.04" smashed="yes" rot="R270"/>
+<instance part="SUPPLY156" gate="GND" x="281.94" y="63.5" smashed="yes" rot="R270"/>
+<instance part="SUPPLY157" gate="GND" x="281.94" y="60.96" smashed="yes" rot="R270"/>
+<instance part="SUPPLY158" gate="GND" x="281.94" y="55.88" smashed="yes" rot="R270"/>
+<instance part="SUPPLY159" gate="GND" x="281.94" y="45.72" smashed="yes" rot="R270"/>
+<instance part="SUPPLY160" gate="GND" x="281.94" y="43.18" smashed="yes" rot="R270"/>
+<instance part="SUPPLY161" gate="GND" x="355.6" y="73.66" smashed="yes" rot="R90"/>
+<instance part="SUPPLY162" gate="GND" x="355.6" y="71.12" smashed="yes" rot="R90"/>
+<instance part="SUPPLY163" gate="GND" x="355.6" y="68.58" smashed="yes" rot="R90"/>
+<instance part="SUPPLY164" gate="GND" x="355.6" y="66.04" smashed="yes" rot="R90"/>
+<instance part="SUPPLY165" gate="GND" x="355.6" y="63.5" smashed="yes" rot="R90"/>
+<instance part="SUPPLY166" gate="GND" x="355.6" y="60.96" smashed="yes" rot="R90"/>
+<instance part="SUPPLY167" gate="GND" x="355.6" y="58.42" smashed="yes" rot="R90"/>
+<instance part="SUPPLY168" gate="GND" x="355.6" y="76.2" smashed="yes" rot="R90"/>
+<instance part="C47" gate="G$1" x="276.86" y="58.42" smashed="yes" rot="MR90">
+<attribute name="NAME" x="277.495" y="59.69" size="1.778" layer="95" rot="MR90"/>
+<attribute name="VALUE" x="274.32" y="59.69" size="1.778" layer="96" rot="MR90"/>
 </instance>
-<instance part="SUPPLY46" gate="GND" x="271.78" y="60.96" smashed="yes" rot="R270"/>
-<instance part="SUPPLY169" gate="GND" x="495.3" y="40.64" smashed="yes"/>
-<instance part="R43" gate="G$1" x="398.78" y="50.8" smashed="yes">
-<attribute name="NAME" x="393.7" y="52.705" size="1.778" layer="95"/>
-<attribute name="VALUE" x="400.05" y="52.705" size="1.778" layer="96"/>
+<instance part="SUPPLY46" gate="GND" x="271.78" y="58.42" smashed="yes" rot="R270"/>
+<instance part="SUPPLY169" gate="GND" x="500.38" y="40.64" smashed="yes"/>
+<instance part="R43" gate="G$1" x="403.86" y="50.8" smashed="yes">
+<attribute name="NAME" x="398.78" y="52.705" size="1.778" layer="95"/>
+<attribute name="VALUE" x="405.13" y="52.705" size="1.778" layer="96"/>
 </instance>
-<instance part="SUPPLY170" gate="GND" x="391.16" y="50.8" smashed="yes" rot="R270"/>
-<instance part="C70" gate="G$1" x="398.78" y="59.69" smashed="yes" rot="MR0">
-<attribute name="NAME" x="397.51" y="60.325" size="1.778" layer="95" rot="MR0"/>
-<attribute name="VALUE" x="397.51" y="57.15" size="1.778" layer="96" rot="MR0"/>
+<instance part="SUPPLY170" gate="GND" x="396.24" y="50.8" smashed="yes" rot="R270"/>
+<instance part="C70" gate="G$1" x="403.86" y="59.69" smashed="yes" rot="MR0">
+<attribute name="NAME" x="402.59" y="60.325" size="1.778" layer="95" rot="MR0"/>
+<attribute name="VALUE" x="402.59" y="57.15" size="1.778" layer="96" rot="MR0"/>
 </instance>
-<instance part="C63" gate="G$1" x="391.16" y="59.69" smashed="yes" rot="MR0">
-<attribute name="NAME" x="389.89" y="60.325" size="1.778" layer="95" rot="MR0"/>
-<attribute name="VALUE" x="389.89" y="57.15" size="1.778" layer="96" rot="MR0"/>
+<instance part="C63" gate="G$1" x="396.24" y="59.69" smashed="yes" rot="MR0">
+<attribute name="NAME" x="394.97" y="60.325" size="1.778" layer="95" rot="MR0"/>
+<attribute name="VALUE" x="394.97" y="57.15" size="1.778" layer="96" rot="MR0"/>
 </instance>
-<instance part="C69" gate="G$1" x="398.78" y="67.31" smashed="yes" rot="MR0">
-<attribute name="NAME" x="397.51" y="67.945" size="1.778" layer="95" rot="MR0"/>
-<attribute name="VALUE" x="397.51" y="64.77" size="1.778" layer="96" rot="MR0"/>
+<instance part="C69" gate="G$1" x="403.86" y="67.31" smashed="yes" rot="MR0">
+<attribute name="NAME" x="402.59" y="67.945" size="1.778" layer="95" rot="MR0"/>
+<attribute name="VALUE" x="402.59" y="64.77" size="1.778" layer="96" rot="MR0"/>
 </instance>
-<instance part="C62" gate="G$1" x="391.16" y="67.31" smashed="yes" rot="MR0">
-<attribute name="NAME" x="389.89" y="67.945" size="1.778" layer="95" rot="MR0"/>
-<attribute name="VALUE" x="389.89" y="64.77" size="1.778" layer="96" rot="MR0"/>
+<instance part="C62" gate="G$1" x="396.24" y="67.31" smashed="yes" rot="MR0">
+<attribute name="NAME" x="394.97" y="67.945" size="1.778" layer="95" rot="MR0"/>
+<attribute name="VALUE" x="394.97" y="64.77" size="1.778" layer="96" rot="MR0"/>
 </instance>
-<instance part="C92" gate="G$1" x="492.76" y="59.69" smashed="yes">
-<attribute name="NAME" x="494.03" y="60.325" size="1.778" layer="95"/>
-<attribute name="VALUE" x="494.03" y="57.15" size="1.778" layer="96"/>
+<instance part="C92" gate="G$1" x="497.84" y="59.69" smashed="yes">
+<attribute name="NAME" x="499.11" y="60.325" size="1.778" layer="95"/>
+<attribute name="VALUE" x="499.11" y="57.15" size="1.778" layer="96"/>
 </instance>
-<instance part="C94" gate="G$1" x="500.38" y="59.69" smashed="yes">
-<attribute name="NAME" x="501.65" y="60.325" size="1.778" layer="95"/>
-<attribute name="VALUE" x="501.65" y="57.15" size="1.778" layer="96"/>
+<instance part="C94" gate="G$1" x="505.46" y="59.69" smashed="yes">
+<attribute name="NAME" x="506.73" y="60.325" size="1.778" layer="95"/>
+<attribute name="VALUE" x="506.73" y="57.15" size="1.778" layer="96"/>
 </instance>
-<instance part="C91" gate="G$1" x="492.76" y="67.31" smashed="yes">
-<attribute name="NAME" x="494.03" y="67.945" size="1.778" layer="95"/>
-<attribute name="VALUE" x="494.03" y="64.77" size="1.778" layer="96"/>
+<instance part="C91" gate="G$1" x="497.84" y="67.31" smashed="yes">
+<attribute name="NAME" x="499.11" y="67.945" size="1.778" layer="95"/>
+<attribute name="VALUE" x="499.11" y="64.77" size="1.778" layer="96"/>
 </instance>
-<instance part="C93" gate="G$1" x="500.38" y="67.31" smashed="yes">
-<attribute name="NAME" x="501.65" y="67.945" size="1.778" layer="95"/>
-<attribute name="VALUE" x="501.65" y="64.77" size="1.778" layer="96"/>
+<instance part="C93" gate="G$1" x="505.46" y="67.31" smashed="yes">
+<attribute name="NAME" x="506.73" y="67.945" size="1.778" layer="95"/>
+<attribute name="VALUE" x="506.73" y="64.77" size="1.778" layer="96"/>
 </instance>
-<instance part="C77" gate="G$1" x="438.15" y="99.06" smashed="yes" rot="R90">
-<attribute name="NAME" x="437.515" y="100.33" size="1.778" layer="95" rot="R90"/>
-<attribute name="VALUE" x="440.69" y="100.33" size="1.778" layer="96" rot="R90"/>
+<instance part="C77" gate="G$1" x="443.23" y="99.06" smashed="yes" rot="R90">
+<attribute name="NAME" x="442.595" y="100.33" size="1.778" layer="95" rot="R90"/>
+<attribute name="VALUE" x="445.77" y="100.33" size="1.778" layer="96" rot="R90"/>
 </instance>
-<instance part="C86" gate="G$1" x="453.39" y="99.06" smashed="yes" rot="MR90">
-<attribute name="NAME" x="454.025" y="100.33" size="1.778" layer="95" rot="MR90"/>
-<attribute name="VALUE" x="450.85" y="100.33" size="1.778" layer="96" rot="MR90"/>
+<instance part="C86" gate="G$1" x="458.47" y="99.06" smashed="yes" rot="MR90">
+<attribute name="NAME" x="459.105" y="100.33" size="1.778" layer="95" rot="MR90"/>
+<attribute name="VALUE" x="455.93" y="100.33" size="1.778" layer="96" rot="MR90"/>
 </instance>
-<instance part="C85" gate="G$1" x="453.39" y="106.68" smashed="yes" rot="MR90">
-<attribute name="NAME" x="454.025" y="107.95" size="1.778" layer="95" rot="MR90"/>
-<attribute name="VALUE" x="450.85" y="107.95" size="1.778" layer="96" rot="MR90"/>
+<instance part="C85" gate="G$1" x="458.47" y="106.68" smashed="yes" rot="MR90">
+<attribute name="NAME" x="459.105" y="107.95" size="1.778" layer="95" rot="MR90"/>
+<attribute name="VALUE" x="455.93" y="107.95" size="1.778" layer="96" rot="MR90"/>
 </instance>
-<instance part="C76" gate="G$1" x="438.15" y="106.68" smashed="yes" rot="R90">
-<attribute name="NAME" x="437.515" y="107.95" size="1.778" layer="95" rot="R90"/>
-<attribute name="VALUE" x="440.69" y="107.95" size="1.778" layer="96" rot="R90"/>
+<instance part="C76" gate="G$1" x="443.23" y="106.68" smashed="yes" rot="R90">
+<attribute name="NAME" x="442.595" y="107.95" size="1.778" layer="95" rot="R90"/>
+<attribute name="VALUE" x="445.77" y="107.95" size="1.778" layer="96" rot="R90"/>
 </instance>
-<instance part="C73" gate="G$1" x="438.15" y="129.54" smashed="yes" rot="R90">
-<attribute name="NAME" x="437.261" y="130.048" size="1.778" layer="95" rot="R90"/>
-<attribute name="VALUE" x="440.563" y="129.794" size="1.778" layer="96" rot="R90"/>
+<instance part="C73" gate="G$1" x="443.23" y="129.54" smashed="yes" rot="R90">
+<attribute name="NAME" x="442.341" y="130.048" size="1.778" layer="95" rot="R90"/>
+<attribute name="VALUE" x="445.643" y="129.794" size="1.778" layer="96" rot="R90"/>
 </instance>
-<instance part="C82" gate="G$1" x="453.39" y="129.54" smashed="yes" rot="MR90">
-<attribute name="NAME" x="454.279" y="130.048" size="1.778" layer="95" rot="MR90"/>
-<attribute name="VALUE" x="450.977" y="129.794" size="1.778" layer="96" rot="MR90"/>
+<instance part="C82" gate="G$1" x="458.47" y="129.54" smashed="yes" rot="MR90">
+<attribute name="NAME" x="459.359" y="130.048" size="1.778" layer="95" rot="MR90"/>
+<attribute name="VALUE" x="456.057" y="129.794" size="1.778" layer="96" rot="MR90"/>
 </instance>
-<instance part="SUPPLY171" gate="GND" x="445.77" y="124.46" smashed="yes"/>
+<instance part="SUPPLY171" gate="GND" x="450.85" y="124.46" smashed="yes"/>
 <instance part="IC8" gate="G$1" x="233.68" y="231.14" smashed="yes">
 <attribute name="NAME" x="226.06" y="237.49" size="1.778" layer="95"/>
 <attribute name="VALUE" x="236.22" y="226.06" size="1.778" layer="96"/>
@@ -6589,46 +6635,46 @@ to GND here</text>
 <attribute name="VALUE" x="250.19" y="226.06" size="1.778" layer="96"/>
 </instance>
 <instance part="SUPPLY40" gate="GND" x="248.92" y="223.52" smashed="yes"/>
-<instance part="C44" gate="G$1" x="266.7" y="93.98" smashed="yes" rot="MR0">
-<attribute name="NAME" x="265.43" y="94.615" size="1.778" layer="95" rot="MR0"/>
-<attribute name="VALUE" x="265.43" y="91.44" size="1.778" layer="96" rot="MR0"/>
+<instance part="C44" gate="G$1" x="266.7" y="91.44" smashed="yes" rot="MR0">
+<attribute name="NAME" x="265.43" y="92.075" size="1.778" layer="95" rot="MR0"/>
+<attribute name="VALUE" x="265.43" y="88.9" size="1.778" layer="96" rot="MR0"/>
 </instance>
-<instance part="C46" gate="G$1" x="274.32" y="93.98" smashed="yes" rot="MR0">
-<attribute name="NAME" x="273.05" y="94.615" size="1.778" layer="95" rot="MR0"/>
-<attribute name="VALUE" x="273.05" y="91.44" size="1.778" layer="96" rot="MR0"/>
+<instance part="C46" gate="G$1" x="274.32" y="91.44" smashed="yes" rot="MR0">
+<attribute name="NAME" x="273.05" y="92.075" size="1.778" layer="95" rot="MR0"/>
+<attribute name="VALUE" x="273.05" y="88.9" size="1.778" layer="96" rot="MR0"/>
 </instance>
-<instance part="SUPPLY41" gate="GND" x="266.7" y="88.9" smashed="yes"/>
-<instance part="SUPPLY42" gate="GND" x="274.32" y="88.9" smashed="yes"/>
-<instance part="C59" gate="G$1" x="383.54" y="12.7" smashed="yes" rot="MR0">
-<attribute name="NAME" x="382.27" y="13.335" size="1.778" layer="95" rot="MR0"/>
-<attribute name="VALUE" x="382.27" y="10.16" size="1.778" layer="96" rot="MR0"/>
+<instance part="SUPPLY41" gate="GND" x="266.7" y="86.36" smashed="yes"/>
+<instance part="SUPPLY42" gate="GND" x="274.32" y="86.36" smashed="yes"/>
+<instance part="C59" gate="G$1" x="388.62" y="12.7" smashed="yes" rot="MR0">
+<attribute name="NAME" x="387.35" y="13.335" size="1.778" layer="95" rot="MR0"/>
+<attribute name="VALUE" x="387.35" y="10.16" size="1.778" layer="96" rot="MR0"/>
 </instance>
-<instance part="C64" gate="G$1" x="391.16" y="12.7" smashed="yes" rot="MR0">
-<attribute name="NAME" x="389.89" y="13.335" size="1.778" layer="95" rot="MR0"/>
-<attribute name="VALUE" x="389.89" y="10.16" size="1.778" layer="96" rot="MR0"/>
+<instance part="C64" gate="G$1" x="396.24" y="12.7" smashed="yes" rot="MR0">
+<attribute name="NAME" x="394.97" y="13.335" size="1.778" layer="95" rot="MR0"/>
+<attribute name="VALUE" x="394.97" y="10.16" size="1.778" layer="96" rot="MR0"/>
 </instance>
-<instance part="SUPPLY49" gate="GND" x="383.54" y="7.62" smashed="yes"/>
-<instance part="SUPPLY50" gate="GND" x="391.16" y="7.62" smashed="yes"/>
-<instance part="C43" gate="G$1" x="261.62" y="15.24" smashed="yes" rot="MR0">
-<attribute name="NAME" x="260.35" y="15.875" size="1.778" layer="95" rot="MR0"/>
-<attribute name="VALUE" x="260.35" y="12.7" size="1.778" layer="96" rot="MR0"/>
+<instance part="SUPPLY49" gate="GND" x="388.62" y="7.62" smashed="yes"/>
+<instance part="SUPPLY50" gate="GND" x="396.24" y="7.62" smashed="yes"/>
+<instance part="C43" gate="G$1" x="261.62" y="12.7" smashed="yes" rot="MR0">
+<attribute name="NAME" x="260.35" y="13.335" size="1.778" layer="95" rot="MR0"/>
+<attribute name="VALUE" x="260.35" y="10.16" size="1.778" layer="96" rot="MR0"/>
 </instance>
-<instance part="SUPPLY51" gate="GND" x="261.62" y="10.16" smashed="yes"/>
-<instance part="C45" gate="G$1" x="269.24" y="15.24" smashed="yes" rot="MR0">
-<attribute name="NAME" x="267.97" y="15.875" size="1.778" layer="95" rot="MR0"/>
-<attribute name="VALUE" x="267.97" y="12.7" size="1.778" layer="96" rot="MR0"/>
+<instance part="SUPPLY51" gate="GND" x="261.62" y="7.62" smashed="yes"/>
+<instance part="C45" gate="G$1" x="269.24" y="12.7" smashed="yes" rot="MR0">
+<attribute name="NAME" x="267.97" y="13.335" size="1.778" layer="95" rot="MR0"/>
+<attribute name="VALUE" x="267.97" y="10.16" size="1.778" layer="96" rot="MR0"/>
 </instance>
-<instance part="SUPPLY52" gate="GND" x="269.24" y="10.16" smashed="yes"/>
-<instance part="C48" gate="G$1" x="276.86" y="15.24" smashed="yes" rot="MR0">
-<attribute name="NAME" x="275.59" y="15.875" size="1.778" layer="95" rot="MR0"/>
-<attribute name="VALUE" x="275.59" y="12.7" size="1.778" layer="96" rot="MR0"/>
+<instance part="SUPPLY52" gate="GND" x="269.24" y="7.62" smashed="yes"/>
+<instance part="C48" gate="G$1" x="276.86" y="12.7" smashed="yes" rot="MR0">
+<attribute name="NAME" x="275.59" y="13.335" size="1.778" layer="95" rot="MR0"/>
+<attribute name="VALUE" x="275.59" y="10.16" size="1.778" layer="96" rot="MR0"/>
 </instance>
-<instance part="SUPPLY80" gate="GND" x="276.86" y="10.16" smashed="yes"/>
-<instance part="C71" gate="G$1" x="398.78" y="12.7" smashed="yes" rot="MR0">
-<attribute name="NAME" x="397.51" y="13.335" size="1.778" layer="95" rot="MR0"/>
-<attribute name="VALUE" x="397.51" y="10.16" size="1.778" layer="96" rot="MR0"/>
+<instance part="SUPPLY80" gate="GND" x="276.86" y="7.62" smashed="yes"/>
+<instance part="C71" gate="G$1" x="403.86" y="12.7" smashed="yes" rot="MR0">
+<attribute name="NAME" x="402.59" y="13.335" size="1.778" layer="95" rot="MR0"/>
+<attribute name="VALUE" x="402.59" y="10.16" size="1.778" layer="96" rot="MR0"/>
 </instance>
-<instance part="SUPPLY172" gate="GND" x="398.78" y="7.62" smashed="yes"/>
+<instance part="SUPPLY172" gate="GND" x="403.86" y="7.62" smashed="yes"/>
 <instance part="IC9" gate="G$1" x="233.68" y="210.82" smashed="yes">
 <attribute name="NAME" x="226.06" y="217.17" size="1.778" layer="95"/>
 <attribute name="VALUE" x="236.22" y="205.74" size="1.778" layer="96"/>
@@ -6663,9 +6709,9 @@ to GND here</text>
 <attribute name="NAME" x="408.94" y="254" size="1.778" layer="95"/>
 <attribute name="VALUE" x="421.64" y="254" size="1.778" layer="96"/>
 </instance>
-<instance part="C78" gate="G$1" x="449.58" y="248.92" smashed="yes" rot="R90">
-<attribute name="NAME" x="448.945" y="250.19" size="1.778" layer="95" rot="R90"/>
-<attribute name="VALUE" x="452.12" y="250.19" size="1.778" layer="96" rot="R90"/>
+<instance part="C78" gate="G$1" x="452.12" y="248.92" smashed="yes" rot="R90">
+<attribute name="NAME" x="451.485" y="250.19" size="1.778" layer="95" rot="R90"/>
+<attribute name="VALUE" x="454.66" y="250.19" size="1.778" layer="96" rot="R90"/>
 </instance>
 <instance part="C79" gate="G$1" x="449.58" y="243.84" smashed="yes" rot="MR270">
 <attribute name="NAME" x="448.945" y="242.57" size="1.778" layer="95" rot="MR270"/>
@@ -6675,17 +6721,17 @@ to GND here</text>
 <attribute name="NAME" x="408.94" y="223.52" size="1.778" layer="95"/>
 <attribute name="VALUE" x="421.64" y="223.52" size="1.778" layer="96"/>
 </instance>
-<instance part="C80" gate="G$1" x="449.58" y="218.44" smashed="yes" rot="R90">
-<attribute name="NAME" x="448.945" y="219.71" size="1.778" layer="95" rot="R90"/>
-<attribute name="VALUE" x="452.12" y="219.71" size="1.778" layer="96" rot="R90"/>
+<instance part="C80" gate="G$1" x="452.12" y="218.44" smashed="yes" rot="R90">
+<attribute name="NAME" x="451.485" y="219.71" size="1.778" layer="95" rot="R90"/>
+<attribute name="VALUE" x="454.66" y="219.71" size="1.778" layer="96" rot="R90"/>
 </instance>
 <instance part="C81" gate="G$1" x="449.58" y="213.36" smashed="yes" rot="MR270">
 <attribute name="NAME" x="448.945" y="212.09" size="1.778" layer="95" rot="MR270"/>
 <attribute name="VALUE" x="452.12" y="212.09" size="1.778" layer="96" rot="MR270"/>
 </instance>
-<instance part="SUPPLY179" gate="GND" x="454.66" y="248.92" smashed="yes" rot="R90"/>
+<instance part="SUPPLY179" gate="GND" x="457.2" y="248.92" smashed="yes" rot="R90"/>
 <instance part="SUPPLY180" gate="GND" x="454.66" y="243.84" smashed="yes" rot="R90"/>
-<instance part="SUPPLY181" gate="GND" x="454.66" y="218.44" smashed="yes" rot="R90"/>
+<instance part="SUPPLY181" gate="GND" x="457.2" y="218.44" smashed="yes" rot="R90"/>
 <instance part="SUPPLY182" gate="GND" x="454.66" y="213.36" smashed="yes" rot="R90"/>
 <instance part="SUPPLY183" gate="GND" x="444.5" y="236.22" smashed="yes"/>
 <instance part="SUPPLY184" gate="GND" x="444.5" y="205.74" smashed="yes"/>
@@ -6700,59 +6746,59 @@ to GND here</text>
 <attribute name="VALUE" x="191.135" y="93.98" size="1.778" layer="96" rot="R90"/>
 </instance>
 <instance part="SUPPLY54" gate="GND" x="187.96" y="88.9" smashed="yes"/>
-<instance part="R50" gate="G$1" x="568.96" y="119.38" smashed="yes">
-<attribute name="NAME" x="563.88" y="123.825" size="1.778" layer="95"/>
-<attribute name="VALUE" x="563.88" y="121.285" size="1.778" layer="96"/>
+<instance part="R50" gate="G$1" x="581.66" y="119.38" smashed="yes">
+<attribute name="NAME" x="576.58" y="123.825" size="1.778" layer="95"/>
+<attribute name="VALUE" x="576.58" y="121.285" size="1.778" layer="96"/>
 </instance>
-<instance part="R51" gate="G$1" x="568.96" y="114.3" smashed="yes">
-<attribute name="NAME" x="563.88" y="111.125" size="1.778" layer="95"/>
-<attribute name="VALUE" x="563.88" y="108.585" size="1.778" layer="96"/>
+<instance part="R51" gate="G$1" x="581.66" y="114.3" smashed="yes">
+<attribute name="NAME" x="576.58" y="111.125" size="1.778" layer="95"/>
+<attribute name="VALUE" x="576.58" y="108.585" size="1.778" layer="96"/>
 </instance>
-<instance part="C105" gate="G$1" x="576.58" y="109.22" smashed="yes" rot="MR0">
-<attribute name="NAME" x="575.31" y="109.855" size="1.778" layer="95" rot="MR0"/>
-<attribute name="VALUE" x="575.31" y="106.68" size="1.778" layer="96" rot="MR0"/>
+<instance part="C105" gate="G$1" x="589.28" y="109.22" smashed="yes" rot="MR0">
+<attribute name="NAME" x="588.01" y="109.855" size="1.778" layer="95" rot="MR0"/>
+<attribute name="VALUE" x="588.01" y="106.68" size="1.778" layer="96" rot="MR0"/>
 </instance>
-<instance part="C104" gate="G$1" x="576.58" y="124.46" smashed="yes" rot="R180">
-<attribute name="NAME" x="575.31" y="123.825" size="1.778" layer="95" rot="R180"/>
-<attribute name="VALUE" x="575.31" y="127" size="1.778" layer="96" rot="R180"/>
+<instance part="C104" gate="G$1" x="589.28" y="124.46" smashed="yes" rot="R180">
+<attribute name="NAME" x="588.01" y="123.825" size="1.778" layer="95" rot="R180"/>
+<attribute name="VALUE" x="588.01" y="127" size="1.778" layer="96" rot="R180"/>
 </instance>
-<instance part="R54" gate="G$1" x="584.2" y="119.38" smashed="yes">
-<attribute name="NAME" x="580.39" y="123.825" size="1.778" layer="95"/>
-<attribute name="VALUE" x="580.39" y="121.285" size="1.778" layer="96"/>
+<instance part="R54" gate="G$1" x="596.9" y="119.38" smashed="yes">
+<attribute name="NAME" x="593.09" y="123.825" size="1.778" layer="95"/>
+<attribute name="VALUE" x="593.09" y="121.285" size="1.778" layer="96"/>
 </instance>
-<instance part="R55" gate="G$1" x="584.2" y="114.3" smashed="yes">
-<attribute name="NAME" x="580.39" y="111.125" size="1.778" layer="95"/>
-<attribute name="VALUE" x="580.39" y="108.585" size="1.778" layer="96"/>
+<instance part="R55" gate="G$1" x="596.9" y="114.3" smashed="yes">
+<attribute name="NAME" x="593.09" y="111.125" size="1.778" layer="95"/>
+<attribute name="VALUE" x="593.09" y="108.585" size="1.778" layer="96"/>
 </instance>
-<instance part="SUPPLY44" gate="GND" x="576.58" y="104.14" smashed="yes"/>
-<instance part="SUPPLY56" gate="GND" x="576.58" y="129.54" smashed="yes" rot="R180"/>
-<instance part="R60" gate="G$1" x="599.44" y="119.38" smashed="yes">
-<attribute name="NAME" x="596.9" y="123.825" size="1.778" layer="95"/>
-<attribute name="VALUE" x="596.9" y="121.285" size="1.778" layer="96"/>
+<instance part="SUPPLY44" gate="GND" x="589.28" y="104.14" smashed="yes"/>
+<instance part="SUPPLY56" gate="GND" x="589.28" y="129.54" smashed="yes" rot="R180"/>
+<instance part="R60" gate="G$1" x="612.14" y="119.38" smashed="yes">
+<attribute name="NAME" x="609.6" y="123.825" size="1.778" layer="95"/>
+<attribute name="VALUE" x="609.6" y="121.285" size="1.778" layer="96"/>
 </instance>
-<instance part="R61" gate="G$1" x="599.44" y="114.3" smashed="yes">
-<attribute name="NAME" x="596.9" y="111.125" size="1.778" layer="95"/>
-<attribute name="VALUE" x="596.9" y="108.585" size="1.778" layer="96"/>
+<instance part="R61" gate="G$1" x="612.14" y="114.3" smashed="yes">
+<attribute name="NAME" x="609.6" y="111.125" size="1.778" layer="95"/>
+<attribute name="VALUE" x="609.6" y="108.585" size="1.778" layer="96"/>
 </instance>
-<instance part="R66" gate="G$1" x="617.22" y="134.62" smashed="yes">
-<attribute name="NAME" x="612.14" y="136.525" size="1.778" layer="95"/>
-<attribute name="VALUE" x="617.22" y="136.525" size="1.778" layer="96"/>
+<instance part="R66" gate="G$1" x="629.92" y="134.62" smashed="yes">
+<attribute name="NAME" x="624.84" y="136.525" size="1.778" layer="95"/>
+<attribute name="VALUE" x="629.92" y="136.525" size="1.778" layer="96"/>
 </instance>
-<instance part="C120" gate="G$1" x="617.22" y="124.46" smashed="yes" rot="R90">
-<attribute name="NAME" x="616.585" y="125.73" size="1.778" layer="95" rot="R90"/>
-<attribute name="VALUE" x="619.76" y="125.73" size="1.778" layer="96" rot="R90"/>
+<instance part="C120" gate="G$1" x="629.92" y="124.46" smashed="yes" rot="R90">
+<attribute name="NAME" x="629.285" y="125.73" size="1.778" layer="95" rot="R90"/>
+<attribute name="VALUE" x="632.46" y="125.73" size="1.778" layer="96" rot="R90"/>
 </instance>
-<instance part="C121" gate="G$1" x="617.22" y="91.44" smashed="yes" rot="MR270">
-<attribute name="NAME" x="616.585" y="90.17" size="1.778" layer="95" rot="MR270"/>
-<attribute name="VALUE" x="619.76" y="90.17" size="1.778" layer="96" rot="MR270"/>
+<instance part="C121" gate="G$1" x="629.92" y="91.44" smashed="yes" rot="MR270">
+<attribute name="NAME" x="629.285" y="90.17" size="1.778" layer="95" rot="MR270"/>
+<attribute name="VALUE" x="632.46" y="90.17" size="1.778" layer="96" rot="MR270"/>
 </instance>
-<instance part="R67" gate="G$1" x="617.22" y="96.52" smashed="yes">
-<attribute name="NAME" x="614.68" y="98.425" size="1.778" layer="95"/>
-<attribute name="VALUE" x="614.68" y="93.345" size="1.778" layer="96"/>
+<instance part="R67" gate="G$1" x="629.92" y="96.52" smashed="yes">
+<attribute name="NAME" x="627.38" y="98.425" size="1.778" layer="95"/>
+<attribute name="VALUE" x="627.38" y="93.345" size="1.778" layer="96"/>
 </instance>
-<instance part="R37" gate="G$1" x="337.82" y="101.6" smashed="yes" rot="R90">
-<attribute name="NAME" x="335.915" y="99.06" size="1.778" layer="95" rot="R90"/>
-<attribute name="VALUE" x="340.995" y="99.06" size="1.778" layer="96" rot="R90"/>
+<instance part="R37" gate="G$1" x="337.82" y="99.06" smashed="yes" rot="R90">
+<attribute name="NAME" x="335.915" y="96.52" size="1.778" layer="95" rot="R90"/>
+<attribute name="VALUE" x="340.995" y="96.52" size="1.778" layer="96" rot="R90"/>
 </instance>
 <instance part="IC6" gate="G$1" x="142.24" y="2.54" smashed="yes">
 <attribute name="NAME" x="135.89" y="11.43" size="1.778" layer="95"/>
@@ -6817,17 +6863,17 @@ to GND here</text>
 <instance part="SUPPLY55" gate="G$1" x="276.86" y="254" smashed="yes">
 <attribute name="VALUE" x="274.32" y="254" size="1.778" layer="96"/>
 </instance>
-<instance part="C58" gate="G$1" x="383.54" y="59.69" smashed="yes" rot="R180">
-<attribute name="NAME" x="383.032" y="58.801" size="1.778" layer="95" rot="R180"/>
-<attribute name="VALUE" x="383.286" y="62.103" size="1.778" layer="96" rot="R180"/>
+<instance part="C58" gate="G$1" x="381" y="59.69" smashed="yes" rot="R180">
+<attribute name="NAME" x="380.492" y="58.801" size="1.778" layer="95" rot="R180"/>
+<attribute name="VALUE" x="380.746" y="62.103" size="1.778" layer="96" rot="R180"/>
 </instance>
-<instance part="C95" gate="G$1" x="508" y="59.69" smashed="yes" rot="MR180">
-<attribute name="NAME" x="508.508" y="58.801" size="1.778" layer="95" rot="MR180"/>
-<attribute name="VALUE" x="508.254" y="62.103" size="1.778" layer="96" rot="MR180"/>
+<instance part="C95" gate="G$1" x="520.7" y="59.69" smashed="yes" rot="MR180">
+<attribute name="NAME" x="521.208" y="58.801" size="1.778" layer="95" rot="MR180"/>
+<attribute name="VALUE" x="520.954" y="62.103" size="1.778" layer="96" rot="MR180"/>
 </instance>
-<instance part="J3" gate="G$1" x="497.84" y="43.18" smashed="yes" rot="MR180">
-<attribute name="NAME" x="497.84" y="40.64" size="1.778" layer="95" rot="MR180"/>
-<attribute name="VALUE" x="499.11" y="46.99" size="1.778" layer="96" rot="MR180"/>
+<instance part="J3" gate="G$1" x="502.92" y="43.18" smashed="yes" rot="MR180">
+<attribute name="NAME" x="502.92" y="40.64" size="1.778" layer="95" rot="MR180"/>
+<attribute name="VALUE" x="504.19" y="46.99" size="1.778" layer="96" rot="MR180"/>
 </instance>
 <instance part="C55" gate="G$1" x="355.6" y="243.84" smashed="yes" rot="MR0">
 <attribute name="NAME" x="354.33" y="244.475" size="1.778" layer="95" rot="MR0"/>
@@ -6890,69 +6936,69 @@ to GND here</text>
 <instance part="SUPPLY192" gate="G$1" x="149.86" y="218.44" smashed="yes">
 <attribute name="VALUE" x="147.32" y="218.44" size="1.778" layer="96"/>
 </instance>
-<instance part="FB9" gate="G$1" x="657.86" y="114.3" smashed="yes" rot="R90">
-<attribute name="NAME" x="660.4" y="119.38" size="1.778" layer="95" rot="R180"/>
-<attribute name="VALUE" x="660.4" y="113.03" size="1.778" layer="96" rot="R180"/>
+<instance part="FB9" gate="G$1" x="670.56" y="114.3" smashed="yes" rot="R90">
+<attribute name="NAME" x="673.1" y="119.38" size="1.778" layer="95" rot="R180"/>
+<attribute name="VALUE" x="673.1" y="113.03" size="1.778" layer="96" rot="R180"/>
 </instance>
-<instance part="R52" gate="G$1" x="568.96" y="55.88" smashed="yes">
-<attribute name="NAME" x="563.88" y="60.325" size="1.778" layer="95"/>
-<attribute name="VALUE" x="563.88" y="57.785" size="1.778" layer="96"/>
+<instance part="R52" gate="G$1" x="581.66" y="55.88" smashed="yes">
+<attribute name="NAME" x="576.58" y="60.325" size="1.778" layer="95"/>
+<attribute name="VALUE" x="576.58" y="57.785" size="1.778" layer="96"/>
 </instance>
-<instance part="R53" gate="G$1" x="568.96" y="50.8" smashed="yes">
-<attribute name="NAME" x="563.88" y="47.625" size="1.778" layer="95"/>
-<attribute name="VALUE" x="563.88" y="45.085" size="1.778" layer="96"/>
+<instance part="R53" gate="G$1" x="581.66" y="50.8" smashed="yes">
+<attribute name="NAME" x="576.58" y="47.625" size="1.778" layer="95"/>
+<attribute name="VALUE" x="576.58" y="45.085" size="1.778" layer="96"/>
 </instance>
-<instance part="C107" gate="G$1" x="576.58" y="45.72" smashed="yes" rot="MR0">
-<attribute name="NAME" x="575.31" y="46.355" size="1.778" layer="95" rot="MR0"/>
-<attribute name="VALUE" x="575.31" y="43.18" size="1.778" layer="96" rot="MR0"/>
+<instance part="C107" gate="G$1" x="589.28" y="45.72" smashed="yes" rot="MR0">
+<attribute name="NAME" x="588.01" y="46.355" size="1.778" layer="95" rot="MR0"/>
+<attribute name="VALUE" x="588.01" y="43.18" size="1.778" layer="96" rot="MR0"/>
 </instance>
-<instance part="C106" gate="G$1" x="576.58" y="60.96" smashed="yes" rot="R180">
-<attribute name="NAME" x="575.31" y="60.325" size="1.778" layer="95" rot="R180"/>
-<attribute name="VALUE" x="575.31" y="63.5" size="1.778" layer="96" rot="R180"/>
+<instance part="C106" gate="G$1" x="589.28" y="60.96" smashed="yes" rot="R180">
+<attribute name="NAME" x="588.01" y="60.325" size="1.778" layer="95" rot="R180"/>
+<attribute name="VALUE" x="588.01" y="63.5" size="1.778" layer="96" rot="R180"/>
 </instance>
-<instance part="R56" gate="G$1" x="584.2" y="55.88" smashed="yes">
-<attribute name="NAME" x="580.39" y="60.325" size="1.778" layer="95"/>
-<attribute name="VALUE" x="580.39" y="57.785" size="1.778" layer="96"/>
+<instance part="R56" gate="G$1" x="596.9" y="55.88" smashed="yes">
+<attribute name="NAME" x="593.09" y="60.325" size="1.778" layer="95"/>
+<attribute name="VALUE" x="593.09" y="57.785" size="1.778" layer="96"/>
 </instance>
-<instance part="R57" gate="G$1" x="584.2" y="50.8" smashed="yes">
-<attribute name="NAME" x="580.39" y="47.625" size="1.778" layer="95"/>
-<attribute name="VALUE" x="580.39" y="45.085" size="1.778" layer="96"/>
+<instance part="R57" gate="G$1" x="596.9" y="50.8" smashed="yes">
+<attribute name="NAME" x="593.09" y="47.625" size="1.778" layer="95"/>
+<attribute name="VALUE" x="593.09" y="45.085" size="1.778" layer="96"/>
 </instance>
-<instance part="SUPPLY60" gate="GND" x="576.58" y="40.64" smashed="yes"/>
-<instance part="SUPPLY62" gate="GND" x="576.58" y="66.04" smashed="yes" rot="R180"/>
-<instance part="R62" gate="G$1" x="599.44" y="55.88" smashed="yes">
-<attribute name="NAME" x="596.9" y="60.325" size="1.778" layer="95"/>
-<attribute name="VALUE" x="596.9" y="57.785" size="1.778" layer="96"/>
+<instance part="SUPPLY60" gate="GND" x="589.28" y="40.64" smashed="yes"/>
+<instance part="SUPPLY62" gate="GND" x="589.28" y="66.04" smashed="yes" rot="R180"/>
+<instance part="R62" gate="G$1" x="612.14" y="55.88" smashed="yes">
+<attribute name="NAME" x="609.6" y="60.325" size="1.778" layer="95"/>
+<attribute name="VALUE" x="609.6" y="57.785" size="1.778" layer="96"/>
 </instance>
-<instance part="R63" gate="G$1" x="599.44" y="50.8" smashed="yes">
-<attribute name="NAME" x="596.9" y="47.625" size="1.778" layer="95"/>
-<attribute name="VALUE" x="596.9" y="45.085" size="1.778" layer="96"/>
+<instance part="R63" gate="G$1" x="612.14" y="50.8" smashed="yes">
+<attribute name="NAME" x="609.6" y="47.625" size="1.778" layer="95"/>
+<attribute name="VALUE" x="609.6" y="45.085" size="1.778" layer="96"/>
 </instance>
-<instance part="R68" gate="G$1" x="617.22" y="71.12" smashed="yes">
-<attribute name="NAME" x="612.14" y="73.025" size="1.778" layer="95"/>
-<attribute name="VALUE" x="617.22" y="73.025" size="1.778" layer="96"/>
+<instance part="R68" gate="G$1" x="629.92" y="71.12" smashed="yes">
+<attribute name="NAME" x="624.84" y="73.025" size="1.778" layer="95"/>
+<attribute name="VALUE" x="629.92" y="73.025" size="1.778" layer="96"/>
 </instance>
-<instance part="C122" gate="G$1" x="617.22" y="60.96" smashed="yes" rot="R90">
-<attribute name="NAME" x="616.585" y="62.23" size="1.778" layer="95" rot="R90"/>
-<attribute name="VALUE" x="619.76" y="62.23" size="1.778" layer="96" rot="R90"/>
+<instance part="C122" gate="G$1" x="629.92" y="60.96" smashed="yes" rot="R90">
+<attribute name="NAME" x="629.285" y="62.23" size="1.778" layer="95" rot="R90"/>
+<attribute name="VALUE" x="632.46" y="62.23" size="1.778" layer="96" rot="R90"/>
 </instance>
-<instance part="C123" gate="G$1" x="617.22" y="27.94" smashed="yes" rot="MR270">
-<attribute name="NAME" x="616.585" y="26.67" size="1.778" layer="95" rot="MR270"/>
-<attribute name="VALUE" x="619.76" y="26.67" size="1.778" layer="96" rot="MR270"/>
+<instance part="C123" gate="G$1" x="629.92" y="27.94" smashed="yes" rot="MR270">
+<attribute name="NAME" x="629.285" y="26.67" size="1.778" layer="95" rot="MR270"/>
+<attribute name="VALUE" x="632.46" y="26.67" size="1.778" layer="96" rot="MR270"/>
 </instance>
-<instance part="R69" gate="G$1" x="617.22" y="33.02" smashed="yes">
-<attribute name="NAME" x="614.68" y="34.925" size="1.778" layer="95"/>
-<attribute name="VALUE" x="614.68" y="29.845" size="1.778" layer="96"/>
+<instance part="R69" gate="G$1" x="629.92" y="33.02" smashed="yes">
+<attribute name="NAME" x="627.38" y="34.925" size="1.778" layer="95"/>
+<attribute name="VALUE" x="627.38" y="29.845" size="1.778" layer="96"/>
 </instance>
-<instance part="FB10" gate="G$1" x="657.86" y="50.8" smashed="yes" rot="R90">
-<attribute name="NAME" x="660.4" y="55.88" size="1.778" layer="95" rot="R180"/>
-<attribute name="VALUE" x="660.4" y="49.53" size="1.778" layer="96" rot="R180"/>
+<instance part="FB10" gate="G$1" x="670.56" y="50.8" smashed="yes" rot="R90">
+<attribute name="NAME" x="673.1" y="55.88" size="1.778" layer="95" rot="R180"/>
+<attribute name="VALUE" x="673.1" y="49.53" size="1.778" layer="96" rot="R180"/>
 </instance>
-<instance part="CON3" gate="G$1" x="703.58" y="81.28" smashed="yes" rot="MR0">
-<attribute name="NAME" x="708.66" y="76.2" size="1.778" layer="95" rot="MR0"/>
-<attribute name="VALUE" x="708.66" y="73.66" size="1.778" layer="96" rot="MR0"/>
+<instance part="CON3" gate="G$1" x="716.28" y="81.28" smashed="yes" rot="MR0">
+<attribute name="NAME" x="721.36" y="76.2" size="1.778" layer="95" rot="MR0"/>
+<attribute name="VALUE" x="721.36" y="73.66" size="1.778" layer="96" rot="MR0"/>
 </instance>
-<instance part="SUPPLY193" gate="GND" x="698.5" y="76.2" smashed="yes"/>
+<instance part="SUPPLY193" gate="GND" x="711.2" y="76.2" smashed="yes"/>
 <instance part="R41" gate="G$1" x="375.92" y="256.54" smashed="yes">
 <attribute name="NAME" x="373.38" y="258.445" size="1.778" layer="95"/>
 <attribute name="VALUE" x="373.38" y="253.365" size="1.778" layer="96"/>
@@ -6966,7 +7012,7 @@ to GND here</text>
 <attribute name="VALUE" x="249.174" y="246.507" size="1.778" layer="96"/>
 </instance>
 <instance part="SUPPLY198" gate="GND" x="248.92" y="243.84" smashed="yes"/>
-<instance part="SUPPLY199" gate="GND" x="355.6" y="43.18" smashed="yes" rot="R90"/>
+<instance part="SUPPLY199" gate="GND" x="355.6" y="40.64" smashed="yes" rot="R90"/>
 <instance part="C30" gate="G$1" x="193.04" y="248.92" smashed="yes" rot="MR0">
 <attribute name="NAME" x="192.532" y="249.809" size="1.778" layer="95" rot="MR0"/>
 <attribute name="VALUE" x="192.786" y="246.507" size="1.778" layer="96" rot="MR0"/>
@@ -7000,47 +7046,47 @@ to GND here</text>
 <attribute name="NAME" x="304.292" y="244.729" size="1.778" layer="95" rot="MR0"/>
 <attribute name="VALUE" x="304.546" y="241.427" size="1.778" layer="96" rot="MR0"/>
 </instance>
-<instance part="SUPPLY190" gate="GND" x="304.8" y="236.22" smashed="yes"/>
-<instance part="C116" gate="G$1" x="599.44" y="-5.08" smashed="yes">
-<attribute name="NAME" x="600.71" y="-4.445" size="1.778" layer="95"/>
-<attribute name="VALUE" x="600.71" y="-7.62" size="1.778" layer="96"/>
+<instance part="SUPPLY190" gate="GND" x="304.8" y="238.76" smashed="yes"/>
+<instance part="C116" gate="G$1" x="612.14" y="-5.08" smashed="yes">
+<attribute name="NAME" x="613.41" y="-4.445" size="1.778" layer="95"/>
+<attribute name="VALUE" x="613.41" y="-7.62" size="1.778" layer="96"/>
 </instance>
-<instance part="C117" gate="G$1" x="599.44" y="-20.32" smashed="yes">
-<attribute name="NAME" x="600.71" y="-19.685" size="1.778" layer="95"/>
-<attribute name="VALUE" x="600.71" y="-22.86" size="1.778" layer="96"/>
+<instance part="C117" gate="G$1" x="612.14" y="-20.32" smashed="yes">
+<attribute name="NAME" x="613.41" y="-19.685" size="1.778" layer="95"/>
+<attribute name="VALUE" x="613.41" y="-22.86" size="1.778" layer="96"/>
 </instance>
-<instance part="C118" gate="G$1" x="607.06" y="-5.08" smashed="yes">
-<attribute name="NAME" x="608.33" y="-4.445" size="1.778" layer="95"/>
-<attribute name="VALUE" x="608.33" y="-7.62" size="1.778" layer="96"/>
+<instance part="C118" gate="G$1" x="619.76" y="-5.08" smashed="yes">
+<attribute name="NAME" x="621.03" y="-4.445" size="1.778" layer="95"/>
+<attribute name="VALUE" x="621.03" y="-7.62" size="1.778" layer="96"/>
 </instance>
-<instance part="C119" gate="G$1" x="607.06" y="-20.32" smashed="yes">
-<attribute name="NAME" x="608.33" y="-19.685" size="1.778" layer="95"/>
-<attribute name="VALUE" x="608.33" y="-22.86" size="1.778" layer="96"/>
+<instance part="C119" gate="G$1" x="619.76" y="-20.32" smashed="yes">
+<attribute name="NAME" x="621.03" y="-19.685" size="1.778" layer="95"/>
+<attribute name="VALUE" x="621.03" y="-22.86" size="1.778" layer="96"/>
 </instance>
-<instance part="SUPPLY191" gate="GND" x="599.44" y="-10.16" smashed="yes"/>
-<instance part="SUPPLY207" gate="GND" x="607.06" y="-10.16" smashed="yes"/>
-<instance part="SUPPLY208" gate="GND" x="599.44" y="-15.24" smashed="yes" rot="R180"/>
-<instance part="SUPPLY209" gate="GND" x="607.06" y="-15.24" smashed="yes" rot="R180"/>
-<instance part="C130" gate="G$1" x="650.24" y="-2.54" smashed="yes">
-<attribute name="NAME" x="651.51" y="-1.905" size="1.778" layer="95"/>
-<attribute name="VALUE" x="651.51" y="-5.08" size="1.778" layer="96"/>
+<instance part="SUPPLY191" gate="GND" x="612.14" y="-10.16" smashed="yes"/>
+<instance part="SUPPLY207" gate="GND" x="619.76" y="-10.16" smashed="yes"/>
+<instance part="SUPPLY208" gate="GND" x="612.14" y="-15.24" smashed="yes" rot="R180"/>
+<instance part="SUPPLY209" gate="GND" x="619.76" y="-15.24" smashed="yes" rot="R180"/>
+<instance part="C130" gate="G$1" x="662.94" y="-2.54" smashed="yes">
+<attribute name="NAME" x="664.21" y="-1.905" size="1.778" layer="95"/>
+<attribute name="VALUE" x="664.21" y="-5.08" size="1.778" layer="96"/>
 </instance>
-<instance part="C131" gate="G$1" x="650.24" y="-17.78" smashed="yes">
-<attribute name="NAME" x="651.51" y="-17.145" size="1.778" layer="95"/>
-<attribute name="VALUE" x="651.51" y="-20.32" size="1.778" layer="96"/>
+<instance part="C131" gate="G$1" x="662.94" y="-17.78" smashed="yes">
+<attribute name="NAME" x="664.21" y="-17.145" size="1.778" layer="95"/>
+<attribute name="VALUE" x="664.21" y="-20.32" size="1.778" layer="96"/>
 </instance>
-<instance part="C132" gate="G$1" x="657.86" y="-2.54" smashed="yes">
-<attribute name="NAME" x="659.13" y="-1.905" size="1.778" layer="95"/>
-<attribute name="VALUE" x="659.13" y="-5.08" size="1.778" layer="96"/>
+<instance part="C132" gate="G$1" x="670.56" y="-2.54" smashed="yes">
+<attribute name="NAME" x="671.83" y="-1.905" size="1.778" layer="95"/>
+<attribute name="VALUE" x="671.83" y="-5.08" size="1.778" layer="96"/>
 </instance>
-<instance part="C133" gate="G$1" x="657.86" y="-17.78" smashed="yes">
-<attribute name="NAME" x="659.13" y="-17.145" size="1.778" layer="95"/>
-<attribute name="VALUE" x="659.13" y="-20.32" size="1.778" layer="96"/>
+<instance part="C133" gate="G$1" x="670.56" y="-17.78" smashed="yes">
+<attribute name="NAME" x="671.83" y="-17.145" size="1.778" layer="95"/>
+<attribute name="VALUE" x="671.83" y="-20.32" size="1.778" layer="96"/>
 </instance>
-<instance part="SUPPLY210" gate="GND" x="650.24" y="-7.62" smashed="yes"/>
-<instance part="SUPPLY211" gate="GND" x="657.86" y="-7.62" smashed="yes"/>
-<instance part="SUPPLY212" gate="GND" x="650.24" y="-12.7" smashed="yes" rot="R180"/>
-<instance part="SUPPLY213" gate="GND" x="657.86" y="-12.7" smashed="yes" rot="R180"/>
+<instance part="SUPPLY210" gate="GND" x="662.94" y="-7.62" smashed="yes"/>
+<instance part="SUPPLY211" gate="GND" x="670.56" y="-7.62" smashed="yes"/>
+<instance part="SUPPLY212" gate="GND" x="662.94" y="-12.7" smashed="yes" rot="R180"/>
+<instance part="SUPPLY213" gate="GND" x="670.56" y="-12.7" smashed="yes" rot="R180"/>
 <instance part="Q10" gate="G$1" x="609.6" y="254" smashed="yes" rot="R90">
 <attribute name="NAME" x="609.6" y="257.81" size="1.778" layer="95" rot="R90"/>
 <attribute name="VALUE" x="612.14" y="257.81" size="1.778" layer="96" rot="R90"/>
@@ -7133,31 +7179,31 @@ to GND here</text>
 </instance>
 <instance part="SUPPLY205" gate="GND" x="574.04" y="246.38" smashed="yes"/>
 <instance part="SUPPLY206" gate="GND" x="574.04" y="187.96" smashed="yes" rot="R180"/>
-<instance part="C136" gate="G$1" x="670.56" y="-2.54" smashed="yes">
-<attribute name="NAME" x="671.83" y="-1.905" size="1.778" layer="95"/>
-<attribute name="VALUE" x="671.83" y="-5.08" size="1.778" layer="96"/>
+<instance part="C136" gate="G$1" x="683.26" y="-2.54" smashed="yes">
+<attribute name="NAME" x="684.53" y="-1.905" size="1.778" layer="95"/>
+<attribute name="VALUE" x="684.53" y="-5.08" size="1.778" layer="96"/>
 </instance>
-<instance part="C137" gate="G$1" x="670.56" y="-17.78" smashed="yes">
-<attribute name="NAME" x="671.83" y="-17.145" size="1.778" layer="95"/>
-<attribute name="VALUE" x="671.83" y="-20.32" size="1.778" layer="96"/>
+<instance part="C137" gate="G$1" x="683.26" y="-17.78" smashed="yes">
+<attribute name="NAME" x="684.53" y="-17.145" size="1.778" layer="95"/>
+<attribute name="VALUE" x="684.53" y="-20.32" size="1.778" layer="96"/>
 </instance>
-<instance part="C138" gate="G$1" x="678.18" y="-2.54" smashed="yes">
-<attribute name="NAME" x="679.45" y="-1.905" size="1.778" layer="95"/>
-<attribute name="VALUE" x="679.45" y="-5.08" size="1.778" layer="96"/>
+<instance part="C138" gate="G$1" x="690.88" y="-2.54" smashed="yes">
+<attribute name="NAME" x="692.15" y="-1.905" size="1.778" layer="95"/>
+<attribute name="VALUE" x="692.15" y="-5.08" size="1.778" layer="96"/>
 </instance>
-<instance part="C139" gate="G$1" x="678.18" y="-17.78" smashed="yes">
-<attribute name="NAME" x="679.45" y="-17.145" size="1.778" layer="95"/>
-<attribute name="VALUE" x="679.45" y="-20.32" size="1.778" layer="96"/>
+<instance part="C139" gate="G$1" x="690.88" y="-17.78" smashed="yes">
+<attribute name="NAME" x="692.15" y="-17.145" size="1.778" layer="95"/>
+<attribute name="VALUE" x="692.15" y="-20.32" size="1.778" layer="96"/>
 </instance>
-<instance part="SUPPLY228" gate="GND" x="670.56" y="-7.62" smashed="yes"/>
-<instance part="SUPPLY229" gate="GND" x="678.18" y="-7.62" smashed="yes"/>
-<instance part="SUPPLY230" gate="GND" x="670.56" y="-12.7" smashed="yes" rot="R180"/>
-<instance part="SUPPLY231" gate="GND" x="678.18" y="-12.7" smashed="yes" rot="R180"/>
-<instance part="TP11" gate="G$1" x="665.48" y="58.42" smashed="yes">
-<attribute name="VALUE" x="666.115" y="62.865" size="1.778" layer="95" rot="R90"/>
+<instance part="SUPPLY228" gate="GND" x="683.26" y="-7.62" smashed="yes"/>
+<instance part="SUPPLY229" gate="GND" x="690.88" y="-7.62" smashed="yes"/>
+<instance part="SUPPLY230" gate="GND" x="683.26" y="-12.7" smashed="yes" rot="R180"/>
+<instance part="SUPPLY231" gate="GND" x="690.88" y="-12.7" smashed="yes" rot="R180"/>
+<instance part="TP11" gate="G$1" x="678.18" y="58.42" smashed="yes">
+<attribute name="VALUE" x="678.815" y="62.865" size="1.778" layer="95" rot="R90"/>
 </instance>
-<instance part="TP12" gate="G$1" x="665.48" y="121.92" smashed="yes">
-<attribute name="VALUE" x="666.115" y="126.365" size="1.778" layer="95" rot="R90"/>
+<instance part="TP12" gate="G$1" x="678.18" y="121.92" smashed="yes">
+<attribute name="VALUE" x="678.815" y="126.365" size="1.778" layer="95" rot="R90"/>
 </instance>
 <instance part="C41" gate="G$1" x="256.54" y="228.6" smashed="yes">
 <attribute name="NAME" x="257.81" y="229.235" size="1.778" layer="95"/>
@@ -7184,16 +7230,16 @@ to GND here</text>
 <instance part="TP2" gate="G$1" x="50.8" y="170.18" smashed="yes" rot="R270">
 <attribute name="VALUE" x="55.245" y="169.545" size="1.778" layer="95"/>
 </instance>
-<instance part="C125" gate="G$1" x="627.38" y="27.94" smashed="yes">
-<attribute name="NAME" x="628.65" y="28.575" size="1.778" layer="95"/>
-<attribute name="VALUE" x="628.65" y="25.4" size="1.778" layer="96"/>
+<instance part="C125" gate="G$1" x="640.08" y="27.94" smashed="yes">
+<attribute name="NAME" x="641.35" y="28.575" size="1.778" layer="95"/>
+<attribute name="VALUE" x="641.35" y="25.4" size="1.778" layer="96"/>
 </instance>
-<instance part="SUPPLY104" gate="GND" x="627.38" y="22.86" smashed="yes"/>
-<instance part="C124" gate="G$1" x="627.38" y="91.44" smashed="yes">
-<attribute name="NAME" x="628.65" y="92.075" size="1.778" layer="95"/>
-<attribute name="VALUE" x="628.65" y="88.9" size="1.778" layer="96"/>
+<instance part="SUPPLY104" gate="GND" x="640.08" y="22.86" smashed="yes"/>
+<instance part="C124" gate="G$1" x="640.08" y="91.44" smashed="yes">
+<attribute name="NAME" x="641.35" y="92.075" size="1.778" layer="95"/>
+<attribute name="VALUE" x="641.35" y="88.9" size="1.778" layer="96"/>
 </instance>
-<instance part="SUPPLY105" gate="GND" x="627.38" y="86.36" smashed="yes"/>
+<instance part="SUPPLY105" gate="GND" x="640.08" y="86.36" smashed="yes"/>
 <instance part="TP3" gate="G$1" x="482.6" y="226.06" smashed="yes" rot="R270">
 <attribute name="VALUE" x="487.045" y="225.425" size="1.778" layer="95"/>
 </instance>
@@ -7204,14 +7250,14 @@ to GND here</text>
 <attribute name="VALUE" x="487.045" y="210.185" size="1.778" layer="95"/>
 </instance>
 <instance part="SUPPLY108" gate="GND" x="480.06" y="215.9" smashed="yes"/>
-<instance part="TP14" gate="G$1" x="698.5" y="38.1" smashed="yes">
-<attribute name="VALUE" x="699.135" y="42.545" size="1.778" layer="95" rot="R90"/>
+<instance part="TP14" gate="G$1" x="711.2" y="38.1" smashed="yes">
+<attribute name="VALUE" x="711.835" y="42.545" size="1.778" layer="95" rot="R90"/>
 </instance>
-<instance part="TP15" gate="G$1" x="703.58" y="38.1" smashed="yes">
-<attribute name="VALUE" x="704.215" y="42.545" size="1.778" layer="95" rot="R90"/>
+<instance part="TP15" gate="G$1" x="716.28" y="38.1" smashed="yes">
+<attribute name="VALUE" x="716.915" y="42.545" size="1.778" layer="95" rot="R90"/>
 </instance>
-<instance part="SUPPLY123" gate="GND" x="698.5" y="33.02" smashed="yes"/>
-<instance part="SUPPLY124" gate="GND" x="703.58" y="33.02" smashed="yes"/>
+<instance part="SUPPLY123" gate="GND" x="711.2" y="33.02" smashed="yes"/>
+<instance part="SUPPLY124" gate="GND" x="716.28" y="33.02" smashed="yes"/>
 <instance part="TP18" gate="G$1" x="121.92" y="177.8" smashed="yes">
 <attribute name="VALUE" x="122.555" y="182.245" size="1.778" layer="95" rot="R90"/>
 </instance>
@@ -7220,61 +7266,61 @@ to GND here</text>
 <attribute name="VALUE" x="127.635" y="182.245" size="1.778" layer="95" rot="R90"/>
 </instance>
 <instance part="SUPPLY238" gate="GND" x="127" y="172.72" smashed="yes"/>
-<instance part="TP20" gate="G$1" x="386.08" y="-15.24" smashed="yes">
-<attribute name="VALUE" x="386.715" y="-10.795" size="1.778" layer="95" rot="R90"/>
-</instance>
-<instance part="SUPPLY239" gate="GND" x="386.08" y="-20.32" smashed="yes"/>
-<instance part="TP21" gate="G$1" x="381" y="-15.24" smashed="yes">
-<attribute name="VALUE" x="381.635" y="-10.795" size="1.778" layer="95" rot="R90"/>
-</instance>
-<instance part="SUPPLY240" gate="GND" x="381" y="-20.32" smashed="yes"/>
-<instance part="TP22" gate="G$1" x="391.16" y="-15.24" smashed="yes">
+<instance part="TP20" gate="G$1" x="391.16" y="-15.24" smashed="yes">
 <attribute name="VALUE" x="391.795" y="-10.795" size="1.778" layer="95" rot="R90"/>
 </instance>
-<instance part="SUPPLY241" gate="GND" x="391.16" y="-20.32" smashed="yes"/>
-<instance part="TP23" gate="G$1" x="396.24" y="-15.24" smashed="yes">
+<instance part="SUPPLY239" gate="GND" x="391.16" y="-20.32" smashed="yes"/>
+<instance part="TP21" gate="G$1" x="386.08" y="-15.24" smashed="yes">
+<attribute name="VALUE" x="386.715" y="-10.795" size="1.778" layer="95" rot="R90"/>
+</instance>
+<instance part="SUPPLY240" gate="GND" x="386.08" y="-20.32" smashed="yes"/>
+<instance part="TP22" gate="G$1" x="396.24" y="-15.24" smashed="yes">
 <attribute name="VALUE" x="396.875" y="-10.795" size="1.778" layer="95" rot="R90"/>
 </instance>
-<instance part="SUPPLY242" gate="GND" x="396.24" y="-20.32" smashed="yes"/>
-<instance part="J2" gate="G$1" x="472.44" y="2.54" smashed="yes" rot="R270">
-<attribute name="NAME" x="474.98" y="5.08" size="1.778" layer="95" rot="R270"/>
-<attribute name="VALUE" x="468.63" y="0" size="1.778" layer="96" rot="R270"/>
+<instance part="SUPPLY241" gate="GND" x="396.24" y="-20.32" smashed="yes"/>
+<instance part="TP23" gate="G$1" x="401.32" y="-15.24" smashed="yes">
+<attribute name="VALUE" x="401.955" y="-10.795" size="1.778" layer="95" rot="R90"/>
 </instance>
-<instance part="SUPPLY122" gate="GND" x="472.44" y="7.62" smashed="yes" rot="MR180"/>
-<instance part="R35" gate="G$1" x="304.8" y="104.14" smashed="yes" rot="R90">
-<attribute name="NAME" x="281.305" y="102.87" size="1.778" layer="95" rot="R90"/>
-<attribute name="VALUE" x="281.94" y="99.06" size="1.778" layer="96" rot="R90"/>
+<instance part="SUPPLY242" gate="GND" x="401.32" y="-20.32" smashed="yes"/>
+<instance part="J2" gate="G$1" x="477.52" y="2.54" smashed="yes" rot="R270">
+<attribute name="NAME" x="480.06" y="5.08" size="1.778" layer="95" rot="R270"/>
+<attribute name="VALUE" x="473.71" y="0" size="1.778" layer="96" rot="R270"/>
 </instance>
-<instance part="R35" gate="G$2" x="307.34" y="104.14" smashed="yes" rot="R90">
-<attribute name="NAME" x="283.845" y="102.87" size="1.778" layer="95" rot="R90"/>
-<attribute name="VALUE" x="284.48" y="99.06" size="1.778" layer="96" rot="R90"/>
+<instance part="SUPPLY122" gate="GND" x="477.52" y="7.62" smashed="yes" rot="MR180"/>
+<instance part="R35" gate="G$1" x="304.8" y="101.6" smashed="yes" rot="R90">
+<attribute name="NAME" x="281.305" y="100.33" size="1.778" layer="95" rot="R90"/>
+<attribute name="VALUE" x="281.94" y="96.52" size="1.778" layer="96" rot="R90"/>
 </instance>
-<instance part="R35" gate="G$3" x="309.88" y="104.14" smashed="yes" rot="R90">
-<attribute name="NAME" x="286.385" y="102.87" size="1.778" layer="95" rot="R90"/>
-<attribute name="VALUE" x="287.02" y="99.06" size="1.778" layer="96" rot="R90"/>
+<instance part="R35" gate="G$2" x="307.34" y="101.6" smashed="yes" rot="R90">
+<attribute name="NAME" x="283.845" y="100.33" size="1.778" layer="95" rot="R90"/>
+<attribute name="VALUE" x="284.48" y="96.52" size="1.778" layer="96" rot="R90"/>
 </instance>
-<instance part="R35" gate="G$4" x="312.42" y="104.14" smashed="yes" rot="R90">
-<attribute name="NAME" x="288.925" y="102.87" size="1.778" layer="95" rot="R90"/>
-<attribute name="VALUE" x="289.56" y="99.06" size="1.778" layer="96" rot="R90"/>
+<instance part="R35" gate="G$3" x="309.88" y="101.6" smashed="yes" rot="R90">
+<attribute name="NAME" x="286.385" y="100.33" size="1.778" layer="95" rot="R90"/>
+<attribute name="VALUE" x="287.02" y="96.52" size="1.778" layer="96" rot="R90"/>
 </instance>
-<instance part="R36" gate="G$1" x="314.96" y="104.14" smashed="yes" rot="R90">
-<attribute name="NAME" x="291.465" y="102.87" size="1.778" layer="95" rot="R90"/>
-<attribute name="VALUE" x="292.1" y="99.06" size="1.778" layer="96" rot="R90"/>
+<instance part="R35" gate="G$4" x="312.42" y="101.6" smashed="yes" rot="R90">
+<attribute name="NAME" x="288.925" y="100.33" size="1.778" layer="95" rot="R90"/>
+<attribute name="VALUE" x="289.56" y="96.52" size="1.778" layer="96" rot="R90"/>
 </instance>
-<instance part="R36" gate="G$2" x="317.5" y="104.14" smashed="yes" rot="R90">
-<attribute name="NAME" x="294.005" y="102.87" size="1.778" layer="95" rot="R90"/>
-<attribute name="VALUE" x="294.64" y="99.06" size="1.778" layer="96" rot="R90"/>
+<instance part="R36" gate="G$1" x="314.96" y="101.6" smashed="yes" rot="R90">
+<attribute name="NAME" x="291.465" y="100.33" size="1.778" layer="95" rot="R90"/>
+<attribute name="VALUE" x="292.1" y="96.52" size="1.778" layer="96" rot="R90"/>
 </instance>
-<instance part="R36" gate="G$3" x="320.04" y="104.14" smashed="yes" rot="R90">
-<attribute name="NAME" x="296.545" y="102.87" size="1.778" layer="95" rot="R90"/>
-<attribute name="VALUE" x="297.18" y="99.06" size="1.778" layer="96" rot="R90"/>
+<instance part="R36" gate="G$2" x="317.5" y="101.6" smashed="yes" rot="R90">
+<attribute name="NAME" x="294.005" y="100.33" size="1.778" layer="95" rot="R90"/>
+<attribute name="VALUE" x="294.64" y="96.52" size="1.778" layer="96" rot="R90"/>
 </instance>
-<instance part="R36" gate="G$4" x="322.58" y="104.14" smashed="yes" rot="R90">
-<attribute name="NAME" x="299.085" y="102.87" size="1.778" layer="95" rot="R90"/>
-<attribute name="VALUE" x="299.72" y="99.06" size="1.778" layer="96" rot="R90"/>
+<instance part="R36" gate="G$3" x="320.04" y="101.6" smashed="yes" rot="R90">
+<attribute name="NAME" x="296.545" y="100.33" size="1.778" layer="95" rot="R90"/>
+<attribute name="VALUE" x="297.18" y="96.52" size="1.778" layer="96" rot="R90"/>
 </instance>
-<instance part="SUPPLY125" gate="GND" x="307.34" y="96.52" smashed="yes"/>
-<instance part="SUPPLY126" gate="GND" x="307.34" y="111.76" smashed="yes" rot="R180"/>
+<instance part="R36" gate="G$4" x="322.58" y="101.6" smashed="yes" rot="R90">
+<attribute name="NAME" x="299.085" y="100.33" size="1.778" layer="95" rot="R90"/>
+<attribute name="VALUE" x="299.72" y="96.52" size="1.778" layer="96" rot="R90"/>
+</instance>
+<instance part="SUPPLY125" gate="GND" x="307.34" y="93.98" smashed="yes"/>
+<instance part="SUPPLY126" gate="GND" x="307.34" y="109.22" smashed="yes" rot="R180"/>
 <instance part="IC12" gate="G$1" x="325.12" y="236.22" smashed="yes">
 <attribute name="NAME" x="317.5" y="252.73" size="1.778" layer="95"/>
 <attribute name="VALUE" x="317.5" y="218.44" size="1.778" layer="96"/>
@@ -7292,21 +7338,21 @@ to GND here</text>
 <attribute name="NAME" x="82.55" y="220.345" size="1.778" layer="95" rot="MR180"/>
 <attribute name="VALUE" x="82.55" y="223.52" size="1.778" layer="96" rot="MR180"/>
 </instance>
-<instance part="C72" gate="G$1" x="406.4" y="12.7" smashed="yes" rot="MR0">
-<attribute name="NAME" x="405.13" y="13.335" size="1.778" layer="95" rot="MR0"/>
-<attribute name="VALUE" x="405.13" y="10.16" size="1.778" layer="96" rot="MR0"/>
+<instance part="C72" gate="G$1" x="411.48" y="12.7" smashed="yes" rot="MR0">
+<attribute name="NAME" x="410.21" y="13.335" size="1.778" layer="95" rot="MR0"/>
+<attribute name="VALUE" x="410.21" y="10.16" size="1.778" layer="96" rot="MR0"/>
 </instance>
-<instance part="SUPPLY245" gate="GND" x="406.4" y="7.62" smashed="yes"/>
-<instance part="C60" gate="G$1" x="388.62" y="256.54" smashed="yes">
-<attribute name="NAME" x="389.89" y="257.175" size="1.778" layer="95"/>
-<attribute name="VALUE" x="389.89" y="254" size="1.778" layer="96"/>
+<instance part="SUPPLY245" gate="GND" x="411.48" y="7.62" smashed="yes"/>
+<instance part="C60" gate="G$1" x="398.78" y="187.96" smashed="yes" rot="MR180">
+<attribute name="NAME" x="400.05" y="187.325" size="1.778" layer="95" rot="MR180"/>
+<attribute name="VALUE" x="400.05" y="190.5" size="1.778" layer="96" rot="MR180"/>
 </instance>
-<instance part="C61" gate="G$1" x="388.62" y="226.06" smashed="yes">
-<attribute name="NAME" x="389.89" y="226.695" size="1.778" layer="95"/>
-<attribute name="VALUE" x="389.89" y="223.52" size="1.778" layer="96"/>
+<instance part="C61" gate="G$1" x="398.78" y="170.18" smashed="yes" rot="MR180">
+<attribute name="NAME" x="400.05" y="169.545" size="1.778" layer="95" rot="MR180"/>
+<attribute name="VALUE" x="400.05" y="172.72" size="1.778" layer="96" rot="MR180"/>
 </instance>
-<instance part="SUPPLY248" gate="GND" x="388.62" y="261.62" smashed="yes" rot="R180"/>
-<instance part="SUPPLY249" gate="GND" x="388.62" y="231.14" smashed="yes" rot="R180"/>
+<instance part="SUPPLY248" gate="GND" x="398.78" y="182.88" smashed="yes"/>
+<instance part="SUPPLY249" gate="GND" x="398.78" y="165.1" smashed="yes"/>
 <instance part="Q1" gate="G$1" x="91.44" y="241.3" smashed="yes" rot="MR0">
 <attribute name="VALUE" x="86.36" y="241.3" size="1.778" layer="96" rot="R180"/>
 <attribute name="NAME" x="86.36" y="243.84" size="1.778" layer="95" rot="R180"/>
@@ -7343,51 +7389,51 @@ to GND here</text>
 <attribute name="VALUE" x="165.735" y="203.2" size="1.778" layer="96" rot="R90"/>
 </instance>
 <instance part="SUPPLY250" gate="GND" x="162.56" y="198.12" smashed="yes"/>
-<instance part="IC18" gate="G$1" x="637.54" y="114.3" smashed="yes">
-<attribute name="NAME" x="637.54" y="117.475" size="1.778" layer="95"/>
-<attribute name="VALUE" x="637.54" y="109.22" size="1.778" layer="96"/>
+<instance part="IC18" gate="G$1" x="650.24" y="114.3" smashed="yes">
+<attribute name="NAME" x="650.24" y="117.475" size="1.778" layer="95"/>
+<attribute name="VALUE" x="650.24" y="109.22" size="1.778" layer="96"/>
 </instance>
-<instance part="IC19" gate="G$1" x="637.54" y="50.8" smashed="yes">
-<attribute name="NAME" x="637.54" y="53.975" size="1.778" layer="95"/>
-<attribute name="VALUE" x="637.54" y="45.72" size="1.778" layer="96"/>
+<instance part="IC19" gate="G$1" x="650.24" y="50.8" smashed="yes">
+<attribute name="NAME" x="650.24" y="53.975" size="1.778" layer="95"/>
+<attribute name="VALUE" x="650.24" y="45.72" size="1.778" layer="96"/>
 </instance>
-<instance part="IC18" gate="G$2" x="624.84" y="-10.16" smashed="yes">
-<attribute name="NAME" x="622.3" y="-10.16" size="1.778" layer="95"/>
-</instance>
-<instance part="IC19" gate="G$2" x="637.54" y="-10.16" smashed="yes">
+<instance part="IC18" gate="G$2" x="637.54" y="-10.16" smashed="yes">
 <attribute name="NAME" x="635" y="-10.16" size="1.778" layer="95"/>
 </instance>
-<instance part="SUPPLY58" gate="GND" x="487.68" y="45.72" smashed="yes" rot="R90"/>
+<instance part="IC19" gate="G$2" x="650.24" y="-10.16" smashed="yes">
+<attribute name="NAME" x="647.7" y="-10.16" size="1.778" layer="95"/>
+</instance>
+<instance part="SUPPLY58" gate="GND" x="492.76" y="45.72" smashed="yes" rot="R90"/>
 <instance part="SUPPLY138" gate="GND" x="307.34" y="228.6" smashed="yes" rot="R270"/>
 <instance part="SUPPLY243" gate="GND" x="307.34" y="231.14" smashed="yes" rot="R270"/>
-<instance part="TP24" gate="G$1" x="708.66" y="38.1" smashed="yes">
-<attribute name="VALUE" x="709.295" y="42.545" size="1.778" layer="95" rot="R90"/>
+<instance part="TP24" gate="G$1" x="721.36" y="38.1" smashed="yes">
+<attribute name="VALUE" x="721.995" y="42.545" size="1.778" layer="95" rot="R90"/>
 </instance>
-<instance part="TP25" gate="G$1" x="713.74" y="38.1" smashed="yes">
-<attribute name="VALUE" x="714.375" y="42.545" size="1.778" layer="95" rot="R90"/>
+<instance part="TP25" gate="G$1" x="726.44" y="38.1" smashed="yes">
+<attribute name="VALUE" x="727.075" y="42.545" size="1.778" layer="95" rot="R90"/>
 </instance>
-<instance part="SUPPLY227" gate="GND" x="708.66" y="33.02" smashed="yes"/>
-<instance part="SUPPLY236" gate="GND" x="713.74" y="33.02" smashed="yes"/>
-<instance part="C108" gate="G$1" x="581.66" y="-5.08" smashed="yes">
-<attribute name="NAME" x="582.93" y="-4.445" size="1.778" layer="95"/>
-<attribute name="VALUE" x="582.93" y="-7.62" size="1.778" layer="96"/>
+<instance part="SUPPLY227" gate="GND" x="721.36" y="33.02" smashed="yes"/>
+<instance part="SUPPLY236" gate="GND" x="726.44" y="33.02" smashed="yes"/>
+<instance part="C108" gate="G$1" x="594.36" y="-5.08" smashed="yes">
+<attribute name="NAME" x="595.63" y="-4.445" size="1.778" layer="95"/>
+<attribute name="VALUE" x="595.63" y="-7.62" size="1.778" layer="96"/>
 </instance>
-<instance part="C109" gate="G$1" x="581.66" y="-20.32" smashed="yes">
-<attribute name="NAME" x="582.93" y="-19.685" size="1.778" layer="95"/>
-<attribute name="VALUE" x="582.93" y="-22.86" size="1.778" layer="96"/>
+<instance part="C109" gate="G$1" x="594.36" y="-20.32" smashed="yes">
+<attribute name="NAME" x="595.63" y="-19.685" size="1.778" layer="95"/>
+<attribute name="VALUE" x="595.63" y="-22.86" size="1.778" layer="96"/>
 </instance>
-<instance part="C110" gate="G$1" x="589.28" y="-5.08" smashed="yes">
-<attribute name="NAME" x="590.55" y="-4.445" size="1.778" layer="95"/>
-<attribute name="VALUE" x="590.55" y="-7.62" size="1.778" layer="96"/>
+<instance part="C110" gate="G$1" x="601.98" y="-5.08" smashed="yes">
+<attribute name="NAME" x="603.25" y="-4.445" size="1.778" layer="95"/>
+<attribute name="VALUE" x="603.25" y="-7.62" size="1.778" layer="96"/>
 </instance>
-<instance part="C111" gate="G$1" x="589.28" y="-20.32" smashed="yes">
-<attribute name="NAME" x="590.55" y="-19.685" size="1.778" layer="95"/>
-<attribute name="VALUE" x="590.55" y="-22.86" size="1.778" layer="96"/>
+<instance part="C111" gate="G$1" x="601.98" y="-20.32" smashed="yes">
+<attribute name="NAME" x="603.25" y="-19.685" size="1.778" layer="95"/>
+<attribute name="VALUE" x="603.25" y="-22.86" size="1.778" layer="96"/>
 </instance>
-<instance part="SUPPLY194" gate="GND" x="581.66" y="-10.16" smashed="yes"/>
-<instance part="SUPPLY195" gate="GND" x="589.28" y="-10.16" smashed="yes"/>
-<instance part="SUPPLY252" gate="GND" x="581.66" y="-15.24" smashed="yes" rot="R180"/>
-<instance part="SUPPLY253" gate="GND" x="589.28" y="-15.24" smashed="yes" rot="R180"/>
+<instance part="SUPPLY194" gate="GND" x="594.36" y="-10.16" smashed="yes"/>
+<instance part="SUPPLY195" gate="GND" x="601.98" y="-10.16" smashed="yes"/>
+<instance part="SUPPLY252" gate="GND" x="594.36" y="-15.24" smashed="yes" rot="R180"/>
+<instance part="SUPPLY253" gate="GND" x="601.98" y="-15.24" smashed="yes" rot="R180"/>
 <instance part="SUPPLY67" gate="G$1" x="25.4" y="185.42" smashed="yes"/>
 <instance part="SUPPLY68" gate="G$1" x="45.72" y="193.04" smashed="yes"/>
 <instance part="SUPPLY69" gate="G$1" x="45.72" y="218.44" smashed="yes"/>
@@ -7401,13 +7447,13 @@ to GND here</text>
 </instance>
 <instance part="SUPPLY204" gate="GND" x="25.4" y="215.9" smashed="yes"/>
 <instance part="SUPPLY223" gate="G$1" x="40.64" y="215.9" smashed="yes"/>
-<instance part="C75" gate="G$1" x="438.15" y="114.3" smashed="yes" rot="R90">
-<attribute name="NAME" x="437.515" y="115.57" size="1.778" layer="95" rot="R90"/>
-<attribute name="VALUE" x="440.69" y="115.57" size="1.778" layer="96" rot="R90"/>
+<instance part="C75" gate="G$1" x="443.23" y="114.3" smashed="yes" rot="R90">
+<attribute name="NAME" x="442.595" y="115.57" size="1.778" layer="95" rot="R90"/>
+<attribute name="VALUE" x="445.77" y="115.57" size="1.778" layer="96" rot="R90"/>
 </instance>
-<instance part="C84" gate="G$1" x="453.39" y="114.3" smashed="yes" rot="MR90">
-<attribute name="NAME" x="454.025" y="115.57" size="1.778" layer="95" rot="MR90"/>
-<attribute name="VALUE" x="450.85" y="115.57" size="1.778" layer="96" rot="MR90"/>
+<instance part="C84" gate="G$1" x="458.47" y="114.3" smashed="yes" rot="MR90">
+<attribute name="NAME" x="459.105" y="115.57" size="1.778" layer="95" rot="MR90"/>
+<attribute name="VALUE" x="455.93" y="115.57" size="1.778" layer="96" rot="MR90"/>
 </instance>
 <instance part="C67" gate="G$1" x="398.78" y="256.54" smashed="yes">
 <attribute name="NAME" x="400.05" y="257.175" size="1.778" layer="95"/>
@@ -7447,24 +7493,24 @@ to GND here</text>
 <attribute name="VALUE" x="107.95" y="177.8" size="1.778" layer="96"/>
 </instance>
 <instance part="SUPPLY259" gate="GND" x="106.68" y="175.26" smashed="yes"/>
-<instance part="C134" gate="G$1" x="665.48" y="99.06" smashed="yes">
-<attribute name="NAME" x="666.75" y="99.695" size="1.778" layer="95"/>
-<attribute name="VALUE" x="666.75" y="96.52" size="1.778" layer="96"/>
+<instance part="C134" gate="G$1" x="678.18" y="99.06" smashed="yes">
+<attribute name="NAME" x="679.45" y="99.695" size="1.778" layer="95"/>
+<attribute name="VALUE" x="679.45" y="96.52" size="1.778" layer="96"/>
 </instance>
-<instance part="R74" gate="G$1" x="665.48" y="106.68" smashed="yes" rot="R90">
-<attribute name="NAME" x="663.575" y="104.14" size="1.778" layer="95" rot="R90"/>
-<attribute name="VALUE" x="668.655" y="104.14" size="1.778" layer="96" rot="R90"/>
+<instance part="R74" gate="G$1" x="678.18" y="106.68" smashed="yes" rot="R90">
+<attribute name="NAME" x="676.275" y="104.14" size="1.778" layer="95" rot="R90"/>
+<attribute name="VALUE" x="681.355" y="104.14" size="1.778" layer="96" rot="R90"/>
 </instance>
-<instance part="SUPPLY260" gate="GND" x="665.48" y="93.98" smashed="yes"/>
-<instance part="C135" gate="G$1" x="665.48" y="35.56" smashed="yes">
-<attribute name="NAME" x="666.75" y="36.195" size="1.778" layer="95"/>
-<attribute name="VALUE" x="666.75" y="33.02" size="1.778" layer="96"/>
+<instance part="SUPPLY260" gate="GND" x="678.18" y="93.98" smashed="yes"/>
+<instance part="C135" gate="G$1" x="678.18" y="35.56" smashed="yes">
+<attribute name="NAME" x="679.45" y="36.195" size="1.778" layer="95"/>
+<attribute name="VALUE" x="679.45" y="33.02" size="1.778" layer="96"/>
 </instance>
-<instance part="R75" gate="G$1" x="665.48" y="43.18" smashed="yes" rot="R90">
-<attribute name="NAME" x="663.575" y="40.64" size="1.778" layer="95" rot="R90"/>
-<attribute name="VALUE" x="668.655" y="40.64" size="1.778" layer="96" rot="R90"/>
+<instance part="R75" gate="G$1" x="678.18" y="43.18" smashed="yes" rot="R90">
+<attribute name="NAME" x="676.275" y="40.64" size="1.778" layer="95" rot="R90"/>
+<attribute name="VALUE" x="681.355" y="40.64" size="1.778" layer="96" rot="R90"/>
 </instance>
-<instance part="SUPPLY261" gate="GND" x="665.48" y="30.48" smashed="yes"/>
+<instance part="SUPPLY261" gate="GND" x="678.18" y="30.48" smashed="yes"/>
 <instance part="SUPPLY262" gate="G$1" x="33.02" y="200.66" smashed="yes"/>
 <instance part="X3" gate="G$1" x="312.42" y="-27.94" smashed="yes">
 <attribute name="NAME" x="306.07" y="-21.59" size="1.778" layer="95"/>
@@ -7531,60 +7577,60 @@ to GND here</text>
 <instance part="TP29" gate="G$1" x="124.46" y="33.02" smashed="yes" rot="R180">
 <attribute name="VALUE" x="123.825" y="28.575" size="1.778" layer="95" rot="R270"/>
 </instance>
-<instance part="J1" gate="G$1" x="454.66" y="2.54" smashed="yes" rot="MR270">
-<attribute name="NAME" x="452.12" y="5.08" size="1.778" layer="95" rot="MR270"/>
-<attribute name="VALUE" x="458.47" y="0" size="1.778" layer="96" rot="MR270"/>
+<instance part="J1" gate="G$1" x="459.74" y="2.54" smashed="yes" rot="MR270">
+<attribute name="NAME" x="457.2" y="5.08" size="1.778" layer="95" rot="MR270"/>
+<attribute name="VALUE" x="463.55" y="0" size="1.778" layer="96" rot="MR270"/>
 </instance>
-<instance part="SUPPLY264" gate="GND" x="454.66" y="7.62" smashed="yes" rot="R180"/>
-<instance part="R73" gate="G$1" x="637.54" y="40.64" smashed="yes">
-<attribute name="NAME" x="635" y="42.545" size="1.778" layer="95"/>
-<attribute name="VALUE" x="635" y="37.465" size="1.778" layer="96"/>
+<instance part="SUPPLY264" gate="GND" x="459.74" y="7.62" smashed="yes" rot="R180"/>
+<instance part="R73" gate="G$1" x="650.24" y="40.64" smashed="yes">
+<attribute name="NAME" x="647.7" y="42.545" size="1.778" layer="95"/>
+<attribute name="VALUE" x="647.7" y="37.465" size="1.778" layer="96"/>
 </instance>
-<instance part="R72" gate="G$1" x="637.54" y="104.14" smashed="yes">
-<attribute name="NAME" x="635" y="106.045" size="1.778" layer="95"/>
-<attribute name="VALUE" x="635" y="100.965" size="1.778" layer="96"/>
+<instance part="R72" gate="G$1" x="650.24" y="104.14" smashed="yes">
+<attribute name="NAME" x="647.7" y="106.045" size="1.778" layer="95"/>
+<attribute name="VALUE" x="647.7" y="100.965" size="1.778" layer="96"/>
 </instance>
-<instance part="IC17" gate="G$1" x="617.22" y="53.34" smashed="yes" rot="MR180">
-<attribute name="NAME" x="617.22" y="50.165" size="1.778" layer="95" rot="MR180"/>
-<attribute name="VALUE" x="617.22" y="58.42" size="1.778" layer="96" rot="MR180"/>
+<instance part="IC17" gate="G$1" x="629.92" y="53.34" smashed="yes" rot="MR180">
+<attribute name="NAME" x="629.92" y="50.165" size="1.778" layer="95" rot="MR180"/>
+<attribute name="VALUE" x="629.92" y="58.42" size="1.778" layer="96" rot="MR180"/>
 </instance>
-<instance part="C115" gate="G$1" x="591.82" y="45.72" smashed="yes" rot="MR0">
-<attribute name="NAME" x="590.55" y="46.355" size="1.778" layer="95" rot="MR0"/>
-<attribute name="VALUE" x="590.55" y="43.18" size="1.778" layer="96" rot="MR0"/>
+<instance part="C115" gate="G$1" x="604.52" y="45.72" smashed="yes" rot="MR0">
+<attribute name="NAME" x="603.25" y="46.355" size="1.778" layer="95" rot="MR0"/>
+<attribute name="VALUE" x="603.25" y="43.18" size="1.778" layer="96" rot="MR0"/>
 </instance>
-<instance part="C114" gate="G$1" x="591.82" y="60.96" smashed="yes" rot="R180">
-<attribute name="NAME" x="590.55" y="60.325" size="1.778" layer="95" rot="R180"/>
-<attribute name="VALUE" x="590.55" y="63.5" size="1.778" layer="96" rot="R180"/>
+<instance part="C114" gate="G$1" x="604.52" y="60.96" smashed="yes" rot="R180">
+<attribute name="NAME" x="603.25" y="60.325" size="1.778" layer="95" rot="R180"/>
+<attribute name="VALUE" x="603.25" y="63.5" size="1.778" layer="96" rot="R180"/>
 </instance>
-<instance part="SUPPLY43" gate="GND" x="591.82" y="40.64" smashed="yes"/>
-<instance part="SUPPLY59" gate="GND" x="591.82" y="66.04" smashed="yes" rot="R180"/>
-<instance part="IC16" gate="G$1" x="617.22" y="116.84" smashed="yes" rot="MR180">
-<attribute name="NAME" x="617.22" y="113.665" size="1.778" layer="95" rot="MR180"/>
-<attribute name="VALUE" x="617.22" y="121.92" size="1.778" layer="96" rot="MR180"/>
+<instance part="SUPPLY43" gate="GND" x="604.52" y="40.64" smashed="yes"/>
+<instance part="SUPPLY59" gate="GND" x="604.52" y="66.04" smashed="yes" rot="R180"/>
+<instance part="IC16" gate="G$1" x="629.92" y="116.84" smashed="yes" rot="MR180">
+<attribute name="NAME" x="629.92" y="113.665" size="1.778" layer="95" rot="MR180"/>
+<attribute name="VALUE" x="629.92" y="121.92" size="1.778" layer="96" rot="MR180"/>
 </instance>
-<instance part="C112" gate="G$1" x="591.82" y="124.46" smashed="yes" rot="R180">
-<attribute name="NAME" x="590.55" y="123.825" size="1.778" layer="95" rot="R180"/>
-<attribute name="VALUE" x="590.55" y="127" size="1.778" layer="96" rot="R180"/>
+<instance part="C112" gate="G$1" x="604.52" y="124.46" smashed="yes" rot="R180">
+<attribute name="NAME" x="603.25" y="123.825" size="1.778" layer="95" rot="R180"/>
+<attribute name="VALUE" x="603.25" y="127" size="1.778" layer="96" rot="R180"/>
 </instance>
-<instance part="C113" gate="G$1" x="591.82" y="109.22" smashed="yes" rot="MR0">
-<attribute name="NAME" x="590.55" y="109.855" size="1.778" layer="95" rot="MR0"/>
-<attribute name="VALUE" x="590.55" y="106.68" size="1.778" layer="96" rot="MR0"/>
+<instance part="C113" gate="G$1" x="604.52" y="109.22" smashed="yes" rot="MR0">
+<attribute name="NAME" x="603.25" y="109.855" size="1.778" layer="95" rot="MR0"/>
+<attribute name="VALUE" x="603.25" y="106.68" size="1.778" layer="96" rot="MR0"/>
 </instance>
-<instance part="SUPPLY109" gate="GND" x="591.82" y="104.14" smashed="yes"/>
-<instance part="SUPPLY116" gate="GND" x="591.82" y="129.54" smashed="yes" rot="R180"/>
-<instance part="IC17" gate="G$2" x="556.26" y="-10.16" smashed="yes">
-<attribute name="NAME" x="558.8" y="-10.16" size="1.778" layer="95"/>
+<instance part="SUPPLY109" gate="GND" x="604.52" y="104.14" smashed="yes"/>
+<instance part="SUPPLY116" gate="GND" x="604.52" y="129.54" smashed="yes" rot="R180"/>
+<instance part="IC17" gate="G$2" x="568.96" y="-10.16" smashed="yes">
+<attribute name="NAME" x="571.5" y="-10.16" size="1.778" layer="95"/>
 </instance>
-<instance part="IC16" gate="G$2" x="571.5" y="-10.16" smashed="yes">
-<attribute name="NAME" x="574.04" y="-10.16" size="1.778" layer="95"/>
+<instance part="IC16" gate="G$2" x="584.2" y="-10.16" smashed="yes">
+<attribute name="NAME" x="586.74" y="-10.16" size="1.778" layer="95"/>
 </instance>
-<instance part="C74" gate="G$1" x="438.15" y="121.92" smashed="yes" rot="R90">
-<attribute name="NAME" x="437.515" y="123.19" size="1.778" layer="95" rot="R90"/>
-<attribute name="VALUE" x="440.69" y="123.19" size="1.778" layer="96" rot="R90"/>
+<instance part="C74" gate="G$1" x="443.23" y="121.92" smashed="yes" rot="R90">
+<attribute name="NAME" x="442.595" y="123.19" size="1.778" layer="95" rot="R90"/>
+<attribute name="VALUE" x="445.77" y="123.19" size="1.778" layer="96" rot="R90"/>
 </instance>
-<instance part="C83" gate="G$1" x="453.39" y="121.92" smashed="yes" rot="MR90">
-<attribute name="NAME" x="454.025" y="123.19" size="1.778" layer="95" rot="MR90"/>
-<attribute name="VALUE" x="450.85" y="123.19" size="1.778" layer="96" rot="MR90"/>
+<instance part="C83" gate="G$1" x="458.47" y="121.92" smashed="yes" rot="MR90">
+<attribute name="NAME" x="459.105" y="123.19" size="1.778" layer="95" rot="MR90"/>
+<attribute name="VALUE" x="455.93" y="123.19" size="1.778" layer="96" rot="MR90"/>
 </instance>
 <instance part="C99" gate="G$1" x="546.1" y="182.88" smashed="yes">
 <attribute name="NAME" x="547.37" y="183.515" size="1.778" layer="95"/>
@@ -7613,34 +7659,34 @@ to GND here</text>
 <attribute name="VALUE" x="84.455" y="86.995" size="1.778" layer="95" rot="R180"/>
 </instance>
 <instance part="SUPPLY222" gate="GND" x="91.44" y="83.82" smashed="yes"/>
-<instance part="TP8" gate="G$1" x="698.5" y="17.78" smashed="yes">
-<attribute name="VALUE" x="699.135" y="22.225" size="1.778" layer="95" rot="R90"/>
+<instance part="TP8" gate="G$1" x="711.2" y="17.78" smashed="yes">
+<attribute name="VALUE" x="711.835" y="22.225" size="1.778" layer="95" rot="R90"/>
 </instance>
-<instance part="TP9" gate="G$1" x="703.58" y="17.78" smashed="yes">
-<attribute name="VALUE" x="704.215" y="22.225" size="1.778" layer="95" rot="R90"/>
+<instance part="TP9" gate="G$1" x="716.28" y="17.78" smashed="yes">
+<attribute name="VALUE" x="716.915" y="22.225" size="1.778" layer="95" rot="R90"/>
 </instance>
-<instance part="SUPPLY226" gate="GND" x="698.5" y="12.7" smashed="yes"/>
-<instance part="SUPPLY266" gate="GND" x="703.58" y="12.7" smashed="yes"/>
-<instance part="R76" gate="G$1" x="360.68" y="40.64" smashed="yes">
-<attribute name="NAME" x="358.14" y="42.545" size="1.778" layer="95"/>
-<attribute name="VALUE" x="358.14" y="37.465" size="1.778" layer="96"/>
+<instance part="SUPPLY226" gate="GND" x="711.2" y="12.7" smashed="yes"/>
+<instance part="SUPPLY266" gate="GND" x="716.28" y="12.7" smashed="yes"/>
+<instance part="R76" gate="G$1" x="360.68" y="38.1" smashed="yes">
+<attribute name="NAME" x="358.14" y="40.005" size="1.778" layer="95"/>
+<attribute name="VALUE" x="358.14" y="34.925" size="1.778" layer="96"/>
 </instance>
-<instance part="SUPPLY141" gate="GND" x="368.3" y="40.64" smashed="yes" rot="R90"/>
-<instance part="FB11" gate="G$1" x="556.26" y="119.38" smashed="yes" rot="R90">
-<attribute name="NAME" x="558.8" y="124.46" size="1.778" layer="95" rot="R180"/>
-<attribute name="VALUE" x="554.99" y="118.11" size="1.778" layer="96" rot="R180"/>
+<instance part="SUPPLY141" gate="GND" x="368.3" y="38.1" smashed="yes" rot="R90"/>
+<instance part="FB11" gate="G$1" x="568.96" y="119.38" smashed="yes" rot="R90">
+<attribute name="NAME" x="571.5" y="124.46" size="1.778" layer="95" rot="R180"/>
+<attribute name="VALUE" x="567.69" y="118.11" size="1.778" layer="96" rot="R180"/>
 </instance>
-<instance part="FB12" gate="G$1" x="556.26" y="114.3" smashed="yes" rot="MR270">
-<attribute name="NAME" x="558.8" y="109.22" size="1.778" layer="95" rot="MR0"/>
-<attribute name="VALUE" x="558.8" y="115.57" size="1.778" layer="96" rot="MR0"/>
+<instance part="FB12" gate="G$1" x="568.96" y="114.3" smashed="yes" rot="MR270">
+<attribute name="NAME" x="571.5" y="109.22" size="1.778" layer="95" rot="MR0"/>
+<attribute name="VALUE" x="571.5" y="115.57" size="1.778" layer="96" rot="MR0"/>
 </instance>
-<instance part="FB13" gate="G$1" x="556.26" y="55.88" smashed="yes" rot="R90">
-<attribute name="NAME" x="558.8" y="60.96" size="1.778" layer="95" rot="R180"/>
-<attribute name="VALUE" x="554.99" y="54.61" size="1.778" layer="96" rot="R180"/>
+<instance part="FB13" gate="G$1" x="568.96" y="55.88" smashed="yes" rot="R90">
+<attribute name="NAME" x="571.5" y="60.96" size="1.778" layer="95" rot="R180"/>
+<attribute name="VALUE" x="567.69" y="54.61" size="1.778" layer="96" rot="R180"/>
 </instance>
-<instance part="FB14" gate="G$1" x="556.26" y="50.8" smashed="yes" rot="MR270">
-<attribute name="NAME" x="558.8" y="45.72" size="1.778" layer="95" rot="MR0"/>
-<attribute name="VALUE" x="558.8" y="52.07" size="1.778" layer="96" rot="MR0"/>
+<instance part="FB14" gate="G$1" x="568.96" y="50.8" smashed="yes" rot="MR270">
+<attribute name="NAME" x="571.5" y="45.72" size="1.778" layer="95" rot="MR0"/>
+<attribute name="VALUE" x="571.5" y="52.07" size="1.778" layer="96" rot="MR0"/>
 </instance>
 <instance part="X1" gate="G$1" x="165.1" y="22.86" smashed="yes" rot="MR0">
 <attribute name="NAME" x="171.45" y="29.21" size="1.778" layer="95" rot="MR0"/>
@@ -7658,13 +7704,13 @@ to GND here</text>
 <instance part="SUPPLY17" gate="G$1" x="180.34" y="35.56" smashed="yes">
 <attribute name="VALUE" x="177.8" y="35.56" size="1.778" layer="96"/>
 </instance>
-<instance part="C29" gate="G$1" x="617.22" y="76.2" smashed="yes" rot="R90">
-<attribute name="NAME" x="616.585" y="77.47" size="1.778" layer="95" rot="R90"/>
-<attribute name="VALUE" x="619.76" y="77.47" size="1.778" layer="96" rot="R90"/>
+<instance part="C29" gate="G$1" x="629.92" y="76.2" smashed="yes" rot="R90">
+<attribute name="NAME" x="629.285" y="77.47" size="1.778" layer="95" rot="R90"/>
+<attribute name="VALUE" x="632.46" y="77.47" size="1.778" layer="96" rot="R90"/>
 </instance>
-<instance part="C141" gate="G$1" x="617.22" y="139.7" smashed="yes" rot="R90">
-<attribute name="NAME" x="616.585" y="140.97" size="1.778" layer="95" rot="R90"/>
-<attribute name="VALUE" x="619.76" y="140.97" size="1.778" layer="96" rot="R90"/>
+<instance part="C141" gate="G$1" x="629.92" y="139.7" smashed="yes" rot="R90">
+<attribute name="NAME" x="629.285" y="140.97" size="1.778" layer="95" rot="R90"/>
+<attribute name="VALUE" x="632.46" y="140.97" size="1.778" layer="96" rot="R90"/>
 </instance>
 <instance part="SUPPLY38" gate="G$1" x="81.28" y="226.06" smashed="yes" rot="R180"/>
 <instance part="R77" gate="G$1" x="81.28" y="187.96" smashed="yes" rot="MR270">
@@ -7676,7 +7722,32 @@ to GND here</text>
 <attribute name="VALUE" x="82.55" y="177.8" size="1.778" layer="96"/>
 </instance>
 <instance part="SUPPLY267" gate="G$1" x="81.28" y="175.26" smashed="yes" rot="MR0"/>
-<instance part="SUPPLY251" gate="GND" x="307.34" y="238.76" smashed="yes" rot="R270"/>
+<instance part="IC20" gate="G$1" x="386.08" y="193.04" smashed="yes">
+<attribute name="NAME" x="386.08" y="196.215" size="1.778" layer="95"/>
+<attribute name="VALUE" x="386.08" y="187.96" size="1.778" layer="96"/>
+</instance>
+<instance part="IC20" gate="G$2" x="350.52" y="208.28" smashed="yes">
+<attribute name="NAME" x="347.98" y="208.28" size="1.778" layer="95"/>
+</instance>
+<instance part="IC21" gate="G$1" x="386.08" y="175.26" smashed="yes">
+<attribute name="NAME" x="386.08" y="178.435" size="1.778" layer="95"/>
+<attribute name="VALUE" x="386.08" y="170.18" size="1.778" layer="96"/>
+</instance>
+<instance part="IC21" gate="G$2" x="358.14" y="208.28" smashed="yes">
+<attribute name="NAME" x="355.6" y="208.28" size="1.778" layer="95"/>
+</instance>
+<instance part="SUPPLY268" gate="GND" x="350.52" y="198.12" smashed="yes"/>
+<instance part="SUPPLY269" gate="GND" x="358.14" y="198.12" smashed="yes"/>
+<instance part="C143" gate="G$1" x="388.62" y="59.69" smashed="yes" rot="MR0">
+<attribute name="NAME" x="387.35" y="60.325" size="1.778" layer="95" rot="MR0"/>
+<attribute name="VALUE" x="387.35" y="57.15" size="1.778" layer="96" rot="MR0"/>
+</instance>
+<instance part="C144" gate="G$1" x="513.08" y="59.69" smashed="yes">
+<attribute name="NAME" x="514.35" y="60.325" size="1.778" layer="95"/>
+<attribute name="VALUE" x="514.35" y="57.15" size="1.778" layer="96"/>
+</instance>
+<instance part="SUPPLY251" gate="GND" x="307.34" y="236.22" smashed="yes" rot="R270"/>
+<instance part="SUPPLY270" gate="GND" x="492.76" y="43.18" smashed="yes" rot="R90"/>
 </instances>
 <busses>
 </busses>
@@ -8059,68 +8130,68 @@ to GND here</text>
 </segment>
 <segment>
 <pinref part="IC15" gate="G$1" pin="VSSR@1"/>
-<wire x1="447.04" y1="93.98" x2="447.04" y2="96.52" width="0.1524" layer="91"/>
-<wire x1="447.04" y1="96.52" x2="449.58" y2="96.52" width="0.1524" layer="91"/>
+<wire x1="452.12" y1="93.98" x2="452.12" y2="96.52" width="0.1524" layer="91"/>
+<wire x1="452.12" y1="96.52" x2="454.66" y2="96.52" width="0.1524" layer="91"/>
 <pinref part="IC15" gate="G$1" pin="VSSR@3"/>
-<wire x1="449.58" y1="96.52" x2="452.12" y2="96.52" width="0.1524" layer="91"/>
-<wire x1="452.12" y1="96.52" x2="452.12" y2="93.98" width="0.1524" layer="91"/>
+<wire x1="454.66" y1="96.52" x2="457.2" y2="96.52" width="0.1524" layer="91"/>
+<wire x1="457.2" y1="96.52" x2="457.2" y2="93.98" width="0.1524" layer="91"/>
 <pinref part="IC15" gate="G$1" pin="VSSR@2"/>
-<wire x1="449.58" y1="93.98" x2="449.58" y2="96.52" width="0.1524" layer="91"/>
-<junction x="449.58" y="96.52"/>
-<wire x1="449.58" y1="96.52" x2="449.58" y2="99.06" width="0.1524" layer="91"/>
+<wire x1="454.66" y1="93.98" x2="454.66" y2="96.52" width="0.1524" layer="91"/>
+<junction x="454.66" y="96.52"/>
+<wire x1="454.66" y1="96.52" x2="454.66" y2="99.06" width="0.1524" layer="91"/>
 <pinref part="C85" gate="G$1" pin="2"/>
-<wire x1="449.58" y1="99.06" x2="449.58" y2="106.68" width="0.1524" layer="91"/>
-<wire x1="449.58" y1="106.68" x2="449.58" y2="114.3" width="0.1524" layer="91"/>
-<wire x1="449.58" y1="114.3" x2="449.58" y2="121.92" width="0.1524" layer="91"/>
-<wire x1="449.58" y1="121.92" x2="449.58" y2="129.54" width="0.1524" layer="91"/>
-<wire x1="450.85" y1="106.68" x2="449.58" y2="106.68" width="0.1524" layer="91"/>
-<junction x="449.58" y="106.68"/>
+<wire x1="454.66" y1="99.06" x2="454.66" y2="106.68" width="0.1524" layer="91"/>
+<wire x1="454.66" y1="106.68" x2="454.66" y2="114.3" width="0.1524" layer="91"/>
+<wire x1="454.66" y1="114.3" x2="454.66" y2="121.92" width="0.1524" layer="91"/>
+<wire x1="454.66" y1="121.92" x2="454.66" y2="129.54" width="0.1524" layer="91"/>
+<wire x1="455.93" y1="106.68" x2="454.66" y2="106.68" width="0.1524" layer="91"/>
+<junction x="454.66" y="106.68"/>
 <pinref part="C86" gate="G$1" pin="2"/>
-<wire x1="450.85" y1="99.06" x2="449.58" y2="99.06" width="0.1524" layer="91"/>
-<junction x="449.58" y="99.06"/>
+<wire x1="455.93" y1="99.06" x2="454.66" y2="99.06" width="0.1524" layer="91"/>
+<junction x="454.66" y="99.06"/>
 <pinref part="C82" gate="G$1" pin="2"/>
-<wire x1="450.85" y1="129.54" x2="449.58" y2="129.54" width="0.1524" layer="91"/>
+<wire x1="455.93" y1="129.54" x2="454.66" y2="129.54" width="0.1524" layer="91"/>
 <pinref part="IC15" gate="G$1" pin="VSSL@3"/>
-<wire x1="439.42" y1="93.98" x2="439.42" y2="96.52" width="0.1524" layer="91"/>
-<wire x1="439.42" y1="96.52" x2="441.96" y2="96.52" width="0.1524" layer="91"/>
+<wire x1="444.5" y1="93.98" x2="444.5" y2="96.52" width="0.1524" layer="91"/>
+<wire x1="444.5" y1="96.52" x2="447.04" y2="96.52" width="0.1524" layer="91"/>
 <pinref part="IC15" gate="G$1" pin="VSSL@1"/>
-<wire x1="441.96" y1="96.52" x2="444.5" y2="96.52" width="0.1524" layer="91"/>
-<wire x1="444.5" y1="96.52" x2="444.5" y2="93.98" width="0.1524" layer="91"/>
+<wire x1="447.04" y1="96.52" x2="449.58" y2="96.52" width="0.1524" layer="91"/>
+<wire x1="449.58" y1="96.52" x2="449.58" y2="93.98" width="0.1524" layer="91"/>
 <pinref part="IC15" gate="G$1" pin="VSSL@2"/>
-<wire x1="441.96" y1="93.98" x2="441.96" y2="96.52" width="0.1524" layer="91"/>
-<junction x="441.96" y="96.52"/>
-<wire x1="441.96" y1="96.52" x2="441.96" y2="99.06" width="0.1524" layer="91"/>
+<wire x1="447.04" y1="93.98" x2="447.04" y2="96.52" width="0.1524" layer="91"/>
+<junction x="447.04" y="96.52"/>
+<wire x1="447.04" y1="96.52" x2="447.04" y2="99.06" width="0.1524" layer="91"/>
 <pinref part="C76" gate="G$1" pin="2"/>
-<wire x1="441.96" y1="99.06" x2="441.96" y2="106.68" width="0.1524" layer="91"/>
-<wire x1="441.96" y1="106.68" x2="441.96" y2="114.3" width="0.1524" layer="91"/>
-<wire x1="441.96" y1="114.3" x2="441.96" y2="121.92" width="0.1524" layer="91"/>
-<wire x1="441.96" y1="121.92" x2="441.96" y2="129.54" width="0.1524" layer="91"/>
-<wire x1="440.69" y1="106.68" x2="441.96" y2="106.68" width="0.1524" layer="91"/>
-<junction x="441.96" y="106.68"/>
+<wire x1="447.04" y1="99.06" x2="447.04" y2="106.68" width="0.1524" layer="91"/>
+<wire x1="447.04" y1="106.68" x2="447.04" y2="114.3" width="0.1524" layer="91"/>
+<wire x1="447.04" y1="114.3" x2="447.04" y2="121.92" width="0.1524" layer="91"/>
+<wire x1="447.04" y1="121.92" x2="447.04" y2="129.54" width="0.1524" layer="91"/>
+<wire x1="445.77" y1="106.68" x2="447.04" y2="106.68" width="0.1524" layer="91"/>
+<junction x="447.04" y="106.68"/>
 <pinref part="C77" gate="G$1" pin="2"/>
-<wire x1="440.69" y1="99.06" x2="441.96" y2="99.06" width="0.1524" layer="91"/>
-<junction x="441.96" y="99.06"/>
+<wire x1="445.77" y1="99.06" x2="447.04" y2="99.06" width="0.1524" layer="91"/>
+<junction x="447.04" y="99.06"/>
 <pinref part="C73" gate="G$1" pin="2"/>
-<wire x1="440.69" y1="129.54" x2="441.96" y2="129.54" width="0.1524" layer="91"/>
-<wire x1="449.58" y1="129.54" x2="445.77" y2="129.54" width="0.1524" layer="91"/>
-<junction x="449.58" y="129.54"/>
-<junction x="441.96" y="129.54"/>
-<wire x1="445.77" y1="129.54" x2="441.96" y2="129.54" width="0.1524" layer="91"/>
-<wire x1="445.77" y1="129.54" x2="445.77" y2="127" width="0.1524" layer="91"/>
-<junction x="445.77" y="129.54"/>
+<wire x1="445.77" y1="129.54" x2="447.04" y2="129.54" width="0.1524" layer="91"/>
+<wire x1="454.66" y1="129.54" x2="450.85" y2="129.54" width="0.1524" layer="91"/>
+<junction x="454.66" y="129.54"/>
+<junction x="447.04" y="129.54"/>
+<wire x1="450.85" y1="129.54" x2="447.04" y2="129.54" width="0.1524" layer="91"/>
+<wire x1="450.85" y1="129.54" x2="450.85" y2="127" width="0.1524" layer="91"/>
+<junction x="450.85" y="129.54"/>
 <pinref part="SUPPLY171" gate="GND" pin="GND"/>
 <pinref part="C75" gate="G$1" pin="2"/>
-<wire x1="440.69" y1="114.3" x2="441.96" y2="114.3" width="0.1524" layer="91"/>
-<junction x="441.96" y="114.3"/>
+<wire x1="445.77" y1="114.3" x2="447.04" y2="114.3" width="0.1524" layer="91"/>
+<junction x="447.04" y="114.3"/>
 <pinref part="C84" gate="G$1" pin="2"/>
-<wire x1="450.85" y1="114.3" x2="449.58" y2="114.3" width="0.1524" layer="91"/>
-<junction x="449.58" y="114.3"/>
+<wire x1="455.93" y1="114.3" x2="454.66" y2="114.3" width="0.1524" layer="91"/>
+<junction x="454.66" y="114.3"/>
 <pinref part="C74" gate="G$1" pin="2"/>
-<wire x1="440.69" y1="121.92" x2="441.96" y2="121.92" width="0.1524" layer="91"/>
-<junction x="441.96" y="121.92"/>
+<wire x1="445.77" y1="121.92" x2="447.04" y2="121.92" width="0.1524" layer="91"/>
+<junction x="447.04" y="121.92"/>
 <pinref part="C83" gate="G$1" pin="2"/>
-<wire x1="450.85" y1="121.92" x2="449.58" y2="121.92" width="0.1524" layer="91"/>
-<junction x="449.58" y="121.92"/>
+<wire x1="455.93" y1="121.92" x2="454.66" y2="121.92" width="0.1524" layer="91"/>
+<junction x="454.66" y="121.92"/>
 </segment>
 <segment>
 <pinref part="IC8" gate="G$1" pin="GND"/>
@@ -8345,7 +8416,6 @@ to GND here</text>
 <segment>
 <pinref part="C52" gate="G$1" pin="2"/>
 <pinref part="SUPPLY190" gate="GND" pin="GND"/>
-<wire x1="304.8" y1="238.76" x2="304.8" y2="241.3" width="0.1524" layer="91"/>
 </segment>
 <segment>
 <pinref part="C116" gate="G$1" pin="2"/>
@@ -8710,8 +8780,20 @@ to GND here</text>
 <junction x="180.34" y="20.32"/>
 </segment>
 <segment>
-<pinref part="IC12" gate="G$1" pin="0P2"/>
+<pinref part="IC20" gate="G$2" pin="V-"/>
+<pinref part="SUPPLY268" gate="GND" pin="GND"/>
+</segment>
+<segment>
+<pinref part="IC21" gate="G$2" pin="V-"/>
+<pinref part="SUPPLY269" gate="GND" pin="GND"/>
+</segment>
+<segment>
+<pinref part="IC12" gate="G$1" pin="0P4"/>
 <pinref part="SUPPLY251" gate="GND" pin="GND"/>
+</segment>
+<segment>
+<pinref part="IC15" gate="G$1" pin="INVL"/>
+<pinref part="SUPPLY270" gate="GND" pin="GND"/>
 </segment>
 </net>
 <net name="USB_VBUS" class="0">
@@ -8934,8 +9016,8 @@ to GND here</text>
 </segment>
 <segment>
 <pinref part="IC11" gate="G$1" pin="SDATA"/>
-<wire x1="304.8" y1="25.4" x2="304.8" y2="22.86" width="0.1524" layer="91"/>
-<label x="304.8" y="22.86" size="1.27" layer="95" rot="R270" xref="yes"/>
+<wire x1="304.8" y1="22.86" x2="304.8" y2="20.32" width="0.1524" layer="91"/>
+<label x="304.8" y="20.32" size="1.27" layer="95" rot="R270" xref="yes"/>
 </segment>
 </net>
 <net name="I2S_LRCLK" class="0">
@@ -8946,8 +9028,8 @@ to GND here</text>
 </segment>
 <segment>
 <pinref part="IC11" gate="G$1" pin="LRCK"/>
-<wire x1="307.34" y1="25.4" x2="307.34" y2="22.86" width="0.1524" layer="91"/>
-<label x="307.34" y="22.86" size="1.27" layer="95" rot="R270" xref="yes"/>
+<wire x1="307.34" y1="22.86" x2="307.34" y2="20.32" width="0.1524" layer="91"/>
+<label x="307.34" y="20.32" size="1.27" layer="95" rot="R270" xref="yes"/>
 </segment>
 </net>
 <net name="I2S_SCK" class="0">
@@ -8958,8 +9040,8 @@ to GND here</text>
 </segment>
 <segment>
 <pinref part="IC11" gate="G$1" pin="BCK"/>
-<wire x1="302.26" y1="25.4" x2="302.26" y2="22.86" width="0.1524" layer="91"/>
-<label x="302.26" y="22.86" size="1.27" layer="95" rot="R270" xref="yes"/>
+<wire x1="302.26" y1="22.86" x2="302.26" y2="20.32" width="0.1524" layer="91"/>
+<label x="302.26" y="20.32" size="1.27" layer="95" rot="R270" xref="yes"/>
 </segment>
 </net>
 <net name="N$40" class="0">
@@ -8992,13 +9074,13 @@ to GND here</text>
 <net name="DAC_AVDD" class="0">
 <segment>
 <pinref part="IC15" gate="G$1" pin="AVDD"/>
-<wire x1="406.4" y1="48.26" x2="403.86" y2="48.26" width="0.1524" layer="91"/>
-<label x="403.86" y="48.26" size="1.27" layer="95" rot="R180" xref="yes"/>
+<wire x1="411.48" y1="48.26" x2="408.94" y2="48.26" width="0.1524" layer="91"/>
+<label x="408.94" y="48.26" size="1.27" layer="95" rot="R180" xref="yes"/>
 </segment>
 <segment>
 <pinref part="C71" gate="G$1" pin="1"/>
-<wire x1="398.78" y1="15.24" x2="398.78" y2="17.78" width="0.1524" layer="91"/>
-<label x="398.78" y="17.78" size="1.27" layer="95" rot="R90" xref="yes"/>
+<wire x1="403.86" y1="15.24" x2="403.86" y2="17.78" width="0.1524" layer="91"/>
+<label x="403.86" y="17.78" size="1.27" layer="95" rot="R90" xref="yes"/>
 </segment>
 <segment>
 <pinref part="IC7" gate="G$1" pin="OUT"/>
@@ -9021,8 +9103,8 @@ to GND here</text>
 </segment>
 <segment>
 <pinref part="C72" gate="G$1" pin="1"/>
-<wire x1="406.4" y1="15.24" x2="406.4" y2="17.78" width="0.1524" layer="91"/>
-<label x="406.4" y="17.78" size="1.27" layer="95" rot="R90" xref="yes"/>
+<wire x1="411.48" y1="15.24" x2="411.48" y2="17.78" width="0.1524" layer="91"/>
+<label x="411.48" y="17.78" size="1.27" layer="95" rot="R90" xref="yes"/>
 </segment>
 </net>
 <net name="I2C_SCL" class="0">
@@ -9038,8 +9120,8 @@ to GND here</text>
 </segment>
 <segment>
 <pinref part="IC11" gate="G$1" pin="SCL"/>
-<wire x1="327.66" y1="25.4" x2="327.66" y2="22.86" width="0.1524" layer="91"/>
-<label x="327.66" y="22.86" size="1.27" layer="95" rot="R270" xref="yes"/>
+<wire x1="327.66" y1="22.86" x2="327.66" y2="20.32" width="0.1524" layer="91"/>
+<label x="327.66" y="20.32" size="1.27" layer="95" rot="R270" xref="yes"/>
 </segment>
 </net>
 <net name="I2C_SDA" class="0">
@@ -9054,15 +9136,15 @@ to GND here</text>
 </segment>
 <segment>
 <pinref part="IC11" gate="G$1" pin="SDA"/>
-<wire x1="330.2" y1="25.4" x2="330.2" y2="22.86" width="0.1524" layer="91"/>
-<label x="330.2" y="22.86" size="1.27" layer="95" rot="R270" xref="yes"/>
+<wire x1="330.2" y1="22.86" x2="330.2" y2="20.32" width="0.1524" layer="91"/>
+<label x="330.2" y="20.32" size="1.27" layer="95" rot="R270" xref="yes"/>
 </segment>
 </net>
 <net name="DAC_PDN" class="0">
 <segment>
 <pinref part="IC15" gate="G$1" pin="PDN"/>
-<wire x1="429.26" y1="15.24" x2="429.26" y2="12.7" width="0.1524" layer="91"/>
-<label x="429.26" y="12.7" size="1.27" layer="95" rot="R270" xref="yes"/>
+<wire x1="434.34" y1="15.24" x2="434.34" y2="12.7" width="0.1524" layer="91"/>
+<label x="434.34" y="12.7" size="1.27" layer="95" rot="R270" xref="yes"/>
 </segment>
 <segment>
 <label x="182.88" y="104.14" size="1.27" layer="95" rot="R90" xref="yes"/>
@@ -9221,44 +9303,44 @@ to GND here</text>
 <junction x="546.1" y="256.54"/>
 </segment>
 <segment>
-<wire x1="556.26" y1="-2.54" x2="556.26" y2="0" width="0.1524" layer="91"/>
-<label x="556.26" y="2.54" size="1.27" layer="95" rot="R90" xref="yes"/>
+<wire x1="568.96" y1="-2.54" x2="568.96" y2="0" width="0.1524" layer="91"/>
+<label x="568.96" y="2.54" size="1.27" layer="95" rot="R90" xref="yes"/>
 <pinref part="IC17" gate="G$2" pin="V+"/>
 <pinref part="IC17" gate="G$2" pin="EN"/>
-<wire x1="556.26" y1="0" x2="556.26" y2="2.54" width="0.1524" layer="91"/>
-<wire x1="558.8" y1="-2.54" x2="558.8" y2="0" width="0.1524" layer="91"/>
-<wire x1="558.8" y1="0" x2="556.26" y2="0" width="0.1524" layer="91"/>
-<junction x="556.26" y="0"/>
+<wire x1="568.96" y1="0" x2="568.96" y2="2.54" width="0.1524" layer="91"/>
+<wire x1="571.5" y1="-2.54" x2="571.5" y2="0" width="0.1524" layer="91"/>
+<wire x1="571.5" y1="0" x2="568.96" y2="0" width="0.1524" layer="91"/>
+<junction x="568.96" y="0"/>
 </segment>
 <segment>
-<wire x1="571.5" y1="-2.54" x2="571.5" y2="0" width="0.1524" layer="91"/>
-<label x="571.5" y="2.54" size="1.27" layer="95" rot="R90" xref="yes"/>
+<wire x1="584.2" y1="-2.54" x2="584.2" y2="0" width="0.1524" layer="91"/>
+<label x="584.2" y="2.54" size="1.27" layer="95" rot="R90" xref="yes"/>
 <pinref part="IC16" gate="G$2" pin="V+"/>
 <pinref part="IC16" gate="G$2" pin="EN"/>
-<wire x1="571.5" y1="0" x2="571.5" y2="2.54" width="0.1524" layer="91"/>
-<wire x1="574.04" y1="-2.54" x2="574.04" y2="0" width="0.1524" layer="91"/>
-<wire x1="574.04" y1="0" x2="571.5" y2="0" width="0.1524" layer="91"/>
-<junction x="571.5" y="0"/>
+<wire x1="584.2" y1="0" x2="584.2" y2="2.54" width="0.1524" layer="91"/>
+<wire x1="586.74" y1="-2.54" x2="586.74" y2="0" width="0.1524" layer="91"/>
+<wire x1="586.74" y1="0" x2="584.2" y2="0" width="0.1524" layer="91"/>
+<junction x="584.2" y="0"/>
 </segment>
 <segment>
 <pinref part="C116" gate="G$1" pin="1"/>
-<wire x1="599.44" y1="-2.54" x2="599.44" y2="0" width="0.1524" layer="91"/>
-<label x="599.44" y="0" size="1.27" layer="95" rot="R90" xref="yes"/>
+<wire x1="612.14" y1="-2.54" x2="612.14" y2="0" width="0.1524" layer="91"/>
+<label x="612.14" y="0" size="1.27" layer="95" rot="R90" xref="yes"/>
 </segment>
 <segment>
 <pinref part="C118" gate="G$1" pin="1"/>
-<wire x1="607.06" y1="-2.54" x2="607.06" y2="0" width="0.1524" layer="91"/>
-<label x="607.06" y="0" size="1.27" layer="95" rot="R90" xref="yes"/>
+<wire x1="619.76" y1="-2.54" x2="619.76" y2="0" width="0.1524" layer="91"/>
+<label x="619.76" y="0" size="1.27" layer="95" rot="R90" xref="yes"/>
 </segment>
 <segment>
 <pinref part="C108" gate="G$1" pin="1"/>
-<wire x1="581.66" y1="-2.54" x2="581.66" y2="0" width="0.1524" layer="91"/>
-<label x="581.66" y="0" size="1.27" layer="95" rot="R90" xref="yes"/>
+<wire x1="594.36" y1="-2.54" x2="594.36" y2="0" width="0.1524" layer="91"/>
+<label x="594.36" y="0" size="1.27" layer="95" rot="R90" xref="yes"/>
 </segment>
 <segment>
 <pinref part="C110" gate="G$1" pin="1"/>
-<wire x1="589.28" y1="-2.54" x2="589.28" y2="0" width="0.1524" layer="91"/>
-<label x="589.28" y="0" size="1.27" layer="95" rot="R90" xref="yes"/>
+<wire x1="601.98" y1="-2.54" x2="601.98" y2="0" width="0.1524" layer="91"/>
+<label x="601.98" y="0" size="1.27" layer="95" rot="R90" xref="yes"/>
 </segment>
 </net>
 <net name="N$29" class="0">
@@ -9326,44 +9408,44 @@ to GND here</text>
 <junction x="546.1" y="177.8"/>
 </segment>
 <segment>
-<wire x1="556.26" y1="-17.78" x2="556.26" y2="-20.32" width="0.1524" layer="91"/>
-<label x="556.26" y="-22.86" size="1.27" layer="95" rot="R270" xref="yes"/>
+<wire x1="568.96" y1="-17.78" x2="568.96" y2="-20.32" width="0.1524" layer="91"/>
+<label x="568.96" y="-22.86" size="1.27" layer="95" rot="R270" xref="yes"/>
 <pinref part="IC17" gate="G$2" pin="V-"/>
 <pinref part="IC17" gate="G$2" pin="GND"/>
-<wire x1="556.26" y1="-20.32" x2="556.26" y2="-22.86" width="0.1524" layer="91"/>
-<wire x1="558.8" y1="-17.78" x2="558.8" y2="-20.32" width="0.1524" layer="91"/>
-<wire x1="558.8" y1="-20.32" x2="556.26" y2="-20.32" width="0.1524" layer="91"/>
-<junction x="556.26" y="-20.32"/>
+<wire x1="568.96" y1="-20.32" x2="568.96" y2="-22.86" width="0.1524" layer="91"/>
+<wire x1="571.5" y1="-17.78" x2="571.5" y2="-20.32" width="0.1524" layer="91"/>
+<wire x1="571.5" y1="-20.32" x2="568.96" y2="-20.32" width="0.1524" layer="91"/>
+<junction x="568.96" y="-20.32"/>
 </segment>
 <segment>
-<wire x1="571.5" y1="-17.78" x2="571.5" y2="-20.32" width="0.1524" layer="91"/>
-<label x="571.5" y="-22.86" size="1.27" layer="95" rot="R270" xref="yes"/>
+<wire x1="584.2" y1="-17.78" x2="584.2" y2="-20.32" width="0.1524" layer="91"/>
+<label x="584.2" y="-22.86" size="1.27" layer="95" rot="R270" xref="yes"/>
 <pinref part="IC16" gate="G$2" pin="V-"/>
 <pinref part="IC16" gate="G$2" pin="GND"/>
-<wire x1="571.5" y1="-20.32" x2="571.5" y2="-22.86" width="0.1524" layer="91"/>
-<wire x1="574.04" y1="-17.78" x2="574.04" y2="-20.32" width="0.1524" layer="91"/>
-<wire x1="574.04" y1="-20.32" x2="571.5" y2="-20.32" width="0.1524" layer="91"/>
-<junction x="571.5" y="-20.32"/>
+<wire x1="584.2" y1="-20.32" x2="584.2" y2="-22.86" width="0.1524" layer="91"/>
+<wire x1="586.74" y1="-17.78" x2="586.74" y2="-20.32" width="0.1524" layer="91"/>
+<wire x1="586.74" y1="-20.32" x2="584.2" y2="-20.32" width="0.1524" layer="91"/>
+<junction x="584.2" y="-20.32"/>
 </segment>
 <segment>
 <pinref part="C119" gate="G$1" pin="2"/>
-<wire x1="607.06" y1="-22.86" x2="607.06" y2="-25.4" width="0.1524" layer="91"/>
-<label x="607.06" y="-25.4" size="1.27" layer="95" rot="R270" xref="yes"/>
+<wire x1="619.76" y1="-22.86" x2="619.76" y2="-25.4" width="0.1524" layer="91"/>
+<label x="619.76" y="-25.4" size="1.27" layer="95" rot="R270" xref="yes"/>
 </segment>
 <segment>
 <pinref part="C117" gate="G$1" pin="2"/>
-<wire x1="599.44" y1="-22.86" x2="599.44" y2="-25.4" width="0.1524" layer="91"/>
-<label x="599.44" y="-25.4" size="1.27" layer="95" rot="R270" xref="yes"/>
+<wire x1="612.14" y1="-22.86" x2="612.14" y2="-25.4" width="0.1524" layer="91"/>
+<label x="612.14" y="-25.4" size="1.27" layer="95" rot="R270" xref="yes"/>
 </segment>
 <segment>
 <pinref part="C109" gate="G$1" pin="2"/>
-<wire x1="581.66" y1="-22.86" x2="581.66" y2="-25.4" width="0.1524" layer="91"/>
-<label x="581.66" y="-25.4" size="1.27" layer="95" rot="R270" xref="yes"/>
+<wire x1="594.36" y1="-22.86" x2="594.36" y2="-25.4" width="0.1524" layer="91"/>
+<label x="594.36" y="-25.4" size="1.27" layer="95" rot="R270" xref="yes"/>
 </segment>
 <segment>
 <pinref part="C111" gate="G$1" pin="2"/>
-<wire x1="589.28" y1="-22.86" x2="589.28" y2="-25.4" width="0.1524" layer="91"/>
-<label x="589.28" y="-25.4" size="1.27" layer="95" rot="R270" xref="yes"/>
+<wire x1="601.98" y1="-22.86" x2="601.98" y2="-25.4" width="0.1524" layer="91"/>
+<label x="601.98" y="-25.4" size="1.27" layer="95" rot="R270" xref="yes"/>
 </segment>
 </net>
 <net name="VOL_CON" class="0">
@@ -9549,104 +9631,104 @@ to GND here</text>
 <net name="DAC_MBD2" class="0">
 <segment>
 <pinref part="IC15" gate="G$1" pin="MBD2"/>
-<wire x1="434.34" y1="15.24" x2="434.34" y2="12.7" width="0.1524" layer="91"/>
-<label x="434.34" y="12.7" size="1.27" layer="95" rot="R270" xref="yes"/>
+<wire x1="439.42" y1="15.24" x2="439.42" y2="12.7" width="0.1524" layer="91"/>
+<label x="439.42" y="12.7" size="1.27" layer="95" rot="R270" xref="yes"/>
 </segment>
 <segment>
-<label x="309.88" y="111.76" size="1.27" layer="95" rot="R90" xref="yes"/>
-<wire x1="309.88" y1="109.22" x2="309.88" y2="111.76" width="0.1524" layer="91"/>
+<label x="309.88" y="109.22" size="1.27" layer="95" rot="R90" xref="yes"/>
+<wire x1="309.88" y1="106.68" x2="309.88" y2="109.22" width="0.1524" layer="91"/>
 <pinref part="R35" gate="G$3" pin="2"/>
 </segment>
 </net>
 <net name="DAC_MBD3" class="0">
 <segment>
 <pinref part="IC15" gate="G$1" pin="MBD3"/>
-<wire x1="436.88" y1="15.24" x2="436.88" y2="12.7" width="0.1524" layer="91"/>
-<label x="436.88" y="12.7" size="1.27" layer="95" rot="R270" xref="yes"/>
+<wire x1="441.96" y1="15.24" x2="441.96" y2="12.7" width="0.1524" layer="91"/>
+<label x="441.96" y="12.7" size="1.27" layer="95" rot="R270" xref="yes"/>
 </segment>
 <segment>
-<label x="312.42" y="111.76" size="1.27" layer="95" rot="R90" xref="yes"/>
-<wire x1="312.42" y1="109.22" x2="312.42" y2="111.76" width="0.1524" layer="91"/>
+<label x="312.42" y="109.22" size="1.27" layer="95" rot="R90" xref="yes"/>
+<wire x1="312.42" y1="106.68" x2="312.42" y2="109.22" width="0.1524" layer="91"/>
 <pinref part="R35" gate="G$4" pin="2"/>
 </segment>
 </net>
 <net name="DAC_MBD5" class="0">
 <segment>
 <pinref part="IC15" gate="G$1" pin="MBD5"/>
-<wire x1="441.96" y1="15.24" x2="441.96" y2="12.7" width="0.1524" layer="91"/>
-<label x="441.96" y="12.7" size="1.27" layer="95" rot="R270" xref="yes"/>
+<wire x1="447.04" y1="15.24" x2="447.04" y2="12.7" width="0.1524" layer="91"/>
+<label x="447.04" y="12.7" size="1.27" layer="95" rot="R270" xref="yes"/>
 </segment>
 <segment>
-<label x="317.5" y="111.76" size="1.27" layer="95" rot="R90" xref="yes"/>
-<wire x1="317.5" y1="109.22" x2="317.5" y2="111.76" width="0.1524" layer="91"/>
+<label x="317.5" y="109.22" size="1.27" layer="95" rot="R90" xref="yes"/>
+<wire x1="317.5" y1="106.68" x2="317.5" y2="109.22" width="0.1524" layer="91"/>
 <pinref part="R36" gate="G$2" pin="2"/>
 </segment>
 </net>
 <net name="DAC_MBD6" class="0">
 <segment>
 <pinref part="IC15" gate="G$1" pin="MBD6"/>
-<wire x1="444.5" y1="15.24" x2="444.5" y2="12.7" width="0.1524" layer="91"/>
-<label x="444.5" y="12.7" size="1.27" layer="95" rot="R270" xref="yes"/>
+<wire x1="449.58" y1="15.24" x2="449.58" y2="12.7" width="0.1524" layer="91"/>
+<label x="449.58" y="12.7" size="1.27" layer="95" rot="R270" xref="yes"/>
 </segment>
 <segment>
-<label x="320.04" y="111.76" size="1.27" layer="95" rot="R90" xref="yes"/>
-<wire x1="320.04" y1="109.22" x2="320.04" y2="111.76" width="0.1524" layer="91"/>
+<label x="320.04" y="109.22" size="1.27" layer="95" rot="R90" xref="yes"/>
+<wire x1="320.04" y1="106.68" x2="320.04" y2="109.22" width="0.1524" layer="91"/>
 <pinref part="R36" gate="G$3" pin="2"/>
 </segment>
 </net>
 <net name="DAC_MBD7" class="0">
 <segment>
 <pinref part="IC15" gate="G$1" pin="MBD7"/>
-<wire x1="447.04" y1="15.24" x2="447.04" y2="12.7" width="0.1524" layer="91"/>
-<label x="447.04" y="12.7" size="1.27" layer="95" rot="R270" xref="yes"/>
+<wire x1="452.12" y1="15.24" x2="452.12" y2="12.7" width="0.1524" layer="91"/>
+<label x="452.12" y="12.7" size="1.27" layer="95" rot="R270" xref="yes"/>
 </segment>
 <segment>
-<label x="322.58" y="111.76" size="1.27" layer="95" rot="R90" xref="yes"/>
-<wire x1="322.58" y1="109.22" x2="322.58" y2="111.76" width="0.1524" layer="91"/>
+<label x="322.58" y="109.22" size="1.27" layer="95" rot="R90" xref="yes"/>
+<wire x1="322.58" y1="106.68" x2="322.58" y2="109.22" width="0.1524" layer="91"/>
 <pinref part="R36" gate="G$4" pin="2"/>
 </segment>
 </net>
 <net name="DAC_MBD4" class="0">
 <segment>
 <pinref part="IC15" gate="G$1" pin="MBD4"/>
-<wire x1="439.42" y1="15.24" x2="439.42" y2="12.7" width="0.1524" layer="91"/>
-<label x="439.42" y="12.7" size="1.27" layer="95" rot="R270" xref="yes"/>
+<wire x1="444.5" y1="15.24" x2="444.5" y2="12.7" width="0.1524" layer="91"/>
+<label x="444.5" y="12.7" size="1.27" layer="95" rot="R270" xref="yes"/>
 </segment>
 <segment>
-<label x="314.96" y="111.76" size="1.27" layer="95" rot="R90" xref="yes"/>
-<wire x1="314.96" y1="109.22" x2="314.96" y2="111.76" width="0.1524" layer="91"/>
+<label x="314.96" y="109.22" size="1.27" layer="95" rot="R90" xref="yes"/>
+<wire x1="314.96" y1="106.68" x2="314.96" y2="109.22" width="0.1524" layer="91"/>
 <pinref part="R36" gate="G$1" pin="2"/>
 </segment>
 </net>
 <net name="DAC_BCK" class="0">
 <segment>
 <pinref part="IC15" gate="G$1" pin="BCK"/>
-<wire x1="431.8" y1="15.24" x2="431.8" y2="12.7" width="0.1524" layer="91"/>
-<label x="431.8" y="12.7" size="1.27" layer="95" rot="R270" xref="yes"/>
+<wire x1="436.88" y1="15.24" x2="436.88" y2="12.7" width="0.1524" layer="91"/>
+<label x="436.88" y="12.7" size="1.27" layer="95" rot="R270" xref="yes"/>
 </segment>
 <segment>
-<label x="304.8" y="111.76" size="1.27" layer="95" rot="R90" xref="yes"/>
-<wire x1="304.8" y1="109.22" x2="304.8" y2="111.76" width="0.1524" layer="91"/>
+<label x="304.8" y="109.22" size="1.27" layer="95" rot="R90" xref="yes"/>
+<wire x1="304.8" y1="106.68" x2="304.8" y2="109.22" width="0.1524" layer="91"/>
 <pinref part="R35" gate="G$1" pin="2"/>
 </segment>
 </net>
 <net name="DAC_MUTEN" class="0">
 <segment>
 <pinref part="IC15" gate="G$1" pin="MUTEN"/>
-<wire x1="464.82" y1="15.24" x2="464.82" y2="12.7" width="0.1524" layer="91"/>
-<label x="464.82" y="12.7" size="1.27" layer="95" rot="R270" xref="yes"/>
+<wire x1="469.9" y1="15.24" x2="469.9" y2="12.7" width="0.1524" layer="91"/>
+<label x="469.9" y="12.7" size="1.27" layer="95" rot="R270" xref="yes"/>
 </segment>
 <segment>
-<label x="337.82" y="109.22" size="1.27" layer="95" rot="R90" xref="yes"/>
-<wire x1="337.82" y1="106.68" x2="337.82" y2="109.22" width="0.1524" layer="91"/>
+<label x="337.82" y="106.68" size="1.27" layer="95" rot="R90" xref="yes"/>
+<wire x1="337.82" y1="104.14" x2="337.82" y2="106.68" width="0.1524" layer="91"/>
 <pinref part="R37" gate="G$1" pin="2"/>
 </segment>
 </net>
 <net name="DMOD_MCLK" class="0">
 <segment>
 <pinref part="IC11" gate="G$1" pin="MCLK"/>
-<wire x1="284.48" y1="53.34" x2="281.94" y2="53.34" width="0.1524" layer="91"/>
-<label x="281.94" y="53.34" size="1.27" layer="95" rot="R180" xref="yes"/>
+<wire x1="284.48" y1="50.8" x2="281.94" y2="50.8" width="0.1524" layer="91"/>
+<label x="281.94" y="50.8" size="1.27" layer="95" rot="R180" xref="yes"/>
 </segment>
 <segment>
 <pinref part="R39" gate="G$1" pin="2"/>
@@ -9662,33 +9744,33 @@ to GND here</text>
 <net name="DMOD_+3V3" class="0">
 <segment>
 <pinref part="IC11" gate="G$1" pin="PVDD"/>
-<wire x1="284.48" y1="55.88" x2="281.94" y2="55.88" width="0.1524" layer="91"/>
-<label x="281.94" y="55.88" size="1.27" layer="95" rot="R180" xref="yes"/>
+<wire x1="284.48" y1="53.34" x2="281.94" y2="53.34" width="0.1524" layer="91"/>
+<label x="281.94" y="53.34" size="1.27" layer="95" rot="R180" xref="yes"/>
 </segment>
 <segment>
 <pinref part="IC11" gate="G$1" pin="TVDD2"/>
-<wire x1="284.48" y1="50.8" x2="281.94" y2="50.8" width="0.1524" layer="91"/>
-<label x="281.94" y="50.8" size="1.27" layer="95" rot="R180" xref="yes"/>
+<wire x1="284.48" y1="48.26" x2="281.94" y2="48.26" width="0.1524" layer="91"/>
+<label x="281.94" y="48.26" size="1.27" layer="95" rot="R180" xref="yes"/>
 </segment>
 <segment>
 <pinref part="IC11" gate="G$1" pin="TVDD1"/>
-<wire x1="284.48" y1="43.18" x2="281.94" y2="43.18" width="0.1524" layer="91"/>
-<label x="281.94" y="43.18" size="1.27" layer="95" rot="R180" xref="yes"/>
+<wire x1="284.48" y1="40.64" x2="281.94" y2="40.64" width="0.1524" layer="91"/>
+<label x="281.94" y="40.64" size="1.27" layer="95" rot="R180" xref="yes"/>
 </segment>
 <segment>
 <pinref part="IC11" gate="G$1" pin="I2C"/>
-<wire x1="353.06" y1="50.8" x2="355.6" y2="50.8" width="0.1524" layer="91"/>
-<label x="355.6" y="50.8" size="1.27" layer="95" xref="yes"/>
+<wire x1="353.06" y1="48.26" x2="355.6" y2="48.26" width="0.1524" layer="91"/>
+<label x="355.6" y="48.26" size="1.27" layer="95" xref="yes"/>
 </segment>
 <segment>
 <pinref part="C43" gate="G$1" pin="1"/>
-<wire x1="261.62" y1="17.78" x2="261.62" y2="20.32" width="0.1524" layer="91"/>
-<label x="261.62" y="20.32" size="1.27" layer="95" rot="R90" xref="yes"/>
+<wire x1="261.62" y1="15.24" x2="261.62" y2="17.78" width="0.1524" layer="91"/>
+<label x="261.62" y="17.78" size="1.27" layer="95" rot="R90" xref="yes"/>
 </segment>
 <segment>
 <pinref part="C45" gate="G$1" pin="1"/>
-<wire x1="269.24" y1="17.78" x2="269.24" y2="20.32" width="0.1524" layer="91"/>
-<label x="269.24" y="20.32" size="1.27" layer="95" rot="R90" xref="yes"/>
+<wire x1="269.24" y1="15.24" x2="269.24" y2="17.78" width="0.1524" layer="91"/>
+<label x="269.24" y="17.78" size="1.27" layer="95" rot="R90" xref="yes"/>
 </segment>
 <segment>
 <pinref part="IC10" gate="G$1" pin="OUT"/>
@@ -9707,13 +9789,13 @@ to GND here</text>
 <net name="DMOD_+1V2" class="0">
 <segment>
 <pinref part="IC11" gate="G$1" pin="DVDD"/>
-<wire x1="284.48" y1="40.64" x2="281.94" y2="40.64" width="0.1524" layer="91"/>
-<label x="281.94" y="40.64" size="1.27" layer="95" rot="R180" xref="yes"/>
+<wire x1="284.48" y1="38.1" x2="281.94" y2="38.1" width="0.1524" layer="91"/>
+<label x="281.94" y="38.1" size="1.27" layer="95" rot="R180" xref="yes"/>
 </segment>
 <segment>
 <pinref part="C48" gate="G$1" pin="1"/>
-<wire x1="276.86" y1="17.78" x2="276.86" y2="20.32" width="0.1524" layer="91"/>
-<label x="276.86" y="20.32" size="1.27" layer="95" rot="R90" xref="yes"/>
+<wire x1="276.86" y1="15.24" x2="276.86" y2="17.78" width="0.1524" layer="91"/>
+<label x="276.86" y="17.78" size="1.27" layer="95" rot="R90" xref="yes"/>
 </segment>
 <segment>
 <pinref part="IC9" gate="G$1" pin="OUT"/>
@@ -9729,47 +9811,43 @@ to GND here</text>
 <segment>
 <pinref part="IC11" gate="G$1" pin="VCOM"/>
 <pinref part="C47" gate="G$1" pin="1"/>
-<wire x1="284.48" y1="60.96" x2="279.4" y2="60.96" width="0.1524" layer="91"/>
-<label x="281.94" y="60.96" size="1.27" layer="95"/>
+<wire x1="284.48" y1="58.42" x2="279.4" y2="58.42" width="0.1524" layer="91"/>
+<label x="281.94" y="58.42" size="1.27" layer="95"/>
 </segment>
 </net>
 <net name="DAC_+1V8" class="0">
 <segment>
 <pinref part="IC11" gate="G$1" pin="TVDD4"/>
-<wire x1="302.26" y1="93.98" x2="302.26" y2="96.52" width="0.1524" layer="91"/>
-<label x="302.26" y="96.52" size="1.27" layer="95" rot="R90" xref="yes"/>
+<wire x1="302.26" y1="91.44" x2="302.26" y2="93.98" width="0.1524" layer="91"/>
+<label x="302.26" y="93.98" size="1.27" layer="95" rot="R90" xref="yes"/>
 </segment>
 <segment>
 <pinref part="IC15" gate="G$1" pin="DVDD"/>
-<wire x1="406.4" y1="40.64" x2="403.86" y2="40.64" width="0.1524" layer="91"/>
-<label x="403.86" y="40.64" size="1.27" layer="95" rot="R180" xref="yes"/>
+<wire x1="411.48" y1="40.64" x2="408.94" y2="40.64" width="0.1524" layer="91"/>
+<label x="408.94" y="40.64" size="1.27" layer="95" rot="R180" xref="yes"/>
 </segment>
 <segment>
 <pinref part="IC15" gate="G$1" pin="TVDD"/>
-<wire x1="406.4" y1="35.56" x2="403.86" y2="35.56" width="0.1524" layer="91"/>
-<label x="403.86" y="35.56" size="1.27" layer="95" rot="R180" xref="yes"/>
+<wire x1="411.48" y1="35.56" x2="408.94" y2="35.56" width="0.1524" layer="91"/>
+<label x="408.94" y="35.56" size="1.27" layer="95" rot="R180" xref="yes"/>
 </segment>
 <segment>
 <pinref part="IC15" gate="G$1" pin="STME"/>
-<wire x1="485.14" y1="35.56" x2="487.68" y2="35.56" width="0.1524" layer="91"/>
-<label x="490.22" y="35.56" size="1.27" layer="95" xref="yes"/>
+<wire x1="490.22" y1="35.56" x2="492.76" y2="35.56" width="0.1524" layer="91"/>
+<label x="495.3" y="35.56" size="1.27" layer="95" xref="yes"/>
 <pinref part="IC15" gate="G$1" pin="LSELN"/>
-<wire x1="487.68" y1="35.56" x2="490.22" y2="35.56" width="0.1524" layer="91"/>
-<wire x1="485.14" y1="38.1" x2="487.68" y2="38.1" width="0.1524" layer="91"/>
-<wire x1="487.68" y1="38.1" x2="487.68" y2="35.56" width="0.1524" layer="91"/>
-<junction x="487.68" y="35.56"/>
+<wire x1="492.76" y1="35.56" x2="495.3" y2="35.56" width="0.1524" layer="91"/>
+<wire x1="490.22" y1="38.1" x2="492.76" y2="38.1" width="0.1524" layer="91"/>
+<wire x1="492.76" y1="38.1" x2="492.76" y2="35.56" width="0.1524" layer="91"/>
+<junction x="492.76" y="35.56"/>
 <pinref part="IC15" gate="G$1" pin="RSELN"/>
-<wire x1="485.14" y1="40.64" x2="487.68" y2="40.64" width="0.1524" layer="91"/>
-<wire x1="487.68" y1="40.64" x2="487.68" y2="38.1" width="0.1524" layer="91"/>
-<junction x="487.68" y="38.1"/>
-<junction x="487.68" y="40.64"/>
-<pinref part="IC15" gate="G$1" pin="INVL"/>
-<wire x1="487.68" y1="43.18" x2="487.68" y2="40.64" width="0.1524" layer="91"/>
-<wire x1="485.14" y1="43.18" x2="487.68" y2="43.18" width="0.1524" layer="91"/>
+<wire x1="490.22" y1="40.64" x2="492.76" y2="40.64" width="0.1524" layer="91"/>
+<wire x1="492.76" y1="40.64" x2="492.76" y2="38.1" width="0.1524" layer="91"/>
+<junction x="492.76" y="38.1"/>
 </segment>
 <segment>
-<wire x1="500.38" y1="43.18" x2="502.92" y2="43.18" width="0.1524" layer="91"/>
-<label x="502.92" y="43.18" size="1.27" layer="95" xref="yes"/>
+<wire x1="505.46" y1="43.18" x2="508" y2="43.18" width="0.1524" layer="91"/>
+<label x="508" y="43.18" size="1.27" layer="95" xref="yes"/>
 <pinref part="J3" gate="G$1" pin="3"/>
 </segment>
 <segment>
@@ -9787,45 +9865,45 @@ to GND here</text>
 </segment>
 <segment>
 <pinref part="C46" gate="G$1" pin="1"/>
-<wire x1="274.32" y1="96.52" x2="274.32" y2="99.06" width="0.1524" layer="91"/>
-<label x="274.32" y="99.06" size="1.27" layer="95" rot="R90" xref="yes"/>
+<wire x1="274.32" y1="93.98" x2="274.32" y2="96.52" width="0.1524" layer="91"/>
+<label x="274.32" y="96.52" size="1.27" layer="95" rot="R90" xref="yes"/>
 </segment>
 <segment>
 <pinref part="C64" gate="G$1" pin="1"/>
-<wire x1="391.16" y1="15.24" x2="391.16" y2="17.78" width="0.1524" layer="91"/>
-<label x="391.16" y="17.78" size="1.27" layer="95" rot="R90" xref="yes"/>
+<wire x1="396.24" y1="15.24" x2="396.24" y2="17.78" width="0.1524" layer="91"/>
+<label x="396.24" y="17.78" size="1.27" layer="95" rot="R90" xref="yes"/>
 </segment>
 <segment>
 <pinref part="C59" gate="G$1" pin="1"/>
-<wire x1="383.54" y1="15.24" x2="383.54" y2="17.78" width="0.1524" layer="91"/>
-<label x="383.54" y="17.78" size="1.27" layer="95" rot="R90" xref="yes"/>
+<wire x1="388.62" y1="15.24" x2="388.62" y2="17.78" width="0.1524" layer="91"/>
+<label x="388.62" y="17.78" size="1.27" layer="95" rot="R90" xref="yes"/>
 </segment>
 <segment>
 <pinref part="IC11" gate="G$1" pin="TVDD3"/>
-<wire x1="284.48" y1="76.2" x2="281.94" y2="76.2" width="0.1524" layer="91"/>
-<label x="281.94" y="76.2" size="1.27" layer="95" rot="R180" xref="yes"/>
+<wire x1="284.48" y1="73.66" x2="281.94" y2="73.66" width="0.1524" layer="91"/>
+<label x="281.94" y="73.66" size="1.27" layer="95" rot="R180" xref="yes"/>
 </segment>
 <segment>
 <pinref part="C44" gate="G$1" pin="1"/>
-<wire x1="266.7" y1="96.52" x2="266.7" y2="99.06" width="0.1524" layer="91"/>
-<label x="266.7" y="99.06" size="1.27" layer="95" rot="R90" xref="yes"/>
+<wire x1="266.7" y1="93.98" x2="266.7" y2="96.52" width="0.1524" layer="91"/>
+<label x="266.7" y="96.52" size="1.27" layer="95" rot="R90" xref="yes"/>
 </segment>
 <segment>
 <pinref part="J2" gate="G$1" pin="3"/>
-<wire x1="472.44" y1="0" x2="472.44" y2="-2.54" width="0.1524" layer="91"/>
-<label x="472.44" y="-2.54" size="1.27" layer="95" rot="MR270" xref="yes"/>
+<wire x1="477.52" y1="0" x2="477.52" y2="-2.54" width="0.1524" layer="91"/>
+<label x="477.52" y="-2.54" size="1.27" layer="95" rot="MR270" xref="yes"/>
 </segment>
 <segment>
 <pinref part="J1" gate="G$1" pin="3"/>
-<wire x1="454.66" y1="0" x2="454.66" y2="-2.54" width="0.1524" layer="91"/>
-<label x="454.66" y="-2.54" size="1.27" layer="95" rot="R270" xref="yes"/>
+<wire x1="459.74" y1="0" x2="459.74" y2="-2.54" width="0.1524" layer="91"/>
+<label x="459.74" y="-2.54" size="1.27" layer="95" rot="R270" xref="yes"/>
 </segment>
 </net>
 <net name="DAC_MCLK" class="0">
 <segment>
 <pinref part="IC15" gate="G$1" pin="MCLK"/>
-<wire x1="406.4" y1="43.18" x2="403.86" y2="43.18" width="0.1524" layer="91"/>
-<label x="403.86" y="43.18" size="1.27" layer="95" rot="R180" xref="yes"/>
+<wire x1="411.48" y1="43.18" x2="408.94" y2="43.18" width="0.1524" layer="91"/>
+<label x="408.94" y="43.18" size="1.27" layer="95" rot="R180" xref="yes"/>
 </segment>
 <segment>
 <pinref part="R38" gate="G$1" pin="2"/>
@@ -9836,8 +9914,8 @@ to GND here</text>
 <net name="N$22" class="0">
 <segment>
 <pinref part="IC15" gate="G$1" pin="HLOAD"/>
-<wire x1="485.14" y1="48.26" x2="497.84" y2="48.26" width="0.1524" layer="91"/>
-<wire x1="497.84" y1="48.26" x2="497.84" y2="45.72" width="0.1524" layer="91"/>
+<wire x1="490.22" y1="48.26" x2="502.92" y2="48.26" width="0.1524" layer="91"/>
+<wire x1="502.92" y1="48.26" x2="502.92" y2="45.72" width="0.1524" layer="91"/>
 <pinref part="J3" gate="G$1" pin="2"/>
 </segment>
 </net>
@@ -9845,83 +9923,96 @@ to GND here</text>
 <segment>
 <pinref part="IC15" gate="G$1" pin="EXTR"/>
 <pinref part="R43" gate="G$1" pin="2"/>
-<wire x1="406.4" y1="50.8" x2="403.86" y2="50.8" width="0.1524" layer="91"/>
+<wire x1="411.48" y1="50.8" x2="408.94" y2="50.8" width="0.1524" layer="91"/>
 </segment>
 </net>
 <net name="DAC_VREFPL" class="0">
 <segment>
 <pinref part="IC15" gate="G$1" pin="VREFHL@3"/>
-<wire x1="406.4" y1="53.34" x2="403.86" y2="53.34" width="0.1524" layer="91"/>
-<wire x1="403.86" y1="53.34" x2="403.86" y2="55.88" width="0.1524" layer="91"/>
+<wire x1="411.48" y1="53.34" x2="408.94" y2="53.34" width="0.1524" layer="91"/>
+<wire x1="408.94" y1="53.34" x2="408.94" y2="55.88" width="0.1524" layer="91"/>
 <pinref part="IC15" gate="G$1" pin="VREFHL@1"/>
-<wire x1="403.86" y1="55.88" x2="403.86" y2="58.42" width="0.1524" layer="91"/>
-<wire x1="403.86" y1="58.42" x2="406.4" y2="58.42" width="0.1524" layer="91"/>
+<wire x1="408.94" y1="55.88" x2="408.94" y2="58.42" width="0.1524" layer="91"/>
+<wire x1="408.94" y1="58.42" x2="411.48" y2="58.42" width="0.1524" layer="91"/>
 <pinref part="IC15" gate="G$1" pin="VREFHL@2"/>
-<wire x1="406.4" y1="55.88" x2="403.86" y2="55.88" width="0.1524" layer="91"/>
-<junction x="403.86" y="55.88"/>
-<wire x1="403.86" y1="55.88" x2="398.78" y2="55.88" width="0.1524" layer="91"/>
+<wire x1="411.48" y1="55.88" x2="408.94" y2="55.88" width="0.1524" layer="91"/>
+<junction x="408.94" y="55.88"/>
+<wire x1="408.94" y1="55.88" x2="403.86" y2="55.88" width="0.1524" layer="91"/>
 <pinref part="C63" gate="G$1" pin="2"/>
-<wire x1="398.78" y1="55.88" x2="391.16" y2="55.88" width="0.1524" layer="91"/>
-<wire x1="391.16" y1="55.88" x2="383.54" y2="55.88" width="0.1524" layer="91"/>
-<wire x1="383.54" y1="55.88" x2="381" y2="55.88" width="0.1524" layer="91"/>
-<wire x1="391.16" y1="57.15" x2="391.16" y2="55.88" width="0.1524" layer="91"/>
-<junction x="391.16" y="55.88"/>
+<wire x1="403.86" y1="55.88" x2="396.24" y2="55.88" width="0.1524" layer="91"/>
+<wire x1="396.24" y1="55.88" x2="388.62" y2="55.88" width="0.1524" layer="91"/>
+<wire x1="388.62" y1="55.88" x2="381" y2="55.88" width="0.1524" layer="91"/>
+<wire x1="381" y1="55.88" x2="378.46" y2="55.88" width="0.1524" layer="91"/>
+<wire x1="396.24" y1="57.15" x2="396.24" y2="55.88" width="0.1524" layer="91"/>
+<junction x="396.24" y="55.88"/>
 <pinref part="C70" gate="G$1" pin="2"/>
-<wire x1="398.78" y1="55.88" x2="398.78" y2="57.15" width="0.1524" layer="91"/>
-<junction x="398.78" y="55.88"/>
-<label x="381" y="55.88" size="1.27" layer="95" rot="R180" xref="yes"/>
+<wire x1="403.86" y1="55.88" x2="403.86" y2="57.15" width="0.1524" layer="91"/>
+<junction x="403.86" y="55.88"/>
+<label x="378.46" y="55.88" size="1.27" layer="95" rot="R180" xref="yes"/>
 <pinref part="C58" gate="G$1" pin="1"/>
-<wire x1="383.54" y1="57.15" x2="383.54" y2="55.88" width="0.1524" layer="91"/>
-<junction x="383.54" y="55.88"/>
+<wire x1="381" y1="57.15" x2="381" y2="55.88" width="0.1524" layer="91"/>
+<junction x="381" y="55.88"/>
+<pinref part="C143" gate="G$1" pin="2"/>
+<wire x1="388.62" y1="57.15" x2="388.62" y2="55.88" width="0.1524" layer="91"/>
+<junction x="388.62" y="55.88"/>
 </segment>
 <segment>
-<pinref part="IC13" gate="G$1" pin="VOUT2"/>
-<wire x1="401.32" y1="251.46" x2="398.78" y2="251.46" width="0.1524" layer="91"/>
 <label x="381" y="251.46" size="1.27" layer="95" rot="R180" xref="yes"/>
 <pinref part="R41" gate="G$1" pin="2"/>
-<wire x1="398.78" y1="251.46" x2="388.62" y2="251.46" width="0.1524" layer="91"/>
-<wire x1="388.62" y1="251.46" x2="383.54" y2="251.46" width="0.1524" layer="91"/>
 <wire x1="383.54" y1="251.46" x2="381" y2="251.46" width="0.1524" layer="91"/>
 <wire x1="381" y1="256.54" x2="383.54" y2="256.54" width="0.1524" layer="91"/>
 <wire x1="383.54" y1="256.54" x2="383.54" y2="251.46" width="0.1524" layer="91"/>
-<junction x="383.54" y="251.46"/>
+</segment>
+<segment>
+<pinref part="IC20" gate="G$1" pin="OUT"/>
+<wire x1="393.7" y1="193.04" x2="396.24" y2="193.04" width="0.1524" layer="91"/>
+<wire x1="396.24" y1="193.04" x2="398.78" y2="193.04" width="0.1524" layer="91"/>
+<wire x1="398.78" y1="193.04" x2="403.86" y2="193.04" width="0.1524" layer="91"/>
+<junction x="398.78" y="193.04"/>
 <pinref part="C60" gate="G$1" pin="2"/>
-<wire x1="388.62" y1="254" x2="388.62" y2="251.46" width="0.1524" layer="91"/>
-<junction x="388.62" y="251.46"/>
-<pinref part="C67" gate="G$1" pin="2"/>
-<wire x1="398.78" y1="254" x2="398.78" y2="251.46" width="0.1524" layer="91"/>
-<junction x="398.78" y="251.46"/>
+<wire x1="398.78" y1="190.5" x2="398.78" y2="193.04" width="0.1524" layer="91"/>
+<label x="403.86" y="193.04" size="1.27" layer="95" xref="yes"/>
+<pinref part="IC20" gate="G$1" pin="-IN"/>
+<wire x1="378.46" y1="190.5" x2="375.92" y2="190.5" width="0.1524" layer="91"/>
+<wire x1="375.92" y1="190.5" x2="375.92" y2="185.42" width="0.1524" layer="91"/>
+<wire x1="375.92" y1="185.42" x2="396.24" y2="185.42" width="0.1524" layer="91"/>
+<wire x1="396.24" y1="185.42" x2="396.24" y2="193.04" width="0.1524" layer="91"/>
+<junction x="396.24" y="193.04"/>
 </segment>
 </net>
 <net name="DAC_VREFNL" class="0">
 <segment>
 <pinref part="IC15" gate="G$1" pin="VREFLL@1"/>
-<wire x1="406.4" y1="60.96" x2="403.86" y2="60.96" width="0.1524" layer="91"/>
-<wire x1="403.86" y1="60.96" x2="403.86" y2="63.5" width="0.1524" layer="91"/>
+<wire x1="411.48" y1="60.96" x2="408.94" y2="60.96" width="0.1524" layer="91"/>
+<wire x1="408.94" y1="60.96" x2="408.94" y2="63.5" width="0.1524" layer="91"/>
 <pinref part="IC15" gate="G$1" pin="VREFLL@3"/>
-<wire x1="403.86" y1="63.5" x2="403.86" y2="66.04" width="0.1524" layer="91"/>
-<wire x1="403.86" y1="66.04" x2="406.4" y2="66.04" width="0.1524" layer="91"/>
+<wire x1="408.94" y1="63.5" x2="408.94" y2="66.04" width="0.1524" layer="91"/>
+<wire x1="408.94" y1="66.04" x2="411.48" y2="66.04" width="0.1524" layer="91"/>
 <pinref part="IC15" gate="G$1" pin="VREFLL@2"/>
-<wire x1="406.4" y1="63.5" x2="403.86" y2="63.5" width="0.1524" layer="91"/>
-<junction x="403.86" y="63.5"/>
-<wire x1="403.86" y1="63.5" x2="398.78" y2="63.5" width="0.1524" layer="91"/>
+<wire x1="411.48" y1="63.5" x2="408.94" y2="63.5" width="0.1524" layer="91"/>
+<junction x="408.94" y="63.5"/>
+<wire x1="408.94" y1="63.5" x2="403.86" y2="63.5" width="0.1524" layer="91"/>
 <pinref part="C63" gate="G$1" pin="1"/>
-<wire x1="398.78" y1="63.5" x2="391.16" y2="63.5" width="0.1524" layer="91"/>
-<wire x1="391.16" y1="63.5" x2="383.54" y2="63.5" width="0.1524" layer="91"/>
-<wire x1="383.54" y1="63.5" x2="381" y2="63.5" width="0.1524" layer="91"/>
-<wire x1="391.16" y1="62.23" x2="391.16" y2="63.5" width="0.1524" layer="91"/>
-<junction x="391.16" y="63.5"/>
+<wire x1="403.86" y1="63.5" x2="396.24" y2="63.5" width="0.1524" layer="91"/>
+<wire x1="396.24" y1="63.5" x2="388.62" y2="63.5" width="0.1524" layer="91"/>
+<wire x1="388.62" y1="63.5" x2="381" y2="63.5" width="0.1524" layer="91"/>
+<wire x1="381" y1="63.5" x2="378.46" y2="63.5" width="0.1524" layer="91"/>
+<wire x1="396.24" y1="62.23" x2="396.24" y2="63.5" width="0.1524" layer="91"/>
+<junction x="396.24" y="63.5"/>
 <pinref part="C70" gate="G$1" pin="1"/>
-<wire x1="398.78" y1="62.23" x2="398.78" y2="63.5" width="0.1524" layer="91"/>
-<junction x="398.78" y="63.5"/>
-<label x="381" y="63.5" size="1.27" layer="95" rot="R180" xref="yes"/>
+<wire x1="403.86" y1="62.23" x2="403.86" y2="63.5" width="0.1524" layer="91"/>
+<junction x="403.86" y="63.5"/>
+<label x="378.46" y="63.5" size="1.27" layer="95" rot="R180" xref="yes"/>
 <pinref part="C69" gate="G$1" pin="2"/>
-<wire x1="398.78" y1="64.77" x2="398.78" y2="63.5" width="0.1524" layer="91"/>
+<wire x1="403.86" y1="64.77" x2="403.86" y2="63.5" width="0.1524" layer="91"/>
 <pinref part="C62" gate="G$1" pin="2"/>
-<wire x1="391.16" y1="64.77" x2="391.16" y2="63.5" width="0.1524" layer="91"/>
+<wire x1="396.24" y1="64.77" x2="396.24" y2="63.5" width="0.1524" layer="91"/>
 <pinref part="C58" gate="G$1" pin="2"/>
-<wire x1="383.54" y1="62.23" x2="383.54" y2="63.5" width="0.1524" layer="91"/>
-<junction x="383.54" y="63.5"/>
+<wire x1="381" y1="62.23" x2="381" y2="63.5" width="0.1524" layer="91"/>
+<junction x="381" y="63.5"/>
+<pinref part="C143" gate="G$1" pin="1"/>
+<wire x1="388.62" y1="62.23" x2="388.62" y2="63.5" width="0.1524" layer="91"/>
+<junction x="388.62" y="63.5"/>
 </segment>
 <segment>
 <pinref part="R41" gate="G$1" pin="1"/>
@@ -9932,96 +10023,100 @@ to GND here</text>
 <net name="DAC_VCML" class="0">
 <segment>
 <pinref part="IC15" gate="G$1" pin="VCML"/>
-<wire x1="406.4" y1="68.58" x2="401.32" y2="68.58" width="0.1524" layer="91"/>
-<wire x1="401.32" y1="68.58" x2="401.32" y2="71.12" width="0.1524" layer="91"/>
-<wire x1="401.32" y1="71.12" x2="398.78" y2="71.12" width="0.1524" layer="91"/>
+<wire x1="411.48" y1="68.58" x2="406.4" y2="68.58" width="0.1524" layer="91"/>
+<wire x1="406.4" y1="68.58" x2="406.4" y2="71.12" width="0.1524" layer="91"/>
+<wire x1="406.4" y1="71.12" x2="403.86" y2="71.12" width="0.1524" layer="91"/>
 <pinref part="C62" gate="G$1" pin="1"/>
-<wire x1="398.78" y1="71.12" x2="391.16" y2="71.12" width="0.1524" layer="91"/>
-<wire x1="391.16" y1="71.12" x2="391.16" y2="69.85" width="0.1524" layer="91"/>
+<wire x1="403.86" y1="71.12" x2="396.24" y2="71.12" width="0.1524" layer="91"/>
+<wire x1="396.24" y1="71.12" x2="396.24" y2="69.85" width="0.1524" layer="91"/>
 <pinref part="C69" gate="G$1" pin="1"/>
-<wire x1="398.78" y1="69.85" x2="398.78" y2="71.12" width="0.1524" layer="91"/>
-<junction x="398.78" y="71.12"/>
-<label x="391.16" y="71.12" size="1.27" layer="95"/>
+<wire x1="403.86" y1="69.85" x2="403.86" y2="71.12" width="0.1524" layer="91"/>
+<junction x="403.86" y="71.12"/>
+<label x="396.24" y="71.12" size="1.27" layer="95"/>
 </segment>
 </net>
 <net name="DAC_RP" class="4">
 <segment>
-<label x="548.64" y="114.3" size="1.27" layer="95" rot="R180" xref="yes"/>
-<wire x1="551.18" y1="114.3" x2="548.64" y2="114.3" width="0.1524" layer="91"/>
+<label x="561.34" y="114.3" size="1.27" layer="95" rot="R180" xref="yes"/>
+<wire x1="563.88" y1="114.3" x2="561.34" y2="114.3" width="0.1524" layer="91"/>
 <pinref part="FB12" gate="G$1" pin="1"/>
 </segment>
 <segment>
 <pinref part="IC15" gate="G$1" pin="AOUTLP@"/>
-<wire x1="429.26" y1="93.98" x2="429.26" y2="96.52" width="0.1524" layer="91"/>
-<wire x1="429.26" y1="96.52" x2="426.72" y2="96.52" width="0.1524" layer="91"/>
+<wire x1="434.34" y1="93.98" x2="434.34" y2="96.52" width="0.1524" layer="91"/>
+<wire x1="434.34" y1="96.52" x2="431.8" y2="96.52" width="0.1524" layer="91"/>
 <pinref part="IC15" gate="G$1" pin="AOUTLP@2"/>
-<wire x1="426.72" y1="96.52" x2="421.64" y2="96.52" width="0.1524" layer="91"/>
-<wire x1="426.72" y1="93.98" x2="426.72" y2="96.52" width="0.1524" layer="91"/>
-<junction x="426.72" y="96.52"/>
-<label x="421.64" y="96.52" size="1.27" layer="95" rot="R180" xref="yes"/>
+<wire x1="431.8" y1="96.52" x2="426.72" y2="96.52" width="0.1524" layer="91"/>
+<wire x1="431.8" y1="93.98" x2="431.8" y2="96.52" width="0.1524" layer="91"/>
+<junction x="431.8" y="96.52"/>
+<label x="426.72" y="96.52" size="1.27" layer="95" rot="R180" xref="yes"/>
 </segment>
 </net>
 <net name="DAC_RN" class="4">
 <segment>
-<label x="548.64" y="119.38" size="1.27" layer="95" rot="R180" xref="yes"/>
-<wire x1="551.18" y1="119.38" x2="548.64" y2="119.38" width="0.1524" layer="91"/>
+<label x="561.34" y="119.38" size="1.27" layer="95" rot="R180" xref="yes"/>
+<wire x1="563.88" y1="119.38" x2="561.34" y2="119.38" width="0.1524" layer="91"/>
 <pinref part="FB11" gate="G$1" pin="1"/>
 </segment>
 <segment>
 <pinref part="IC15" gate="G$1" pin="AOUTLN@2"/>
-<wire x1="406.4" y1="71.12" x2="403.86" y2="71.12" width="0.1524" layer="91"/>
-<wire x1="403.86" y1="71.12" x2="403.86" y2="73.66" width="0.1524" layer="91"/>
+<wire x1="411.48" y1="71.12" x2="408.94" y2="71.12" width="0.1524" layer="91"/>
+<wire x1="408.94" y1="71.12" x2="408.94" y2="73.66" width="0.1524" layer="91"/>
 <pinref part="IC15" gate="G$1" pin="AOUTLN@1"/>
-<wire x1="403.86" y1="73.66" x2="403.86" y2="78.74" width="0.1524" layer="91"/>
-<wire x1="406.4" y1="73.66" x2="403.86" y2="73.66" width="0.1524" layer="91"/>
-<junction x="403.86" y="73.66"/>
-<label x="403.86" y="78.74" size="1.27" layer="95" rot="R90" xref="yes"/>
+<wire x1="408.94" y1="73.66" x2="408.94" y2="78.74" width="0.1524" layer="91"/>
+<wire x1="411.48" y1="73.66" x2="408.94" y2="73.66" width="0.1524" layer="91"/>
+<junction x="408.94" y="73.66"/>
+<label x="408.94" y="78.74" size="1.27" layer="95" rot="R90" xref="yes"/>
 </segment>
 </net>
 <net name="DAC_VCMR" class="0">
 <segment>
-<wire x1="485.14" y1="68.58" x2="490.22" y2="68.58" width="0.1524" layer="91"/>
-<wire x1="490.22" y1="68.58" x2="490.22" y2="71.12" width="0.1524" layer="91"/>
-<wire x1="490.22" y1="71.12" x2="492.76" y2="71.12" width="0.1524" layer="91"/>
+<wire x1="490.22" y1="68.58" x2="495.3" y2="68.58" width="0.1524" layer="91"/>
+<wire x1="495.3" y1="68.58" x2="495.3" y2="71.12" width="0.1524" layer="91"/>
+<wire x1="495.3" y1="71.12" x2="497.84" y2="71.12" width="0.1524" layer="91"/>
 <pinref part="C93" gate="G$1" pin="1"/>
-<wire x1="492.76" y1="71.12" x2="500.38" y2="71.12" width="0.1524" layer="91"/>
-<wire x1="500.38" y1="71.12" x2="500.38" y2="69.85" width="0.1524" layer="91"/>
+<wire x1="497.84" y1="71.12" x2="505.46" y2="71.12" width="0.1524" layer="91"/>
+<wire x1="505.46" y1="71.12" x2="505.46" y2="69.85" width="0.1524" layer="91"/>
 <pinref part="C91" gate="G$1" pin="1"/>
-<wire x1="492.76" y1="69.85" x2="492.76" y2="71.12" width="0.1524" layer="91"/>
-<junction x="492.76" y="71.12"/>
-<label x="500.38" y="71.12" size="1.27" layer="95" rot="MR0"/>
+<wire x1="497.84" y1="69.85" x2="497.84" y2="71.12" width="0.1524" layer="91"/>
+<junction x="497.84" y="71.12"/>
+<label x="505.46" y="71.12" size="1.27" layer="95" rot="MR0"/>
 <pinref part="IC15" gate="G$1" pin="VCMR"/>
 </segment>
 </net>
 <net name="DAC_VREFNR" class="0">
 <segment>
-<wire x1="485.14" y1="60.96" x2="487.68" y2="60.96" width="0.1524" layer="91"/>
-<wire x1="487.68" y1="60.96" x2="487.68" y2="63.5" width="0.1524" layer="91"/>
-<wire x1="487.68" y1="63.5" x2="487.68" y2="66.04" width="0.1524" layer="91"/>
-<wire x1="487.68" y1="66.04" x2="485.14" y2="66.04" width="0.1524" layer="91"/>
-<wire x1="485.14" y1="63.5" x2="487.68" y2="63.5" width="0.1524" layer="91"/>
-<junction x="487.68" y="63.5"/>
-<wire x1="487.68" y1="63.5" x2="492.76" y2="63.5" width="0.1524" layer="91"/>
-<pinref part="C94" gate="G$1" pin="1"/>
-<wire x1="492.76" y1="63.5" x2="500.38" y2="63.5" width="0.1524" layer="91"/>
-<wire x1="500.38" y1="63.5" x2="508" y2="63.5" width="0.1524" layer="91"/>
-<wire x1="508" y1="63.5" x2="510.54" y2="63.5" width="0.1524" layer="91"/>
-<wire x1="500.38" y1="62.23" x2="500.38" y2="63.5" width="0.1524" layer="91"/>
-<junction x="500.38" y="63.5"/>
-<pinref part="C92" gate="G$1" pin="1"/>
-<wire x1="492.76" y1="62.23" x2="492.76" y2="63.5" width="0.1524" layer="91"/>
+<wire x1="490.22" y1="60.96" x2="492.76" y2="60.96" width="0.1524" layer="91"/>
+<wire x1="492.76" y1="60.96" x2="492.76" y2="63.5" width="0.1524" layer="91"/>
+<wire x1="492.76" y1="63.5" x2="492.76" y2="66.04" width="0.1524" layer="91"/>
+<wire x1="492.76" y1="66.04" x2="490.22" y2="66.04" width="0.1524" layer="91"/>
+<wire x1="490.22" y1="63.5" x2="492.76" y2="63.5" width="0.1524" layer="91"/>
 <junction x="492.76" y="63.5"/>
-<label x="510.54" y="63.5" size="1.27" layer="95" rot="MR180" xref="yes"/>
+<wire x1="492.76" y1="63.5" x2="497.84" y2="63.5" width="0.1524" layer="91"/>
+<pinref part="C94" gate="G$1" pin="1"/>
+<wire x1="497.84" y1="63.5" x2="505.46" y2="63.5" width="0.1524" layer="91"/>
+<wire x1="505.46" y1="63.5" x2="513.08" y2="63.5" width="0.1524" layer="91"/>
+<wire x1="513.08" y1="63.5" x2="520.7" y2="63.5" width="0.1524" layer="91"/>
+<wire x1="520.7" y1="63.5" x2="523.24" y2="63.5" width="0.1524" layer="91"/>
+<wire x1="505.46" y1="62.23" x2="505.46" y2="63.5" width="0.1524" layer="91"/>
+<junction x="505.46" y="63.5"/>
+<pinref part="C92" gate="G$1" pin="1"/>
+<wire x1="497.84" y1="62.23" x2="497.84" y2="63.5" width="0.1524" layer="91"/>
+<junction x="497.84" y="63.5"/>
+<label x="523.24" y="63.5" size="1.27" layer="95" rot="MR180" xref="yes"/>
 <pinref part="C91" gate="G$1" pin="2"/>
-<wire x1="492.76" y1="64.77" x2="492.76" y2="63.5" width="0.1524" layer="91"/>
+<wire x1="497.84" y1="64.77" x2="497.84" y2="63.5" width="0.1524" layer="91"/>
 <pinref part="C93" gate="G$1" pin="2"/>
-<wire x1="500.38" y1="64.77" x2="500.38" y2="63.5" width="0.1524" layer="91"/>
+<wire x1="505.46" y1="64.77" x2="505.46" y2="63.5" width="0.1524" layer="91"/>
 <pinref part="IC15" gate="G$1" pin="VREFLR@3"/>
 <pinref part="IC15" gate="G$1" pin="VREFLR@2"/>
 <pinref part="IC15" gate="G$1" pin="VREFLR@1"/>
 <pinref part="C95" gate="G$1" pin="2"/>
-<wire x1="508" y1="62.23" x2="508" y2="63.5" width="0.1524" layer="91"/>
-<junction x="508" y="63.5"/>
+<wire x1="520.7" y1="62.23" x2="520.7" y2="63.5" width="0.1524" layer="91"/>
+<junction x="520.7" y="63.5"/>
+<pinref part="C144" gate="G$1" pin="1"/>
+<wire x1="513.08" y1="62.23" x2="513.08" y2="63.5" width="0.1524" layer="91"/>
+<junction x="513.08" y="63.5"/>
 </segment>
 <segment>
 <pinref part="R42" gate="G$1" pin="1"/>
@@ -10031,116 +10126,125 @@ to GND here</text>
 </net>
 <net name="DAC_VREFPR" class="0">
 <segment>
-<wire x1="485.14" y1="53.34" x2="487.68" y2="53.34" width="0.1524" layer="91"/>
-<wire x1="487.68" y1="53.34" x2="487.68" y2="55.88" width="0.1524" layer="91"/>
-<wire x1="487.68" y1="55.88" x2="487.68" y2="58.42" width="0.1524" layer="91"/>
-<wire x1="487.68" y1="58.42" x2="485.14" y2="58.42" width="0.1524" layer="91"/>
-<wire x1="485.14" y1="55.88" x2="487.68" y2="55.88" width="0.1524" layer="91"/>
-<junction x="487.68" y="55.88"/>
-<wire x1="487.68" y1="55.88" x2="492.76" y2="55.88" width="0.1524" layer="91"/>
-<pinref part="C94" gate="G$1" pin="2"/>
-<wire x1="492.76" y1="55.88" x2="500.38" y2="55.88" width="0.1524" layer="91"/>
-<wire x1="500.38" y1="55.88" x2="508" y2="55.88" width="0.1524" layer="91"/>
-<wire x1="508" y1="55.88" x2="510.54" y2="55.88" width="0.1524" layer="91"/>
-<wire x1="500.38" y1="57.15" x2="500.38" y2="55.88" width="0.1524" layer="91"/>
-<junction x="500.38" y="55.88"/>
-<pinref part="C92" gate="G$1" pin="2"/>
-<wire x1="492.76" y1="55.88" x2="492.76" y2="57.15" width="0.1524" layer="91"/>
+<wire x1="490.22" y1="53.34" x2="492.76" y2="53.34" width="0.1524" layer="91"/>
+<wire x1="492.76" y1="53.34" x2="492.76" y2="55.88" width="0.1524" layer="91"/>
+<wire x1="492.76" y1="55.88" x2="492.76" y2="58.42" width="0.1524" layer="91"/>
+<wire x1="492.76" y1="58.42" x2="490.22" y2="58.42" width="0.1524" layer="91"/>
+<wire x1="490.22" y1="55.88" x2="492.76" y2="55.88" width="0.1524" layer="91"/>
 <junction x="492.76" y="55.88"/>
-<label x="510.54" y="55.88" size="1.27" layer="95" rot="MR180" xref="yes"/>
+<wire x1="492.76" y1="55.88" x2="497.84" y2="55.88" width="0.1524" layer="91"/>
+<pinref part="C94" gate="G$1" pin="2"/>
+<wire x1="497.84" y1="55.88" x2="505.46" y2="55.88" width="0.1524" layer="91"/>
+<wire x1="505.46" y1="55.88" x2="513.08" y2="55.88" width="0.1524" layer="91"/>
+<wire x1="513.08" y1="55.88" x2="520.7" y2="55.88" width="0.1524" layer="91"/>
+<wire x1="520.7" y1="55.88" x2="523.24" y2="55.88" width="0.1524" layer="91"/>
+<wire x1="505.46" y1="57.15" x2="505.46" y2="55.88" width="0.1524" layer="91"/>
+<junction x="505.46" y="55.88"/>
+<pinref part="C92" gate="G$1" pin="2"/>
+<wire x1="497.84" y1="55.88" x2="497.84" y2="57.15" width="0.1524" layer="91"/>
+<junction x="497.84" y="55.88"/>
+<label x="523.24" y="55.88" size="1.27" layer="95" rot="MR180" xref="yes"/>
 <pinref part="IC15" gate="G$1" pin="VREFHR@3"/>
 <pinref part="IC15" gate="G$1" pin="VREFHR@2"/>
 <pinref part="IC15" gate="G$1" pin="VREFHR@1"/>
 <pinref part="C95" gate="G$1" pin="1"/>
-<wire x1="508" y1="57.15" x2="508" y2="55.88" width="0.1524" layer="91"/>
-<junction x="508" y="55.88"/>
+<wire x1="520.7" y1="57.15" x2="520.7" y2="55.88" width="0.1524" layer="91"/>
+<junction x="520.7" y="55.88"/>
+<pinref part="C144" gate="G$1" pin="2"/>
+<wire x1="513.08" y1="57.15" x2="513.08" y2="55.88" width="0.1524" layer="91"/>
+<junction x="513.08" y="55.88"/>
 </segment>
 <segment>
-<pinref part="IC14" gate="G$1" pin="VOUT2"/>
-<wire x1="401.32" y1="220.98" x2="398.78" y2="220.98" width="0.1524" layer="91"/>
 <label x="381" y="220.98" size="1.27" layer="95" rot="R180" xref="yes"/>
 <pinref part="R42" gate="G$1" pin="2"/>
-<wire x1="398.78" y1="220.98" x2="388.62" y2="220.98" width="0.1524" layer="91"/>
-<wire x1="388.62" y1="220.98" x2="383.54" y2="220.98" width="0.1524" layer="91"/>
 <wire x1="383.54" y1="220.98" x2="381" y2="220.98" width="0.1524" layer="91"/>
 <wire x1="383.54" y1="220.98" x2="383.54" y2="226.06" width="0.1524" layer="91"/>
 <wire x1="383.54" y1="226.06" x2="381" y2="226.06" width="0.1524" layer="91"/>
-<junction x="383.54" y="220.98"/>
+</segment>
+<segment>
+<pinref part="IC21" gate="G$1" pin="OUT"/>
+<wire x1="393.7" y1="175.26" x2="396.24" y2="175.26" width="0.1524" layer="91"/>
+<wire x1="396.24" y1="175.26" x2="398.78" y2="175.26" width="0.1524" layer="91"/>
+<wire x1="398.78" y1="175.26" x2="403.86" y2="175.26" width="0.1524" layer="91"/>
+<junction x="398.78" y="175.26"/>
 <pinref part="C61" gate="G$1" pin="2"/>
-<wire x1="388.62" y1="223.52" x2="388.62" y2="220.98" width="0.1524" layer="91"/>
-<junction x="388.62" y="220.98"/>
-<pinref part="C68" gate="G$1" pin="2"/>
-<wire x1="398.78" y1="223.52" x2="398.78" y2="220.98" width="0.1524" layer="91"/>
-<junction x="398.78" y="220.98"/>
+<wire x1="398.78" y1="172.72" x2="398.78" y2="175.26" width="0.1524" layer="91"/>
+<label x="403.86" y="175.26" size="1.27" layer="95" xref="yes"/>
+<wire x1="396.24" y1="175.26" x2="396.24" y2="167.64" width="0.1524" layer="91"/>
+<wire x1="396.24" y1="167.64" x2="375.92" y2="167.64" width="0.1524" layer="91"/>
+<junction x="396.24" y="175.26"/>
+<pinref part="IC21" gate="G$1" pin="-IN"/>
+<wire x1="375.92" y1="167.64" x2="375.92" y2="172.72" width="0.1524" layer="91"/>
+<wire x1="375.92" y1="172.72" x2="378.46" y2="172.72" width="0.1524" layer="91"/>
 </segment>
 </net>
 <net name="DAC_LN" class="4">
 <segment>
 <pinref part="IC15" gate="G$1" pin="AOUTRN@2"/>
-<wire x1="485.14" y1="71.12" x2="487.68" y2="71.12" width="0.1524" layer="91"/>
-<wire x1="487.68" y1="71.12" x2="487.68" y2="73.66" width="0.1524" layer="91"/>
+<wire x1="490.22" y1="71.12" x2="492.76" y2="71.12" width="0.1524" layer="91"/>
+<wire x1="492.76" y1="71.12" x2="492.76" y2="73.66" width="0.1524" layer="91"/>
 <pinref part="IC15" gate="G$1" pin="AOUTRN@1"/>
-<wire x1="487.68" y1="73.66" x2="487.68" y2="78.74" width="0.1524" layer="91"/>
-<wire x1="485.14" y1="73.66" x2="487.68" y2="73.66" width="0.1524" layer="91"/>
-<junction x="487.68" y="73.66"/>
-<label x="487.68" y="78.74" size="1.27" layer="95" rot="R90" xref="yes"/>
+<wire x1="492.76" y1="73.66" x2="492.76" y2="78.74" width="0.1524" layer="91"/>
+<wire x1="490.22" y1="73.66" x2="492.76" y2="73.66" width="0.1524" layer="91"/>
+<junction x="492.76" y="73.66"/>
+<label x="492.76" y="78.74" size="1.27" layer="95" rot="R90" xref="yes"/>
 </segment>
 <segment>
-<label x="548.64" y="55.88" size="1.27" layer="95" rot="R180" xref="yes"/>
-<wire x1="551.18" y1="55.88" x2="548.64" y2="55.88" width="0.1524" layer="91"/>
+<label x="561.34" y="55.88" size="1.27" layer="95" rot="R180" xref="yes"/>
+<wire x1="563.88" y1="55.88" x2="561.34" y2="55.88" width="0.1524" layer="91"/>
 <pinref part="FB13" gate="G$1" pin="1"/>
 </segment>
 </net>
 <net name="DAC_LP" class="4">
 <segment>
 <pinref part="IC15" gate="G$1" pin="AOUTRP@1"/>
-<wire x1="462.28" y1="93.98" x2="462.28" y2="96.52" width="0.1524" layer="91"/>
-<wire x1="462.28" y1="96.52" x2="464.82" y2="96.52" width="0.1524" layer="91"/>
+<wire x1="467.36" y1="93.98" x2="467.36" y2="96.52" width="0.1524" layer="91"/>
+<wire x1="467.36" y1="96.52" x2="469.9" y2="96.52" width="0.1524" layer="91"/>
 <pinref part="IC15" gate="G$1" pin="AOUTRP@2"/>
-<wire x1="464.82" y1="96.52" x2="469.9" y2="96.52" width="0.1524" layer="91"/>
-<wire x1="464.82" y1="93.98" x2="464.82" y2="96.52" width="0.1524" layer="91"/>
-<junction x="464.82" y="96.52"/>
-<label x="469.9" y="96.52" size="1.27" layer="95" xref="yes"/>
+<wire x1="469.9" y1="96.52" x2="474.98" y2="96.52" width="0.1524" layer="91"/>
+<wire x1="469.9" y1="93.98" x2="469.9" y2="96.52" width="0.1524" layer="91"/>
+<junction x="469.9" y="96.52"/>
+<label x="474.98" y="96.52" size="1.27" layer="95" xref="yes"/>
 </segment>
 <segment>
-<label x="548.64" y="50.8" size="1.27" layer="95" rot="R180" xref="yes"/>
-<wire x1="551.18" y1="50.8" x2="548.64" y2="50.8" width="0.1524" layer="91"/>
+<label x="561.34" y="50.8" size="1.27" layer="95" rot="R180" xref="yes"/>
+<wire x1="563.88" y1="50.8" x2="561.34" y2="50.8" width="0.1524" layer="91"/>
 <pinref part="FB14" gate="G$1" pin="1"/>
 </segment>
 </net>
 <net name="DAC_VDDL" class="0">
 <segment>
 <pinref part="IC15" gate="G$1" pin="VDDL@1"/>
-<wire x1="436.88" y1="93.98" x2="436.88" y2="96.52" width="0.1524" layer="91"/>
-<wire x1="436.88" y1="96.52" x2="434.34" y2="96.52" width="0.1524" layer="91"/>
+<wire x1="441.96" y1="93.98" x2="441.96" y2="96.52" width="0.1524" layer="91"/>
+<wire x1="441.96" y1="96.52" x2="439.42" y2="96.52" width="0.1524" layer="91"/>
 <pinref part="IC15" gate="G$1" pin="VDDL@3"/>
-<wire x1="434.34" y1="96.52" x2="431.8" y2="96.52" width="0.1524" layer="91"/>
-<wire x1="431.8" y1="96.52" x2="431.8" y2="93.98" width="0.1524" layer="91"/>
+<wire x1="439.42" y1="96.52" x2="436.88" y2="96.52" width="0.1524" layer="91"/>
+<wire x1="436.88" y1="96.52" x2="436.88" y2="93.98" width="0.1524" layer="91"/>
 <pinref part="IC15" gate="G$1" pin="VDDL@2"/>
-<wire x1="434.34" y1="93.98" x2="434.34" y2="96.52" width="0.1524" layer="91"/>
-<junction x="434.34" y="96.52"/>
-<wire x1="434.34" y1="96.52" x2="434.34" y2="99.06" width="0.1524" layer="91"/>
+<wire x1="439.42" y1="93.98" x2="439.42" y2="96.52" width="0.1524" layer="91"/>
+<junction x="439.42" y="96.52"/>
+<wire x1="439.42" y1="96.52" x2="439.42" y2="99.06" width="0.1524" layer="91"/>
 <pinref part="C76" gate="G$1" pin="1"/>
-<wire x1="434.34" y1="99.06" x2="434.34" y2="106.68" width="0.1524" layer="91"/>
-<wire x1="434.34" y1="106.68" x2="434.34" y2="114.3" width="0.1524" layer="91"/>
-<wire x1="434.34" y1="114.3" x2="434.34" y2="121.92" width="0.1524" layer="91"/>
-<wire x1="434.34" y1="121.92" x2="434.34" y2="129.54" width="0.1524" layer="91"/>
-<wire x1="434.34" y1="129.54" x2="434.34" y2="132.08" width="0.1524" layer="91"/>
-<wire x1="435.61" y1="106.68" x2="434.34" y2="106.68" width="0.1524" layer="91"/>
-<junction x="434.34" y="106.68"/>
+<wire x1="439.42" y1="99.06" x2="439.42" y2="106.68" width="0.1524" layer="91"/>
+<wire x1="439.42" y1="106.68" x2="439.42" y2="114.3" width="0.1524" layer="91"/>
+<wire x1="439.42" y1="114.3" x2="439.42" y2="121.92" width="0.1524" layer="91"/>
+<wire x1="439.42" y1="121.92" x2="439.42" y2="129.54" width="0.1524" layer="91"/>
+<wire x1="439.42" y1="129.54" x2="439.42" y2="132.08" width="0.1524" layer="91"/>
+<wire x1="440.69" y1="106.68" x2="439.42" y2="106.68" width="0.1524" layer="91"/>
+<junction x="439.42" y="106.68"/>
 <pinref part="C77" gate="G$1" pin="1"/>
-<wire x1="435.61" y1="99.06" x2="434.34" y2="99.06" width="0.1524" layer="91"/>
-<junction x="434.34" y="99.06"/>
+<wire x1="440.69" y1="99.06" x2="439.42" y2="99.06" width="0.1524" layer="91"/>
+<junction x="439.42" y="99.06"/>
 <pinref part="C73" gate="G$1" pin="1"/>
-<wire x1="435.61" y1="129.54" x2="434.34" y2="129.54" width="0.1524" layer="91"/>
-<junction x="434.34" y="129.54"/>
-<label x="434.34" y="132.08" size="1.27" layer="95" rot="R90" xref="yes"/>
+<wire x1="440.69" y1="129.54" x2="439.42" y2="129.54" width="0.1524" layer="91"/>
+<junction x="439.42" y="129.54"/>
+<label x="439.42" y="132.08" size="1.27" layer="95" rot="R90" xref="yes"/>
 <pinref part="C75" gate="G$1" pin="1"/>
-<wire x1="435.61" y1="114.3" x2="434.34" y2="114.3" width="0.1524" layer="91"/>
-<junction x="434.34" y="114.3"/>
+<wire x1="440.69" y1="114.3" x2="439.42" y2="114.3" width="0.1524" layer="91"/>
+<junction x="439.42" y="114.3"/>
 <pinref part="C74" gate="G$1" pin="1"/>
-<wire x1="435.61" y1="121.92" x2="434.34" y2="121.92" width="0.1524" layer="91"/>
-<junction x="434.34" y="121.92"/>
+<wire x1="440.69" y1="121.92" x2="439.42" y2="121.92" width="0.1524" layer="91"/>
+<junction x="439.42" y="121.92"/>
 </segment>
 <segment>
 <pinref part="IC13" gate="G$1" pin="VOUT1"/>
@@ -10155,36 +10259,36 @@ to GND here</text>
 <net name="DAC_VDDR" class="0">
 <segment>
 <pinref part="IC15" gate="G$1" pin="VDDR@1"/>
-<wire x1="454.66" y1="93.98" x2="454.66" y2="96.52" width="0.1524" layer="91"/>
-<wire x1="454.66" y1="96.52" x2="457.2" y2="96.52" width="0.1524" layer="91"/>
+<wire x1="459.74" y1="93.98" x2="459.74" y2="96.52" width="0.1524" layer="91"/>
+<wire x1="459.74" y1="96.52" x2="462.28" y2="96.52" width="0.1524" layer="91"/>
 <pinref part="IC15" gate="G$1" pin="VDDR@3"/>
-<wire x1="457.2" y1="96.52" x2="459.74" y2="96.52" width="0.1524" layer="91"/>
-<wire x1="459.74" y1="96.52" x2="459.74" y2="93.98" width="0.1524" layer="91"/>
+<wire x1="462.28" y1="96.52" x2="464.82" y2="96.52" width="0.1524" layer="91"/>
+<wire x1="464.82" y1="96.52" x2="464.82" y2="93.98" width="0.1524" layer="91"/>
 <pinref part="IC15" gate="G$1" pin="VDDR@2"/>
-<wire x1="457.2" y1="93.98" x2="457.2" y2="96.52" width="0.1524" layer="91"/>
-<junction x="457.2" y="96.52"/>
-<wire x1="457.2" y1="96.52" x2="457.2" y2="99.06" width="0.1524" layer="91"/>
+<wire x1="462.28" y1="93.98" x2="462.28" y2="96.52" width="0.1524" layer="91"/>
+<junction x="462.28" y="96.52"/>
+<wire x1="462.28" y1="96.52" x2="462.28" y2="99.06" width="0.1524" layer="91"/>
 <pinref part="C85" gate="G$1" pin="1"/>
-<wire x1="457.2" y1="99.06" x2="457.2" y2="106.68" width="0.1524" layer="91"/>
-<wire x1="457.2" y1="106.68" x2="457.2" y2="114.3" width="0.1524" layer="91"/>
-<wire x1="457.2" y1="114.3" x2="457.2" y2="121.92" width="0.1524" layer="91"/>
-<wire x1="457.2" y1="121.92" x2="457.2" y2="129.54" width="0.1524" layer="91"/>
-<wire x1="455.93" y1="106.68" x2="457.2" y2="106.68" width="0.1524" layer="91"/>
-<junction x="457.2" y="106.68"/>
+<wire x1="462.28" y1="99.06" x2="462.28" y2="106.68" width="0.1524" layer="91"/>
+<wire x1="462.28" y1="106.68" x2="462.28" y2="114.3" width="0.1524" layer="91"/>
+<wire x1="462.28" y1="114.3" x2="462.28" y2="121.92" width="0.1524" layer="91"/>
+<wire x1="462.28" y1="121.92" x2="462.28" y2="129.54" width="0.1524" layer="91"/>
+<wire x1="461.01" y1="106.68" x2="462.28" y2="106.68" width="0.1524" layer="91"/>
+<junction x="462.28" y="106.68"/>
 <pinref part="C86" gate="G$1" pin="1"/>
-<wire x1="455.93" y1="99.06" x2="457.2" y2="99.06" width="0.1524" layer="91"/>
-<junction x="457.2" y="99.06"/>
+<wire x1="461.01" y1="99.06" x2="462.28" y2="99.06" width="0.1524" layer="91"/>
+<junction x="462.28" y="99.06"/>
 <pinref part="C82" gate="G$1" pin="1"/>
-<wire x1="457.2" y1="129.54" x2="457.2" y2="132.08" width="0.1524" layer="91"/>
-<wire x1="455.93" y1="129.54" x2="457.2" y2="129.54" width="0.1524" layer="91"/>
-<junction x="457.2" y="129.54"/>
-<label x="457.2" y="132.08" size="1.27" layer="95" rot="R90" xref="yes"/>
+<wire x1="462.28" y1="129.54" x2="462.28" y2="132.08" width="0.1524" layer="91"/>
+<wire x1="461.01" y1="129.54" x2="462.28" y2="129.54" width="0.1524" layer="91"/>
+<junction x="462.28" y="129.54"/>
+<label x="462.28" y="132.08" size="1.27" layer="95" rot="R90" xref="yes"/>
 <pinref part="C84" gate="G$1" pin="1"/>
-<wire x1="455.93" y1="114.3" x2="457.2" y2="114.3" width="0.1524" layer="91"/>
-<junction x="457.2" y="114.3"/>
+<wire x1="461.01" y1="114.3" x2="462.28" y2="114.3" width="0.1524" layer="91"/>
+<junction x="462.28" y="114.3"/>
 <pinref part="C83" gate="G$1" pin="1"/>
-<wire x1="455.93" y1="121.92" x2="457.2" y2="121.92" width="0.1524" layer="91"/>
-<junction x="457.2" y="121.92"/>
+<wire x1="461.01" y1="121.92" x2="462.28" y2="121.92" width="0.1524" layer="91"/>
+<junction x="462.28" y="121.92"/>
 </segment>
 <segment>
 <pinref part="IC14" gate="G$1" pin="VOUT1"/>
@@ -10199,8 +10303,8 @@ to GND here</text>
 <net name="DMOD_PDN" class="0">
 <segment>
 <pinref part="IC11" gate="G$1" pin="PDN"/>
-<wire x1="299.72" y1="25.4" x2="299.72" y2="22.86" width="0.1524" layer="91"/>
-<label x="299.72" y="22.86" size="1.27" layer="95" rot="R270" xref="yes"/>
+<wire x1="299.72" y1="22.86" x2="299.72" y2="20.32" width="0.1524" layer="91"/>
+<label x="299.72" y="20.32" size="1.27" layer="95" rot="R270" xref="yes"/>
 </segment>
 <segment>
 <pinref part="R29" gate="G$1" pin="2"/>
@@ -10208,25 +10312,11 @@ to GND here</text>
 <label x="195.58" y="101.6" size="1.27" layer="95" rot="R90" xref="yes"/>
 </segment>
 </net>
-<net name="N$4" class="0">
-<segment>
-<pinref part="C78" gate="G$1" pin="1"/>
-<pinref part="IC13" gate="G$1" pin="NP2"/>
-<wire x1="447.04" y1="248.92" x2="441.96" y2="248.92" width="0.1524" layer="91"/>
-</segment>
-</net>
 <net name="N$21" class="0">
 <segment>
 <pinref part="C79" gate="G$1" pin="1"/>
 <pinref part="IC13" gate="G$1" pin="NP1"/>
 <wire x1="447.04" y1="243.84" x2="441.96" y2="243.84" width="0.1524" layer="91"/>
-</segment>
-</net>
-<net name="N$26" class="0">
-<segment>
-<pinref part="C80" gate="G$1" pin="1"/>
-<pinref part="IC14" gate="G$1" pin="NP2"/>
-<wire x1="447.04" y1="218.44" x2="441.96" y2="218.44" width="0.1524" layer="91"/>
 </segment>
 </net>
 <net name="N$30" class="0">
@@ -10286,6 +10376,14 @@ to GND here</text>
 <wire x1="342.9" y1="248.92" x2="347.98" y2="248.92" width="0.1524" layer="91"/>
 <junction x="342.9" y="248.92"/>
 <junction x="347.98" y="248.92"/>
+<pinref part="IC21" gate="G$2" pin="V+"/>
+<wire x1="358.14" y1="215.9" x2="358.14" y2="218.44" width="0.1524" layer="91"/>
+<wire x1="358.14" y1="218.44" x2="360.68" y2="218.44" width="0.1524" layer="91"/>
+<junction x="360.68" y="218.44"/>
+<pinref part="IC20" gate="G$2" pin="V+"/>
+<wire x1="350.52" y1="215.9" x2="350.52" y2="218.44" width="0.1524" layer="91"/>
+<wire x1="350.52" y1="218.44" x2="358.14" y2="218.44" width="0.1524" layer="91"/>
+<junction x="358.14" y="218.44"/>
 </segment>
 </net>
 <net name="DAC_+5V" class="0">
@@ -10359,131 +10457,131 @@ to GND here</text>
 <segment>
 <pinref part="R54" gate="G$1" pin="1"/>
 <pinref part="R50" gate="G$1" pin="2"/>
-<wire x1="579.12" y1="119.38" x2="576.58" y2="119.38" width="0.1524" layer="91"/>
+<wire x1="591.82" y1="119.38" x2="589.28" y2="119.38" width="0.1524" layer="91"/>
 <pinref part="C104" gate="G$1" pin="1"/>
-<wire x1="576.58" y1="119.38" x2="574.04" y2="119.38" width="0.1524" layer="91"/>
-<wire x1="576.58" y1="119.38" x2="576.58" y2="121.92" width="0.1524" layer="91"/>
-<junction x="576.58" y="119.38"/>
+<wire x1="589.28" y1="119.38" x2="586.74" y2="119.38" width="0.1524" layer="91"/>
+<wire x1="589.28" y1="119.38" x2="589.28" y2="121.92" width="0.1524" layer="91"/>
+<junction x="589.28" y="119.38"/>
 </segment>
 </net>
 <net name="N$10" class="0">
 <segment>
 <pinref part="R51" gate="G$1" pin="2"/>
 <pinref part="R55" gate="G$1" pin="1"/>
-<wire x1="574.04" y1="114.3" x2="576.58" y2="114.3" width="0.1524" layer="91"/>
+<wire x1="586.74" y1="114.3" x2="589.28" y2="114.3" width="0.1524" layer="91"/>
 <pinref part="C105" gate="G$1" pin="1"/>
-<wire x1="576.58" y1="114.3" x2="579.12" y2="114.3" width="0.1524" layer="91"/>
-<wire x1="576.58" y1="111.76" x2="576.58" y2="114.3" width="0.1524" layer="91"/>
-<junction x="576.58" y="114.3"/>
+<wire x1="589.28" y1="114.3" x2="591.82" y2="114.3" width="0.1524" layer="91"/>
+<wire x1="589.28" y1="111.76" x2="589.28" y2="114.3" width="0.1524" layer="91"/>
+<junction x="589.28" y="114.3"/>
 </segment>
 </net>
 <net name="N$16" class="0">
 <segment>
 <pinref part="R67" gate="G$1" pin="1"/>
-<wire x1="607.06" y1="96.52" x2="609.6" y2="96.52" width="0.1524" layer="91"/>
-<wire x1="609.6" y1="96.52" x2="612.14" y2="96.52" width="0.1524" layer="91"/>
-<wire x1="609.6" y1="91.44" x2="609.6" y2="96.52" width="0.1524" layer="91"/>
-<junction x="609.6" y="96.52"/>
+<wire x1="619.76" y1="96.52" x2="622.3" y2="96.52" width="0.1524" layer="91"/>
+<wire x1="622.3" y1="96.52" x2="624.84" y2="96.52" width="0.1524" layer="91"/>
+<wire x1="622.3" y1="91.44" x2="622.3" y2="96.52" width="0.1524" layer="91"/>
+<junction x="622.3" y="96.52"/>
 <pinref part="IC16" gate="G$1" pin="+IN"/>
-<wire x1="609.6" y1="114.3" x2="607.06" y2="114.3" width="0.1524" layer="91"/>
-<wire x1="607.06" y1="114.3" x2="607.06" y2="96.52" width="0.1524" layer="91"/>
+<wire x1="622.3" y1="114.3" x2="619.76" y2="114.3" width="0.1524" layer="91"/>
+<wire x1="619.76" y1="114.3" x2="619.76" y2="96.52" width="0.1524" layer="91"/>
 <pinref part="R61" gate="G$1" pin="2"/>
-<wire x1="604.52" y1="114.3" x2="607.06" y2="114.3" width="0.1524" layer="91"/>
-<junction x="607.06" y="114.3"/>
+<wire x1="617.22" y1="114.3" x2="619.76" y2="114.3" width="0.1524" layer="91"/>
+<junction x="619.76" y="114.3"/>
 <pinref part="C121" gate="G$1" pin="1"/>
-<wire x1="614.68" y1="91.44" x2="609.6" y2="91.44" width="0.1524" layer="91"/>
+<wire x1="627.38" y1="91.44" x2="622.3" y2="91.44" width="0.1524" layer="91"/>
 </segment>
 </net>
 <net name="N$19" class="0">
 <segment>
 <pinref part="R66" gate="G$1" pin="1"/>
-<wire x1="607.06" y1="134.62" x2="609.6" y2="134.62" width="0.1524" layer="91"/>
+<wire x1="619.76" y1="134.62" x2="622.3" y2="134.62" width="0.1524" layer="91"/>
 <pinref part="IC16" gate="G$1" pin="-IN"/>
-<wire x1="609.6" y1="134.62" x2="612.14" y2="134.62" width="0.1524" layer="91"/>
-<wire x1="609.6" y1="119.38" x2="607.06" y2="119.38" width="0.1524" layer="91"/>
-<wire x1="607.06" y1="119.38" x2="607.06" y2="124.46" width="0.1524" layer="91"/>
+<wire x1="622.3" y1="134.62" x2="624.84" y2="134.62" width="0.1524" layer="91"/>
+<wire x1="622.3" y1="119.38" x2="619.76" y2="119.38" width="0.1524" layer="91"/>
+<wire x1="619.76" y1="119.38" x2="619.76" y2="124.46" width="0.1524" layer="91"/>
 <pinref part="R60" gate="G$1" pin="2"/>
-<wire x1="607.06" y1="124.46" x2="607.06" y2="134.62" width="0.1524" layer="91"/>
-<wire x1="604.52" y1="119.38" x2="607.06" y2="119.38" width="0.1524" layer="91"/>
-<junction x="607.06" y="119.38"/>
+<wire x1="619.76" y1="124.46" x2="619.76" y2="134.62" width="0.1524" layer="91"/>
+<wire x1="617.22" y1="119.38" x2="619.76" y2="119.38" width="0.1524" layer="91"/>
+<junction x="619.76" y="119.38"/>
 <pinref part="C120" gate="G$1" pin="1"/>
-<wire x1="607.06" y1="124.46" x2="614.68" y2="124.46" width="0.1524" layer="91"/>
-<junction x="607.06" y="124.46"/>
+<wire x1="619.76" y1="124.46" x2="627.38" y2="124.46" width="0.1524" layer="91"/>
+<junction x="619.76" y="124.46"/>
 <pinref part="C141" gate="G$1" pin="1"/>
-<wire x1="614.68" y1="139.7" x2="609.6" y2="139.7" width="0.1524" layer="91"/>
-<wire x1="609.6" y1="139.7" x2="609.6" y2="134.62" width="0.1524" layer="91"/>
-<junction x="609.6" y="134.62"/>
+<wire x1="627.38" y1="139.7" x2="622.3" y2="139.7" width="0.1524" layer="91"/>
+<wire x1="622.3" y1="139.7" x2="622.3" y2="134.62" width="0.1524" layer="91"/>
+<junction x="622.3" y="134.62"/>
 </segment>
 </net>
 <net name="GND_R" class="0">
 <segment>
 <pinref part="R67" gate="G$1" pin="2"/>
-<wire x1="624.84" y1="91.44" x2="624.84" y2="96.52" width="0.1524" layer="91"/>
-<wire x1="624.84" y1="96.52" x2="622.3" y2="96.52" width="0.1524" layer="91"/>
-<wire x1="624.84" y1="96.52" x2="627.38" y2="96.52" width="0.1524" layer="91"/>
-<junction x="624.84" y="96.52"/>
-<label x="629.92" y="96.52" size="1.27" layer="95" xref="yes"/>
+<wire x1="637.54" y1="91.44" x2="637.54" y2="96.52" width="0.1524" layer="91"/>
+<wire x1="637.54" y1="96.52" x2="635" y2="96.52" width="0.1524" layer="91"/>
+<wire x1="637.54" y1="96.52" x2="640.08" y2="96.52" width="0.1524" layer="91"/>
+<junction x="637.54" y="96.52"/>
+<label x="642.62" y="96.52" size="1.27" layer="95" xref="yes"/>
 <pinref part="C124" gate="G$1" pin="1"/>
-<wire x1="627.38" y1="96.52" x2="629.92" y2="96.52" width="0.1524" layer="91"/>
-<wire x1="627.38" y1="93.98" x2="627.38" y2="96.52" width="0.1524" layer="91"/>
-<junction x="627.38" y="96.52"/>
+<wire x1="640.08" y1="96.52" x2="642.62" y2="96.52" width="0.1524" layer="91"/>
+<wire x1="640.08" y1="93.98" x2="640.08" y2="96.52" width="0.1524" layer="91"/>
+<junction x="640.08" y="96.52"/>
 <pinref part="C121" gate="G$1" pin="2"/>
-<wire x1="619.76" y1="91.44" x2="624.84" y2="91.44" width="0.1524" layer="91"/>
+<wire x1="632.46" y1="91.44" x2="637.54" y2="91.44" width="0.1524" layer="91"/>
 </segment>
 </net>
 <net name="N$44" class="0">
 <segment>
 <pinref part="IC11" gate="G$1" pin="BCKO"/>
-<wire x1="304.8" y1="93.98" x2="304.8" y2="99.06" width="0.1524" layer="91"/>
+<wire x1="304.8" y1="91.44" x2="304.8" y2="96.52" width="0.1524" layer="91"/>
 <pinref part="R35" gate="G$1" pin="1"/>
 </segment>
 </net>
 <net name="N$45" class="0">
 <segment>
 <pinref part="IC11" gate="G$1" pin="MBD2"/>
-<wire x1="309.88" y1="93.98" x2="309.88" y2="99.06" width="0.1524" layer="91"/>
+<wire x1="309.88" y1="91.44" x2="309.88" y2="96.52" width="0.1524" layer="91"/>
 <pinref part="R35" gate="G$3" pin="1"/>
 </segment>
 </net>
 <net name="N$46" class="0">
 <segment>
 <pinref part="IC11" gate="G$1" pin="MBD3"/>
-<wire x1="312.42" y1="93.98" x2="312.42" y2="99.06" width="0.1524" layer="91"/>
+<wire x1="312.42" y1="91.44" x2="312.42" y2="96.52" width="0.1524" layer="91"/>
 <pinref part="R35" gate="G$4" pin="1"/>
 </segment>
 </net>
 <net name="N$47" class="0">
 <segment>
 <pinref part="IC11" gate="G$1" pin="MBD4"/>
-<wire x1="314.96" y1="93.98" x2="314.96" y2="99.06" width="0.1524" layer="91"/>
+<wire x1="314.96" y1="91.44" x2="314.96" y2="96.52" width="0.1524" layer="91"/>
 <pinref part="R36" gate="G$1" pin="1"/>
 </segment>
 </net>
 <net name="N$48" class="0">
 <segment>
 <pinref part="IC11" gate="G$1" pin="MBD5"/>
-<wire x1="317.5" y1="93.98" x2="317.5" y2="99.06" width="0.1524" layer="91"/>
+<wire x1="317.5" y1="91.44" x2="317.5" y2="96.52" width="0.1524" layer="91"/>
 <pinref part="R36" gate="G$2" pin="1"/>
 </segment>
 </net>
 <net name="N$49" class="0">
 <segment>
 <pinref part="IC11" gate="G$1" pin="MBD6"/>
-<wire x1="320.04" y1="93.98" x2="320.04" y2="99.06" width="0.1524" layer="91"/>
+<wire x1="320.04" y1="91.44" x2="320.04" y2="96.52" width="0.1524" layer="91"/>
 <pinref part="R36" gate="G$3" pin="1"/>
 </segment>
 </net>
 <net name="N$50" class="0">
 <segment>
 <pinref part="IC11" gate="G$1" pin="MBD7"/>
-<wire x1="322.58" y1="93.98" x2="322.58" y2="99.06" width="0.1524" layer="91"/>
+<wire x1="322.58" y1="91.44" x2="322.58" y2="96.52" width="0.1524" layer="91"/>
 <pinref part="R36" gate="G$4" pin="1"/>
 </segment>
 </net>
 <net name="N$51" class="0">
 <segment>
 <pinref part="IC11" gate="G$1" pin="MUTEN"/>
-<wire x1="337.82" y1="93.98" x2="337.82" y2="96.52" width="0.1524" layer="91"/>
+<wire x1="337.82" y1="91.44" x2="337.82" y2="93.98" width="0.1524" layer="91"/>
 <pinref part="R37" gate="G$1" pin="1"/>
 </segment>
 </net>
@@ -10643,41 +10741,41 @@ to GND here</text>
 <net name="N$63" class="0">
 <segment>
 <pinref part="R66" gate="G$1" pin="2"/>
-<wire x1="650.24" y1="134.62" x2="624.84" y2="134.62" width="0.1524" layer="91"/>
-<wire x1="624.84" y1="134.62" x2="622.3" y2="134.62" width="0.1524" layer="91"/>
-<wire x1="650.24" y1="114.3" x2="650.24" y2="134.62" width="0.1524" layer="91"/>
-<wire x1="645.16" y1="114.3" x2="647.7" y2="114.3" width="0.1524" layer="91"/>
+<wire x1="662.94" y1="134.62" x2="637.54" y2="134.62" width="0.1524" layer="91"/>
+<wire x1="637.54" y1="134.62" x2="635" y2="134.62" width="0.1524" layer="91"/>
+<wire x1="662.94" y1="114.3" x2="662.94" y2="134.62" width="0.1524" layer="91"/>
+<wire x1="657.86" y1="114.3" x2="660.4" y2="114.3" width="0.1524" layer="91"/>
 <pinref part="FB9" gate="G$1" pin="1"/>
-<wire x1="647.7" y1="114.3" x2="650.24" y2="114.3" width="0.1524" layer="91"/>
-<wire x1="652.78" y1="114.3" x2="650.24" y2="114.3" width="0.1524" layer="91"/>
-<junction x="650.24" y="114.3"/>
+<wire x1="660.4" y1="114.3" x2="662.94" y2="114.3" width="0.1524" layer="91"/>
+<wire x1="665.48" y1="114.3" x2="662.94" y2="114.3" width="0.1524" layer="91"/>
+<junction x="662.94" y="114.3"/>
 <pinref part="IC18" gate="G$1" pin="OUT"/>
 <pinref part="R72" gate="G$1" pin="2"/>
-<wire x1="642.62" y1="104.14" x2="647.7" y2="104.14" width="0.1524" layer="91"/>
-<wire x1="647.7" y1="104.14" x2="647.7" y2="114.3" width="0.1524" layer="91"/>
-<junction x="647.7" y="114.3"/>
+<wire x1="655.32" y1="104.14" x2="660.4" y2="104.14" width="0.1524" layer="91"/>
+<wire x1="660.4" y1="104.14" x2="660.4" y2="114.3" width="0.1524" layer="91"/>
+<junction x="660.4" y="114.3"/>
 <pinref part="C141" gate="G$1" pin="2"/>
-<wire x1="619.76" y1="139.7" x2="624.84" y2="139.7" width="0.1524" layer="91"/>
-<wire x1="624.84" y1="139.7" x2="624.84" y2="134.62" width="0.1524" layer="91"/>
-<junction x="624.84" y="134.62"/>
+<wire x1="632.46" y1="139.7" x2="637.54" y2="139.7" width="0.1524" layer="91"/>
+<wire x1="637.54" y1="139.7" x2="637.54" y2="134.62" width="0.1524" layer="91"/>
+<junction x="637.54" y="134.62"/>
 </segment>
 </net>
 <net name="HP_OUTR" class="0">
 <segment>
 <pinref part="FB9" gate="G$1" pin="2"/>
-<wire x1="662.94" y1="114.3" x2="665.48" y2="114.3" width="0.1524" layer="91"/>
-<label x="668.02" y="114.3" size="1.27" layer="95" xref="yes"/>
+<wire x1="675.64" y1="114.3" x2="678.18" y2="114.3" width="0.1524" layer="91"/>
+<label x="680.72" y="114.3" size="1.27" layer="95" xref="yes"/>
 <pinref part="TP12" gate="G$1" pin="1"/>
-<wire x1="665.48" y1="114.3" x2="668.02" y2="114.3" width="0.1524" layer="91"/>
-<wire x1="665.48" y1="119.38" x2="665.48" y2="114.3" width="0.1524" layer="91"/>
-<junction x="665.48" y="114.3"/>
+<wire x1="678.18" y1="114.3" x2="680.72" y2="114.3" width="0.1524" layer="91"/>
+<wire x1="678.18" y1="119.38" x2="678.18" y2="114.3" width="0.1524" layer="91"/>
+<junction x="678.18" y="114.3"/>
 <pinref part="R74" gate="G$1" pin="2"/>
-<wire x1="665.48" y1="111.76" x2="665.48" y2="114.3" width="0.1524" layer="91"/>
+<wire x1="678.18" y1="111.76" x2="678.18" y2="114.3" width="0.1524" layer="91"/>
 </segment>
 <segment>
 <pinref part="CON3" gate="G$1" pin="2"/>
-<wire x1="698.5" y1="83.82" x2="695.96" y2="83.82" width="0.1524" layer="91"/>
-<label x="695.96" y="83.82" size="1.27" layer="95" rot="R180" xref="yes"/>
+<wire x1="711.2" y1="83.82" x2="708.66" y2="83.82" width="0.1524" layer="91"/>
+<label x="708.66" y="83.82" size="1.27" layer="95" rot="R180" xref="yes"/>
 </segment>
 </net>
 <net name="AMP_EN_PIC" class="0">
@@ -10692,116 +10790,116 @@ to GND here</text>
 <segment>
 <pinref part="R56" gate="G$1" pin="1"/>
 <pinref part="R52" gate="G$1" pin="2"/>
-<wire x1="579.12" y1="55.88" x2="576.58" y2="55.88" width="0.1524" layer="91"/>
+<wire x1="591.82" y1="55.88" x2="589.28" y2="55.88" width="0.1524" layer="91"/>
 <pinref part="C106" gate="G$1" pin="1"/>
-<wire x1="576.58" y1="55.88" x2="574.04" y2="55.88" width="0.1524" layer="91"/>
-<wire x1="576.58" y1="55.88" x2="576.58" y2="58.42" width="0.1524" layer="91"/>
-<junction x="576.58" y="55.88"/>
+<wire x1="589.28" y1="55.88" x2="586.74" y2="55.88" width="0.1524" layer="91"/>
+<wire x1="589.28" y1="55.88" x2="589.28" y2="58.42" width="0.1524" layer="91"/>
+<junction x="589.28" y="55.88"/>
 </segment>
 </net>
 <net name="N$18" class="0">
 <segment>
 <pinref part="R53" gate="G$1" pin="2"/>
 <pinref part="R57" gate="G$1" pin="1"/>
-<wire x1="574.04" y1="50.8" x2="576.58" y2="50.8" width="0.1524" layer="91"/>
+<wire x1="586.74" y1="50.8" x2="589.28" y2="50.8" width="0.1524" layer="91"/>
 <pinref part="C107" gate="G$1" pin="1"/>
-<wire x1="576.58" y1="50.8" x2="579.12" y2="50.8" width="0.1524" layer="91"/>
-<wire x1="576.58" y1="48.26" x2="576.58" y2="50.8" width="0.1524" layer="91"/>
-<junction x="576.58" y="50.8"/>
+<wire x1="589.28" y1="50.8" x2="591.82" y2="50.8" width="0.1524" layer="91"/>
+<wire x1="589.28" y1="48.26" x2="589.28" y2="50.8" width="0.1524" layer="91"/>
+<junction x="589.28" y="50.8"/>
 </segment>
 </net>
 <net name="N$33" class="0">
 <segment>
 <pinref part="R69" gate="G$1" pin="1"/>
-<wire x1="607.06" y1="33.02" x2="609.6" y2="33.02" width="0.1524" layer="91"/>
-<wire x1="609.6" y1="33.02" x2="612.14" y2="33.02" width="0.1524" layer="91"/>
-<wire x1="609.6" y1="27.94" x2="609.6" y2="33.02" width="0.1524" layer="91"/>
-<junction x="609.6" y="33.02"/>
-<wire x1="609.6" y1="50.8" x2="607.06" y2="50.8" width="0.1524" layer="91"/>
-<wire x1="607.06" y1="50.8" x2="607.06" y2="33.02" width="0.1524" layer="91"/>
+<wire x1="619.76" y1="33.02" x2="622.3" y2="33.02" width="0.1524" layer="91"/>
+<wire x1="622.3" y1="33.02" x2="624.84" y2="33.02" width="0.1524" layer="91"/>
+<wire x1="622.3" y1="27.94" x2="622.3" y2="33.02" width="0.1524" layer="91"/>
+<junction x="622.3" y="33.02"/>
+<wire x1="622.3" y1="50.8" x2="619.76" y2="50.8" width="0.1524" layer="91"/>
+<wire x1="619.76" y1="50.8" x2="619.76" y2="33.02" width="0.1524" layer="91"/>
 <pinref part="IC17" gate="G$1" pin="+IN"/>
 <pinref part="R63" gate="G$1" pin="2"/>
-<wire x1="607.06" y1="50.8" x2="604.52" y2="50.8" width="0.1524" layer="91"/>
-<junction x="607.06" y="50.8"/>
+<wire x1="619.76" y1="50.8" x2="617.22" y2="50.8" width="0.1524" layer="91"/>
+<junction x="619.76" y="50.8"/>
 <pinref part="C123" gate="G$1" pin="1"/>
-<wire x1="614.68" y1="27.94" x2="609.6" y2="27.94" width="0.1524" layer="91"/>
+<wire x1="627.38" y1="27.94" x2="622.3" y2="27.94" width="0.1524" layer="91"/>
 </segment>
 </net>
 <net name="N$42" class="0">
 <segment>
 <pinref part="R68" gate="G$1" pin="1"/>
-<wire x1="607.06" y1="71.12" x2="609.6" y2="71.12" width="0.1524" layer="91"/>
-<wire x1="609.6" y1="71.12" x2="612.14" y2="71.12" width="0.1524" layer="91"/>
-<wire x1="609.6" y1="55.88" x2="607.06" y2="55.88" width="0.1524" layer="91"/>
-<wire x1="607.06" y1="55.88" x2="607.06" y2="60.96" width="0.1524" layer="91"/>
+<wire x1="619.76" y1="71.12" x2="622.3" y2="71.12" width="0.1524" layer="91"/>
+<wire x1="622.3" y1="71.12" x2="624.84" y2="71.12" width="0.1524" layer="91"/>
+<wire x1="622.3" y1="55.88" x2="619.76" y2="55.88" width="0.1524" layer="91"/>
+<wire x1="619.76" y1="55.88" x2="619.76" y2="60.96" width="0.1524" layer="91"/>
 <pinref part="IC17" gate="G$1" pin="-IN"/>
 <pinref part="R62" gate="G$1" pin="2"/>
-<wire x1="607.06" y1="60.96" x2="607.06" y2="71.12" width="0.1524" layer="91"/>
-<wire x1="604.52" y1="55.88" x2="607.06" y2="55.88" width="0.1524" layer="91"/>
-<junction x="607.06" y="55.88"/>
+<wire x1="619.76" y1="60.96" x2="619.76" y2="71.12" width="0.1524" layer="91"/>
+<wire x1="617.22" y1="55.88" x2="619.76" y2="55.88" width="0.1524" layer="91"/>
+<junction x="619.76" y="55.88"/>
 <pinref part="C122" gate="G$1" pin="1"/>
-<wire x1="607.06" y1="60.96" x2="614.68" y2="60.96" width="0.1524" layer="91"/>
-<junction x="607.06" y="60.96"/>
+<wire x1="619.76" y1="60.96" x2="627.38" y2="60.96" width="0.1524" layer="91"/>
+<junction x="619.76" y="60.96"/>
 <pinref part="C29" gate="G$1" pin="1"/>
-<wire x1="609.6" y1="71.12" x2="609.6" y2="76.2" width="0.1524" layer="91"/>
-<wire x1="609.6" y1="76.2" x2="614.68" y2="76.2" width="0.1524" layer="91"/>
-<junction x="609.6" y="71.12"/>
+<wire x1="622.3" y1="71.12" x2="622.3" y2="76.2" width="0.1524" layer="91"/>
+<wire x1="622.3" y1="76.2" x2="627.38" y2="76.2" width="0.1524" layer="91"/>
+<junction x="622.3" y="71.12"/>
 </segment>
 </net>
 <net name="N$52" class="0">
 <segment>
 <pinref part="R68" gate="G$1" pin="2"/>
-<wire x1="650.24" y1="71.12" x2="624.84" y2="71.12" width="0.1524" layer="91"/>
-<wire x1="624.84" y1="71.12" x2="622.3" y2="71.12" width="0.1524" layer="91"/>
-<wire x1="650.24" y1="50.8" x2="650.24" y2="71.12" width="0.1524" layer="91"/>
-<wire x1="645.16" y1="50.8" x2="647.7" y2="50.8" width="0.1524" layer="91"/>
+<wire x1="662.94" y1="71.12" x2="637.54" y2="71.12" width="0.1524" layer="91"/>
+<wire x1="637.54" y1="71.12" x2="635" y2="71.12" width="0.1524" layer="91"/>
+<wire x1="662.94" y1="50.8" x2="662.94" y2="71.12" width="0.1524" layer="91"/>
+<wire x1="657.86" y1="50.8" x2="660.4" y2="50.8" width="0.1524" layer="91"/>
 <pinref part="FB10" gate="G$1" pin="1"/>
-<wire x1="647.7" y1="50.8" x2="650.24" y2="50.8" width="0.1524" layer="91"/>
-<wire x1="652.78" y1="50.8" x2="650.24" y2="50.8" width="0.1524" layer="91"/>
-<junction x="650.24" y="50.8"/>
+<wire x1="660.4" y1="50.8" x2="662.94" y2="50.8" width="0.1524" layer="91"/>
+<wire x1="665.48" y1="50.8" x2="662.94" y2="50.8" width="0.1524" layer="91"/>
+<junction x="662.94" y="50.8"/>
 <pinref part="IC19" gate="G$1" pin="OUT"/>
 <pinref part="R73" gate="G$1" pin="2"/>
-<wire x1="642.62" y1="40.64" x2="647.7" y2="40.64" width="0.1524" layer="91"/>
-<wire x1="647.7" y1="40.64" x2="647.7" y2="50.8" width="0.1524" layer="91"/>
-<junction x="647.7" y="50.8"/>
+<wire x1="655.32" y1="40.64" x2="660.4" y2="40.64" width="0.1524" layer="91"/>
+<wire x1="660.4" y1="40.64" x2="660.4" y2="50.8" width="0.1524" layer="91"/>
+<junction x="660.4" y="50.8"/>
 <pinref part="C29" gate="G$1" pin="2"/>
-<wire x1="619.76" y1="76.2" x2="624.84" y2="76.2" width="0.1524" layer="91"/>
-<wire x1="624.84" y1="76.2" x2="624.84" y2="71.12" width="0.1524" layer="91"/>
-<junction x="624.84" y="71.12"/>
+<wire x1="632.46" y1="76.2" x2="637.54" y2="76.2" width="0.1524" layer="91"/>
+<wire x1="637.54" y1="76.2" x2="637.54" y2="71.12" width="0.1524" layer="91"/>
+<junction x="637.54" y="71.12"/>
 </segment>
 </net>
 <net name="HP_OUTL" class="0">
 <segment>
 <pinref part="FB10" gate="G$1" pin="2"/>
-<wire x1="662.94" y1="50.8" x2="665.48" y2="50.8" width="0.1524" layer="91"/>
-<label x="668.02" y="50.8" size="1.27" layer="95" xref="yes"/>
+<wire x1="675.64" y1="50.8" x2="678.18" y2="50.8" width="0.1524" layer="91"/>
+<label x="680.72" y="50.8" size="1.27" layer="95" xref="yes"/>
 <pinref part="TP11" gate="G$1" pin="1"/>
-<wire x1="665.48" y1="50.8" x2="668.02" y2="50.8" width="0.1524" layer="91"/>
-<wire x1="665.48" y1="55.88" x2="665.48" y2="50.8" width="0.1524" layer="91"/>
-<junction x="665.48" y="50.8"/>
+<wire x1="678.18" y1="50.8" x2="680.72" y2="50.8" width="0.1524" layer="91"/>
+<wire x1="678.18" y1="55.88" x2="678.18" y2="50.8" width="0.1524" layer="91"/>
+<junction x="678.18" y="50.8"/>
 <pinref part="R75" gate="G$1" pin="2"/>
-<wire x1="665.48" y1="50.8" x2="665.48" y2="48.26" width="0.1524" layer="91"/>
+<wire x1="678.18" y1="50.8" x2="678.18" y2="48.26" width="0.1524" layer="91"/>
 </segment>
 <segment>
 <pinref part="CON3" gate="G$1" pin="3"/>
-<wire x1="698.5" y1="86.36" x2="695.96" y2="86.36" width="0.1524" layer="91"/>
-<label x="695.96" y="86.36" size="1.27" layer="95" rot="R180" xref="yes"/>
+<wire x1="711.2" y1="86.36" x2="708.66" y2="86.36" width="0.1524" layer="91"/>
+<label x="708.66" y="86.36" size="1.27" layer="95" rot="R180" xref="yes"/>
 </segment>
 </net>
 <net name="GND_L" class="0">
 <segment>
 <pinref part="R69" gate="G$1" pin="2"/>
-<wire x1="624.84" y1="27.94" x2="624.84" y2="33.02" width="0.1524" layer="91"/>
-<wire x1="624.84" y1="33.02" x2="622.3" y2="33.02" width="0.1524" layer="91"/>
-<wire x1="624.84" y1="33.02" x2="627.38" y2="33.02" width="0.1524" layer="91"/>
-<junction x="624.84" y="33.02"/>
-<label x="629.92" y="33.02" size="1.27" layer="95" xref="yes"/>
+<wire x1="637.54" y1="27.94" x2="637.54" y2="33.02" width="0.1524" layer="91"/>
+<wire x1="637.54" y1="33.02" x2="635" y2="33.02" width="0.1524" layer="91"/>
+<wire x1="637.54" y1="33.02" x2="640.08" y2="33.02" width="0.1524" layer="91"/>
+<junction x="637.54" y="33.02"/>
+<label x="642.62" y="33.02" size="1.27" layer="95" xref="yes"/>
 <pinref part="C125" gate="G$1" pin="1"/>
-<wire x1="627.38" y1="33.02" x2="629.92" y2="33.02" width="0.1524" layer="91"/>
-<wire x1="627.38" y1="30.48" x2="627.38" y2="33.02" width="0.1524" layer="91"/>
-<junction x="627.38" y="33.02"/>
+<wire x1="640.08" y1="33.02" x2="642.62" y2="33.02" width="0.1524" layer="91"/>
+<wire x1="640.08" y1="30.48" x2="640.08" y2="33.02" width="0.1524" layer="91"/>
+<junction x="640.08" y="33.02"/>
 <pinref part="C123" gate="G$1" pin="2"/>
-<wire x1="619.76" y1="27.94" x2="624.84" y2="27.94" width="0.1524" layer="91"/>
+<wire x1="632.46" y1="27.94" x2="637.54" y2="27.94" width="0.1524" layer="91"/>
 </segment>
 </net>
 <net name="LED1" class="0">
@@ -10979,44 +11077,44 @@ to GND here</text>
 <junction x="642.62" y="256.54"/>
 </segment>
 <segment>
-<wire x1="624.84" y1="-2.54" x2="624.84" y2="0" width="0.1524" layer="91"/>
-<label x="624.84" y="2.54" size="1.27" layer="95" rot="R90" xref="yes"/>
-<pinref part="IC18" gate="G$2" pin="V+"/>
-<pinref part="IC18" gate="G$2" pin="EN"/>
-<wire x1="624.84" y1="0" x2="624.84" y2="2.54" width="0.1524" layer="91"/>
-<wire x1="627.38" y1="-2.54" x2="627.38" y2="0" width="0.1524" layer="91"/>
-<wire x1="627.38" y1="0" x2="624.84" y2="0" width="0.1524" layer="91"/>
-<junction x="624.84" y="0"/>
-</segment>
-<segment>
 <wire x1="637.54" y1="-2.54" x2="637.54" y2="0" width="0.1524" layer="91"/>
 <label x="637.54" y="2.54" size="1.27" layer="95" rot="R90" xref="yes"/>
-<pinref part="IC19" gate="G$2" pin="V+"/>
-<pinref part="IC19" gate="G$2" pin="EN"/>
+<pinref part="IC18" gate="G$2" pin="V+"/>
+<pinref part="IC18" gate="G$2" pin="EN"/>
 <wire x1="637.54" y1="0" x2="637.54" y2="2.54" width="0.1524" layer="91"/>
 <wire x1="640.08" y1="-2.54" x2="640.08" y2="0" width="0.1524" layer="91"/>
 <wire x1="640.08" y1="0" x2="637.54" y2="0" width="0.1524" layer="91"/>
 <junction x="637.54" y="0"/>
 </segment>
 <segment>
-<pinref part="C130" gate="G$1" pin="1"/>
-<wire x1="650.24" y1="0" x2="650.24" y2="2.54" width="0.1524" layer="91"/>
+<wire x1="650.24" y1="-2.54" x2="650.24" y2="0" width="0.1524" layer="91"/>
 <label x="650.24" y="2.54" size="1.27" layer="95" rot="R90" xref="yes"/>
+<pinref part="IC19" gate="G$2" pin="V+"/>
+<pinref part="IC19" gate="G$2" pin="EN"/>
+<wire x1="650.24" y1="0" x2="650.24" y2="2.54" width="0.1524" layer="91"/>
+<wire x1="652.78" y1="-2.54" x2="652.78" y2="0" width="0.1524" layer="91"/>
+<wire x1="652.78" y1="0" x2="650.24" y2="0" width="0.1524" layer="91"/>
+<junction x="650.24" y="0"/>
+</segment>
+<segment>
+<pinref part="C130" gate="G$1" pin="1"/>
+<wire x1="662.94" y1="0" x2="662.94" y2="2.54" width="0.1524" layer="91"/>
+<label x="662.94" y="2.54" size="1.27" layer="95" rot="R90" xref="yes"/>
 </segment>
 <segment>
 <pinref part="C132" gate="G$1" pin="1"/>
-<wire x1="657.86" y1="0" x2="657.86" y2="2.54" width="0.1524" layer="91"/>
-<label x="657.86" y="2.54" size="1.27" layer="95" rot="R90" xref="yes"/>
-</segment>
-<segment>
-<pinref part="C136" gate="G$1" pin="1"/>
 <wire x1="670.56" y1="0" x2="670.56" y2="2.54" width="0.1524" layer="91"/>
 <label x="670.56" y="2.54" size="1.27" layer="95" rot="R90" xref="yes"/>
 </segment>
 <segment>
+<pinref part="C136" gate="G$1" pin="1"/>
+<wire x1="683.26" y1="0" x2="683.26" y2="2.54" width="0.1524" layer="91"/>
+<label x="683.26" y="2.54" size="1.27" layer="95" rot="R90" xref="yes"/>
+</segment>
+<segment>
 <pinref part="C138" gate="G$1" pin="1"/>
-<wire x1="678.18" y1="0" x2="678.18" y2="2.54" width="0.1524" layer="91"/>
-<label x="678.18" y="2.54" size="1.27" layer="95" rot="R90" xref="yes"/>
+<wire x1="690.88" y1="0" x2="690.88" y2="2.54" width="0.1524" layer="91"/>
+<label x="690.88" y="2.54" size="1.27" layer="95" rot="R90" xref="yes"/>
 </segment>
 </net>
 <net name="HP_-6V" class="0">
@@ -11038,44 +11136,44 @@ to GND here</text>
 <junction x="642.62" y="177.8"/>
 </segment>
 <segment>
-<wire x1="624.84" y1="-17.78" x2="624.84" y2="-20.32" width="0.1524" layer="91"/>
-<label x="624.84" y="-22.86" size="1.27" layer="95" rot="R270" xref="yes"/>
-<pinref part="IC18" gate="G$2" pin="V-"/>
-<pinref part="IC18" gate="G$2" pin="GND"/>
-<wire x1="624.84" y1="-20.32" x2="624.84" y2="-22.86" width="0.1524" layer="91"/>
-<wire x1="627.38" y1="-17.78" x2="627.38" y2="-20.32" width="0.1524" layer="91"/>
-<wire x1="627.38" y1="-20.32" x2="624.84" y2="-20.32" width="0.1524" layer="91"/>
-<junction x="624.84" y="-20.32"/>
-</segment>
-<segment>
 <wire x1="637.54" y1="-17.78" x2="637.54" y2="-20.32" width="0.1524" layer="91"/>
 <label x="637.54" y="-22.86" size="1.27" layer="95" rot="R270" xref="yes"/>
-<pinref part="IC19" gate="G$2" pin="V-"/>
-<pinref part="IC19" gate="G$2" pin="GND"/>
+<pinref part="IC18" gate="G$2" pin="V-"/>
+<pinref part="IC18" gate="G$2" pin="GND"/>
 <wire x1="637.54" y1="-20.32" x2="637.54" y2="-22.86" width="0.1524" layer="91"/>
 <wire x1="640.08" y1="-17.78" x2="640.08" y2="-20.32" width="0.1524" layer="91"/>
 <wire x1="640.08" y1="-20.32" x2="637.54" y2="-20.32" width="0.1524" layer="91"/>
 <junction x="637.54" y="-20.32"/>
 </segment>
 <segment>
-<pinref part="C131" gate="G$1" pin="2"/>
-<wire x1="650.24" y1="-20.32" x2="650.24" y2="-22.86" width="0.1524" layer="91"/>
+<wire x1="650.24" y1="-17.78" x2="650.24" y2="-20.32" width="0.1524" layer="91"/>
 <label x="650.24" y="-22.86" size="1.27" layer="95" rot="R270" xref="yes"/>
+<pinref part="IC19" gate="G$2" pin="V-"/>
+<pinref part="IC19" gate="G$2" pin="GND"/>
+<wire x1="650.24" y1="-20.32" x2="650.24" y2="-22.86" width="0.1524" layer="91"/>
+<wire x1="652.78" y1="-17.78" x2="652.78" y2="-20.32" width="0.1524" layer="91"/>
+<wire x1="652.78" y1="-20.32" x2="650.24" y2="-20.32" width="0.1524" layer="91"/>
+<junction x="650.24" y="-20.32"/>
+</segment>
+<segment>
+<pinref part="C131" gate="G$1" pin="2"/>
+<wire x1="662.94" y1="-20.32" x2="662.94" y2="-22.86" width="0.1524" layer="91"/>
+<label x="662.94" y="-22.86" size="1.27" layer="95" rot="R270" xref="yes"/>
 </segment>
 <segment>
 <pinref part="C133" gate="G$1" pin="2"/>
-<wire x1="657.86" y1="-20.32" x2="657.86" y2="-22.86" width="0.1524" layer="91"/>
-<label x="657.86" y="-22.86" size="1.27" layer="95" rot="R270" xref="yes"/>
-</segment>
-<segment>
-<pinref part="C137" gate="G$1" pin="2"/>
 <wire x1="670.56" y1="-20.32" x2="670.56" y2="-22.86" width="0.1524" layer="91"/>
 <label x="670.56" y="-22.86" size="1.27" layer="95" rot="R270" xref="yes"/>
 </segment>
 <segment>
+<pinref part="C137" gate="G$1" pin="2"/>
+<wire x1="683.26" y1="-20.32" x2="683.26" y2="-22.86" width="0.1524" layer="91"/>
+<label x="683.26" y="-22.86" size="1.27" layer="95" rot="R270" xref="yes"/>
+</segment>
+<segment>
 <pinref part="C139" gate="G$1" pin="2"/>
-<wire x1="678.18" y1="-20.32" x2="678.18" y2="-22.86" width="0.1524" layer="91"/>
-<label x="678.18" y="-22.86" size="1.27" layer="95" rot="R270" xref="yes"/>
+<wire x1="690.88" y1="-20.32" x2="690.88" y2="-22.86" width="0.1524" layer="91"/>
+<label x="690.88" y="-22.86" size="1.27" layer="95" rot="R270" xref="yes"/>
 </segment>
 </net>
 <net name="PIC_DAC_PDN" class="0">
@@ -11103,8 +11201,8 @@ to GND here</text>
 <segment>
 <pinref part="J2" gate="G$1" pin="2"/>
 <pinref part="IC15" gate="G$1" pin="SC1"/>
-<wire x1="469.9" y1="2.54" x2="462.28" y2="2.54" width="0.1524" layer="91"/>
-<wire x1="462.28" y1="2.54" x2="462.28" y2="15.24" width="0.1524" layer="91"/>
+<wire x1="474.98" y1="2.54" x2="467.36" y2="2.54" width="0.1524" layer="91"/>
+<wire x1="467.36" y1="2.54" x2="467.36" y2="15.24" width="0.1524" layer="91"/>
 </segment>
 </net>
 <net name="N$68" class="0">
@@ -11378,129 +11476,129 @@ to GND here</text>
 <segment>
 <pinref part="IC15" gate="G$1" pin="SC0"/>
 <pinref part="J1" gate="G$1" pin="2"/>
-<wire x1="459.74" y1="15.24" x2="459.74" y2="2.54" width="0.1524" layer="91"/>
-<wire x1="459.74" y1="2.54" x2="457.2" y2="2.54" width="0.1524" layer="91"/>
+<wire x1="464.82" y1="15.24" x2="464.82" y2="2.54" width="0.1524" layer="91"/>
+<wire x1="464.82" y1="2.54" x2="462.28" y2="2.54" width="0.1524" layer="91"/>
 </segment>
 </net>
 <net name="N$11" class="0">
 <segment>
 <pinref part="IC19" gate="G$1" pin="-IN"/>
-<wire x1="629.92" y1="48.26" x2="627.38" y2="48.26" width="0.1524" layer="91"/>
+<wire x1="642.62" y1="48.26" x2="640.08" y2="48.26" width="0.1524" layer="91"/>
 <pinref part="R73" gate="G$1" pin="1"/>
-<wire x1="627.38" y1="48.26" x2="627.38" y2="40.64" width="0.1524" layer="91"/>
-<wire x1="627.38" y1="40.64" x2="632.46" y2="40.64" width="0.1524" layer="91"/>
+<wire x1="640.08" y1="48.26" x2="640.08" y2="40.64" width="0.1524" layer="91"/>
+<wire x1="640.08" y1="40.64" x2="645.16" y2="40.64" width="0.1524" layer="91"/>
 </segment>
 </net>
 <net name="N$15" class="0">
 <segment>
 <pinref part="IC18" gate="G$1" pin="-IN"/>
-<wire x1="629.92" y1="111.76" x2="627.38" y2="111.76" width="0.1524" layer="91"/>
+<wire x1="642.62" y1="111.76" x2="640.08" y2="111.76" width="0.1524" layer="91"/>
 <pinref part="R72" gate="G$1" pin="1"/>
-<wire x1="627.38" y1="111.76" x2="627.38" y2="104.14" width="0.1524" layer="91"/>
-<wire x1="627.38" y1="104.14" x2="632.46" y2="104.14" width="0.1524" layer="91"/>
+<wire x1="640.08" y1="111.76" x2="640.08" y2="104.14" width="0.1524" layer="91"/>
+<wire x1="640.08" y1="104.14" x2="645.16" y2="104.14" width="0.1524" layer="91"/>
 </segment>
 </net>
 <net name="N$27" class="0">
 <segment>
 <pinref part="IC19" gate="G$1" pin="+IN"/>
-<wire x1="624.84" y1="53.34" x2="627.38" y2="53.34" width="0.1524" layer="91"/>
+<wire x1="637.54" y1="53.34" x2="640.08" y2="53.34" width="0.1524" layer="91"/>
 <pinref part="IC17" gate="G$1" pin="OUT"/>
 <pinref part="C122" gate="G$1" pin="2"/>
-<wire x1="627.38" y1="53.34" x2="629.92" y2="53.34" width="0.1524" layer="91"/>
-<wire x1="619.76" y1="60.96" x2="627.38" y2="60.96" width="0.1524" layer="91"/>
-<wire x1="627.38" y1="60.96" x2="627.38" y2="53.34" width="0.1524" layer="91"/>
-<junction x="627.38" y="53.34"/>
+<wire x1="640.08" y1="53.34" x2="642.62" y2="53.34" width="0.1524" layer="91"/>
+<wire x1="632.46" y1="60.96" x2="640.08" y2="60.96" width="0.1524" layer="91"/>
+<wire x1="640.08" y1="60.96" x2="640.08" y2="53.34" width="0.1524" layer="91"/>
+<junction x="640.08" y="53.34"/>
 </segment>
 </net>
 <net name="N$31" class="0">
 <segment>
 <pinref part="R63" gate="G$1" pin="1"/>
 <pinref part="R57" gate="G$1" pin="2"/>
-<wire x1="594.36" y1="50.8" x2="591.82" y2="50.8" width="0.1524" layer="91"/>
+<wire x1="607.06" y1="50.8" x2="604.52" y2="50.8" width="0.1524" layer="91"/>
 <pinref part="C115" gate="G$1" pin="1"/>
-<wire x1="591.82" y1="50.8" x2="589.28" y2="50.8" width="0.1524" layer="91"/>
-<wire x1="591.82" y1="48.26" x2="591.82" y2="50.8" width="0.1524" layer="91"/>
-<junction x="591.82" y="50.8"/>
+<wire x1="604.52" y1="50.8" x2="601.98" y2="50.8" width="0.1524" layer="91"/>
+<wire x1="604.52" y1="48.26" x2="604.52" y2="50.8" width="0.1524" layer="91"/>
+<junction x="604.52" y="50.8"/>
 </segment>
 </net>
 <net name="N$80" class="0">
 <segment>
 <pinref part="R56" gate="G$1" pin="2"/>
 <pinref part="R62" gate="G$1" pin="1"/>
-<wire x1="589.28" y1="55.88" x2="591.82" y2="55.88" width="0.1524" layer="91"/>
+<wire x1="601.98" y1="55.88" x2="604.52" y2="55.88" width="0.1524" layer="91"/>
 <pinref part="C114" gate="G$1" pin="1"/>
-<wire x1="591.82" y1="55.88" x2="594.36" y2="55.88" width="0.1524" layer="91"/>
-<wire x1="591.82" y1="55.88" x2="591.82" y2="58.42" width="0.1524" layer="91"/>
-<junction x="591.82" y="55.88"/>
+<wire x1="604.52" y1="55.88" x2="607.06" y2="55.88" width="0.1524" layer="91"/>
+<wire x1="604.52" y1="55.88" x2="604.52" y2="58.42" width="0.1524" layer="91"/>
+<junction x="604.52" y="55.88"/>
 </segment>
 </net>
 <net name="N$81" class="0">
 <segment>
 <pinref part="IC16" gate="G$1" pin="OUT"/>
 <pinref part="IC18" gate="G$1" pin="+IN"/>
-<wire x1="624.84" y1="116.84" x2="627.38" y2="116.84" width="0.1524" layer="91"/>
+<wire x1="637.54" y1="116.84" x2="640.08" y2="116.84" width="0.1524" layer="91"/>
 <pinref part="C120" gate="G$1" pin="2"/>
-<wire x1="627.38" y1="116.84" x2="629.92" y2="116.84" width="0.1524" layer="91"/>
-<wire x1="619.76" y1="124.46" x2="627.38" y2="124.46" width="0.1524" layer="91"/>
-<wire x1="627.38" y1="124.46" x2="627.38" y2="116.84" width="0.1524" layer="91"/>
-<junction x="627.38" y="116.84"/>
+<wire x1="640.08" y1="116.84" x2="642.62" y2="116.84" width="0.1524" layer="91"/>
+<wire x1="632.46" y1="124.46" x2="640.08" y2="124.46" width="0.1524" layer="91"/>
+<wire x1="640.08" y1="124.46" x2="640.08" y2="116.84" width="0.1524" layer="91"/>
+<junction x="640.08" y="116.84"/>
 </segment>
 </net>
 <net name="N$82" class="0">
 <segment>
 <pinref part="R61" gate="G$1" pin="1"/>
 <pinref part="R55" gate="G$1" pin="2"/>
-<wire x1="594.36" y1="114.3" x2="591.82" y2="114.3" width="0.1524" layer="91"/>
+<wire x1="607.06" y1="114.3" x2="604.52" y2="114.3" width="0.1524" layer="91"/>
 <pinref part="C113" gate="G$1" pin="1"/>
-<wire x1="591.82" y1="114.3" x2="589.28" y2="114.3" width="0.1524" layer="91"/>
-<wire x1="591.82" y1="111.76" x2="591.82" y2="114.3" width="0.1524" layer="91"/>
-<junction x="591.82" y="114.3"/>
+<wire x1="604.52" y1="114.3" x2="601.98" y2="114.3" width="0.1524" layer="91"/>
+<wire x1="604.52" y1="111.76" x2="604.52" y2="114.3" width="0.1524" layer="91"/>
+<junction x="604.52" y="114.3"/>
 </segment>
 </net>
 <net name="N$83" class="0">
 <segment>
 <pinref part="R54" gate="G$1" pin="2"/>
 <pinref part="R60" gate="G$1" pin="1"/>
-<wire x1="589.28" y1="119.38" x2="591.82" y2="119.38" width="0.1524" layer="91"/>
+<wire x1="601.98" y1="119.38" x2="604.52" y2="119.38" width="0.1524" layer="91"/>
 <pinref part="C112" gate="G$1" pin="1"/>
-<wire x1="591.82" y1="119.38" x2="594.36" y2="119.38" width="0.1524" layer="91"/>
-<wire x1="591.82" y1="121.92" x2="591.82" y2="119.38" width="0.1524" layer="91"/>
-<junction x="591.82" y="119.38"/>
+<wire x1="604.52" y1="119.38" x2="607.06" y2="119.38" width="0.1524" layer="91"/>
+<wire x1="604.52" y1="121.92" x2="604.52" y2="119.38" width="0.1524" layer="91"/>
+<junction x="604.52" y="119.38"/>
 </segment>
 </net>
 <net name="DMOD_PROG" class="0">
 <segment>
 <pinref part="R76" gate="G$1" pin="1"/>
 <pinref part="IC11" gate="G$1" pin="PROG"/>
-<wire x1="355.6" y1="40.64" x2="353.06" y2="40.64" width="0.1524" layer="91"/>
-<label x="353.06" y="40.64" size="1.27" layer="95" rot="MR180"/>
+<wire x1="355.6" y1="38.1" x2="353.06" y2="38.1" width="0.1524" layer="91"/>
+<label x="353.06" y="38.1" size="1.27" layer="95" rot="MR180"/>
 </segment>
 </net>
 <net name="N$20" class="0">
 <segment>
 <pinref part="R50" gate="G$1" pin="1"/>
-<wire x1="563.88" y1="119.38" x2="561.34" y2="119.38" width="0.1524" layer="91"/>
+<wire x1="576.58" y1="119.38" x2="574.04" y2="119.38" width="0.1524" layer="91"/>
 <pinref part="FB11" gate="G$1" pin="2"/>
 </segment>
 </net>
 <net name="N$25" class="0">
 <segment>
 <pinref part="R51" gate="G$1" pin="1"/>
-<wire x1="563.88" y1="114.3" x2="561.34" y2="114.3" width="0.1524" layer="91"/>
+<wire x1="576.58" y1="114.3" x2="574.04" y2="114.3" width="0.1524" layer="91"/>
 <pinref part="FB12" gate="G$1" pin="2"/>
 </segment>
 </net>
 <net name="N$53" class="0">
 <segment>
 <pinref part="R52" gate="G$1" pin="1"/>
-<wire x1="563.88" y1="55.88" x2="561.34" y2="55.88" width="0.1524" layer="91"/>
+<wire x1="576.58" y1="55.88" x2="574.04" y2="55.88" width="0.1524" layer="91"/>
 <pinref part="FB13" gate="G$1" pin="2"/>
 </segment>
 </net>
 <net name="N$84" class="0">
 <segment>
 <pinref part="R53" gate="G$1" pin="1"/>
-<wire x1="563.88" y1="50.8" x2="561.34" y2="50.8" width="0.1524" layer="91"/>
+<wire x1="576.58" y1="50.8" x2="574.04" y2="50.8" width="0.1524" layer="91"/>
 <pinref part="FB14" gate="G$1" pin="2"/>
 </segment>
 </net>
@@ -11525,6 +11623,54 @@ to GND here</text>
 <segment>
 <pinref part="R77" gate="G$1" pin="2"/>
 <pinref part="C142" gate="G$1" pin="1"/>
+</segment>
+</net>
+<net name="N$86" class="0">
+<segment>
+<pinref part="IC13" gate="G$1" pin="VOUT2"/>
+<wire x1="401.32" y1="251.46" x2="398.78" y2="251.46" width="0.1524" layer="91"/>
+<pinref part="C67" gate="G$1" pin="2"/>
+<wire x1="398.78" y1="254" x2="398.78" y2="251.46" width="0.1524" layer="91"/>
+</segment>
+</net>
+<net name="N$87" class="0">
+<segment>
+<pinref part="IC14" gate="G$1" pin="VOUT2"/>
+<wire x1="401.32" y1="220.98" x2="398.78" y2="220.98" width="0.1524" layer="91"/>
+<pinref part="C68" gate="G$1" pin="2"/>
+<wire x1="398.78" y1="223.52" x2="398.78" y2="220.98" width="0.1524" layer="91"/>
+</segment>
+</net>
+<net name="DAC_LDONPL" class="0">
+<segment>
+<pinref part="IC20" gate="G$1" pin="+IN"/>
+<wire x1="378.46" y1="195.58" x2="375.92" y2="195.58" width="0.1524" layer="91"/>
+<label x="375.92" y="195.58" size="1.27" layer="95" rot="R180" xref="yes"/>
+</segment>
+<segment>
+<pinref part="C78" gate="G$1" pin="1"/>
+<pinref part="IC13" gate="G$1" pin="NP2"/>
+<wire x1="449.58" y1="248.92" x2="447.04" y2="248.92" width="0.1524" layer="91"/>
+<wire x1="447.04" y1="248.92" x2="441.96" y2="248.92" width="0.1524" layer="91"/>
+<wire x1="447.04" y1="248.92" x2="447.04" y2="251.46" width="0.1524" layer="91"/>
+<junction x="447.04" y="248.92"/>
+<label x="447.04" y="251.46" size="1.27" layer="95" rot="R90" xref="yes"/>
+</segment>
+</net>
+<net name="DAC_LDONPR" class="0">
+<segment>
+<pinref part="IC21" gate="G$1" pin="+IN"/>
+<wire x1="378.46" y1="177.8" x2="375.92" y2="177.8" width="0.1524" layer="91"/>
+<label x="375.92" y="177.8" size="1.27" layer="95" rot="R180" xref="yes"/>
+</segment>
+<segment>
+<pinref part="C80" gate="G$1" pin="1"/>
+<pinref part="IC14" gate="G$1" pin="NP2"/>
+<wire x1="449.58" y1="218.44" x2="447.04" y2="218.44" width="0.1524" layer="91"/>
+<wire x1="447.04" y1="218.44" x2="441.96" y2="218.44" width="0.1524" layer="91"/>
+<wire x1="447.04" y1="218.44" x2="447.04" y2="220.98" width="0.1524" layer="91"/>
+<junction x="447.04" y="218.44"/>
+<label x="447.04" y="220.98" size="1.27" layer="95" rot="R90" xref="yes"/>
 </segment>
 </net>
 </nets>
@@ -11609,79 +11755,79 @@ to GND here</text>
 <approved hash="208,1,78.74,22.86,GND,sup,,,,"/>
 <approved hash="208,1,180.34,170.18,GND,sup,,,,"/>
 <approved hash="208,1,38.1,15.24,GND,sup,,,,"/>
-<approved hash="208,1,426.72,15.24,GND,sup,,,,"/>
-<approved hash="208,1,452.12,15.24,GND,sup,,,,"/>
-<approved hash="208,1,454.66,15.24,GND,sup,,,,"/>
+<approved hash="208,1,431.8,15.24,GND,sup,,,,"/>
 <approved hash="208,1,457.2,15.24,GND,sup,,,,"/>
-<approved hash="208,1,485.14,50.8,GND,sup,,,,"/>
-<approved hash="208,1,406.4,45.72,GND,sup,,,,"/>
-<approved hash="208,1,406.4,38.1,GND,sup,,,,"/>
-<approved hash="208,1,309.88,25.4,GND,sup,,,,"/>
-<approved hash="208,1,312.42,25.4,GND,sup,,,,"/>
-<approved hash="208,1,314.96,25.4,GND,sup,,,,"/>
-<approved hash="208,1,317.5,25.4,GND,sup,,,,"/>
-<approved hash="208,1,320.04,25.4,GND,sup,,,,"/>
-<approved hash="208,1,322.58,25.4,GND,sup,,,,"/>
-<approved hash="208,1,325.12,25.4,GND,sup,,,,"/>
-<approved hash="208,1,332.74,25.4,GND,out,,,,"/>
-<approved hash="208,1,332.74,25.4,GND,sup,,,,"/>
+<approved hash="208,1,459.74,15.24,GND,sup,,,,"/>
+<approved hash="208,1,462.28,15.24,GND,sup,,,,"/>
+<approved hash="208,1,490.22,50.8,GND,sup,,,,"/>
+<approved hash="208,1,411.48,45.72,GND,sup,,,,"/>
+<approved hash="208,1,411.48,38.1,GND,sup,,,,"/>
+<approved hash="208,1,309.88,22.86,GND,sup,,,,"/>
+<approved hash="208,1,312.42,22.86,GND,sup,,,,"/>
+<approved hash="208,1,314.96,22.86,GND,sup,,,,"/>
+<approved hash="208,1,317.5,22.86,GND,sup,,,,"/>
+<approved hash="208,1,320.04,22.86,GND,sup,,,,"/>
+<approved hash="208,1,322.58,22.86,GND,sup,,,,"/>
+<approved hash="208,1,325.12,22.86,GND,sup,,,,"/>
+<approved hash="208,1,332.74,22.86,GND,out,,,,"/>
+<approved hash="208,1,332.74,22.86,GND,sup,,,,"/>
+<approved hash="208,1,353.06,43.18,GND,sup,,,,"/>
 <approved hash="208,1,353.06,45.72,GND,sup,,,,"/>
-<approved hash="208,1,353.06,48.26,GND,sup,,,,"/>
+<approved hash="208,1,353.06,50.8,GND,sup,,,,"/>
 <approved hash="208,1,353.06,53.34,GND,sup,,,,"/>
 <approved hash="208,1,353.06,55.88,GND,sup,,,,"/>
-<approved hash="208,1,353.06,58.42,GND,sup,,,,"/>
-<approved hash="208,1,335.28,93.98,GND,sup,,,,"/>
-<approved hash="208,1,332.74,93.98,GND,sup,,,,"/>
-<approved hash="208,1,330.2,93.98,GND,sup,,,,"/>
-<approved hash="208,1,327.66,93.98,GND,sup,,,,"/>
-<approved hash="208,1,325.12,93.98,GND,sup,,,,"/>
-<approved hash="208,1,299.72,93.98,GND,sup,,,,"/>
-<approved hash="208,1,284.48,78.74,GND,sup,,,,"/>
-<approved hash="208,1,284.48,71.12,GND,sup,,,,"/>
+<approved hash="208,1,335.28,91.44,GND,sup,,,,"/>
+<approved hash="208,1,332.74,91.44,GND,sup,,,,"/>
+<approved hash="208,1,330.2,91.44,GND,sup,,,,"/>
+<approved hash="208,1,327.66,91.44,GND,sup,,,,"/>
+<approved hash="208,1,325.12,91.44,GND,sup,,,,"/>
+<approved hash="208,1,299.72,91.44,GND,sup,,,,"/>
+<approved hash="208,1,284.48,76.2,GND,sup,,,,"/>
 <approved hash="208,1,284.48,68.58,GND,sup,,,,"/>
 <approved hash="208,1,284.48,66.04,GND,sup,,,,"/>
 <approved hash="208,1,284.48,63.5,GND,sup,,,,"/>
-<approved hash="208,1,284.48,58.42,GND,sup,,,,"/>
-<approved hash="208,1,284.48,48.26,GND,sup,,,,"/>
+<approved hash="208,1,284.48,60.96,GND,sup,,,,"/>
+<approved hash="208,1,284.48,55.88,GND,sup,,,,"/>
 <approved hash="208,1,284.48,45.72,GND,sup,,,,"/>
-<approved hash="208,1,353.06,76.2,GND,sup,,,,"/>
+<approved hash="208,1,284.48,43.18,GND,sup,,,,"/>
 <approved hash="208,1,353.06,73.66,GND,sup,,,,"/>
 <approved hash="208,1,353.06,71.12,GND,sup,,,,"/>
 <approved hash="208,1,353.06,68.58,GND,sup,,,,"/>
 <approved hash="208,1,353.06,66.04,GND,sup,,,,"/>
 <approved hash="208,1,353.06,63.5,GND,sup,,,,"/>
 <approved hash="208,1,353.06,60.96,GND,sup,,,,"/>
-<approved hash="208,1,353.06,78.74,GND,sup,,,,"/>
-<approved hash="208,1,274.32,60.96,GND,sup,,,,"/>
-<approved hash="208,1,393.7,50.8,GND,sup,,,,"/>
-<approved hash="208,1,445.77,127,GND,sup,,,,"/>
+<approved hash="208,1,353.06,58.42,GND,sup,,,,"/>
+<approved hash="208,1,353.06,76.2,GND,sup,,,,"/>
+<approved hash="208,1,274.32,58.42,GND,sup,,,,"/>
+<approved hash="208,1,398.78,50.8,GND,sup,,,,"/>
+<approved hash="208,1,450.85,127,GND,sup,,,,"/>
 <approved hash="208,1,233.68,223.52,GND,sup,,,,"/>
 <approved hash="208,1,248.92,226.06,GND,sup,,,,"/>
-<approved hash="208,1,266.7,91.44,GND,sup,,,,"/>
-<approved hash="208,1,274.32,91.44,GND,sup,,,,"/>
-<approved hash="208,1,383.54,10.16,GND,sup,,,,"/>
-<approved hash="208,1,391.16,10.16,GND,sup,,,,"/>
-<approved hash="208,1,261.62,12.7,GND,sup,,,,"/>
-<approved hash="208,1,269.24,12.7,GND,sup,,,,"/>
-<approved hash="208,1,276.86,12.7,GND,sup,,,,"/>
-<approved hash="208,1,398.78,10.16,GND,sup,,,,"/>
+<approved hash="208,1,266.7,88.9,GND,sup,,,,"/>
+<approved hash="208,1,274.32,88.9,GND,sup,,,,"/>
+<approved hash="208,1,388.62,10.16,GND,sup,,,,"/>
+<approved hash="208,1,396.24,10.16,GND,sup,,,,"/>
+<approved hash="208,1,261.62,10.16,GND,sup,,,,"/>
+<approved hash="208,1,269.24,10.16,GND,sup,,,,"/>
+<approved hash="208,1,276.86,10.16,GND,sup,,,,"/>
+<approved hash="208,1,403.86,10.16,GND,sup,,,,"/>
 <approved hash="208,1,233.68,203.2,GND,sup,,,,"/>
 <approved hash="208,1,248.92,205.74,GND,sup,,,,"/>
 <approved hash="208,1,233.68,182.88,GND,sup,,,,"/>
 <approved hash="208,1,248.92,185.42,GND,sup,,,,"/>
 <approved hash="208,1,233.68,243.84,GND,sup,,,,"/>
 <approved hash="208,1,256.54,246.38,GND,sup,,,,"/>
-<approved hash="208,1,452.12,248.92,GND,sup,,,,"/>
+<approved hash="208,1,454.66,248.92,GND,sup,,,,"/>
 <approved hash="208,1,452.12,243.84,GND,sup,,,,"/>
-<approved hash="208,1,452.12,218.44,GND,sup,,,,"/>
+<approved hash="208,1,454.66,218.44,GND,sup,,,,"/>
 <approved hash="208,1,452.12,213.36,GND,sup,,,,"/>
 <approved hash="208,1,444.5,208.28,GND,sup,,,,"/>
 <approved hash="208,1,444.5,238.76,GND,sup,,,,"/>
 <approved hash="208,1,401.32,238.76,GND,sup,,,,"/>
 <approved hash="208,1,401.32,208.28,GND,sup,,,,"/>
 <approved hash="208,1,187.96,91.44,GND,sup,,,,"/>
-<approved hash="208,1,576.58,106.68,GND,sup,,,,"/>
-<approved hash="208,1,576.58,127,GND,sup,,,,"/>
+<approved hash="208,1,589.28,106.68,GND,sup,,,,"/>
+<approved hash="208,1,589.28,127,GND,sup,,,,"/>
 <approved hash="208,1,106.68,0,GND,sup,,,,"/>
 <approved hash="208,1,129.54,2.54,GND,sup,,,,"/>
 <approved hash="208,1,368.3,241.3,GND,sup,,,,"/>
@@ -11690,7 +11836,7 @@ to GND here</text>
 <approved hash="208,1,215.9,226.06,GND,sup,,,,"/>
 <approved hash="208,1,215.9,205.74,GND,sup,,,,"/>
 <approved hash="208,1,215.9,185.42,GND,sup,,,,"/>
-<approved hash="208,1,495.3,43.18,GND,sup,,,,"/>
+<approved hash="208,1,500.38,43.18,GND,sup,,,,"/>
 <approved hash="208,1,355.6,241.3,GND,sup,,,,"/>
 <approved hash="208,1,132.08,205.74,GND,sup,,,,"/>
 <approved hash="208,1,139.7,205.74,GND,sup,,,,"/>
@@ -11698,22 +11844,22 @@ to GND here</text>
 <approved hash="208,1,132.08,195.58,GND,sup,,,,"/>
 <approved hash="208,1,139.7,195.58,GND,sup,,,,"/>
 <approved hash="208,1,147.32,195.58,GND,sup,,,,"/>
-<approved hash="208,1,576.58,43.18,GND,sup,,,,"/>
-<approved hash="208,1,576.58,63.5,GND,sup,,,,"/>
-<approved hash="208,1,698.5,78.74,GND,sup,,,,"/>
+<approved hash="208,1,589.28,43.18,GND,sup,,,,"/>
+<approved hash="208,1,589.28,63.5,GND,sup,,,,"/>
+<approved hash="208,1,711.2,78.74,GND,sup,,,,"/>
 <approved hash="208,1,248.92,246.38,GND,sup,,,,"/>
-<approved hash="208,1,353.06,43.18,GND,sup,,,,"/>
+<approved hash="208,1,353.06,40.64,GND,sup,,,,"/>
 <approved hash="208,1,193.04,246.38,GND,sup,,,,"/>
 <approved hash="208,1,104.14,200.66,GND,sup,,,,"/>
-<approved hash="208,1,304.8,238.76,GND,sup,,,,"/>
-<approved hash="208,1,599.44,-7.62,GND,sup,,,,"/>
-<approved hash="208,1,607.06,-7.62,GND,sup,,,,"/>
-<approved hash="208,1,599.44,-17.78,GND,sup,,,,"/>
-<approved hash="208,1,607.06,-17.78,GND,sup,,,,"/>
-<approved hash="208,1,650.24,-5.08,GND,sup,,,,"/>
-<approved hash="208,1,657.86,-5.08,GND,sup,,,,"/>
-<approved hash="208,1,650.24,-15.24,GND,sup,,,,"/>
-<approved hash="208,1,657.86,-15.24,GND,sup,,,,"/>
+<approved hash="208,1,304.8,241.3,GND,sup,,,,"/>
+<approved hash="208,1,612.14,-7.62,GND,sup,,,,"/>
+<approved hash="208,1,619.76,-7.62,GND,sup,,,,"/>
+<approved hash="208,1,612.14,-17.78,GND,sup,,,,"/>
+<approved hash="208,1,619.76,-17.78,GND,sup,,,,"/>
+<approved hash="208,1,662.94,-5.08,GND,sup,,,,"/>
+<approved hash="208,1,670.56,-5.08,GND,sup,,,,"/>
+<approved hash="208,1,662.94,-15.24,GND,sup,,,,"/>
+<approved hash="208,1,670.56,-15.24,GND,sup,,,,"/>
 <approved hash="208,1,619.76,226.06,GND,sup,,,,"/>
 <approved hash="208,1,627.38,223.52,GND,sup,,,,"/>
 <approved hash="208,1,635,248.92,GND,sup,,,,"/>
@@ -11726,44 +11872,44 @@ to GND here</text>
 <approved hash="208,1,581.66,185.42,GND,sup,,,,"/>
 <approved hash="208,1,574.04,248.92,GND,sup,,,,"/>
 <approved hash="208,1,574.04,185.42,GND,sup,,,,"/>
-<approved hash="208,1,670.56,-5.08,GND,sup,,,,"/>
-<approved hash="208,1,678.18,-5.08,GND,sup,,,,"/>
-<approved hash="208,1,670.56,-15.24,GND,sup,,,,"/>
-<approved hash="208,1,678.18,-15.24,GND,sup,,,,"/>
+<approved hash="208,1,683.26,-5.08,GND,sup,,,,"/>
+<approved hash="208,1,690.88,-5.08,GND,sup,,,,"/>
+<approved hash="208,1,683.26,-15.24,GND,sup,,,,"/>
+<approved hash="208,1,690.88,-15.24,GND,sup,,,,"/>
 <approved hash="208,1,256.54,226.06,GND,sup,,,,"/>
 <approved hash="208,1,256.54,185.42,GND,sup,,,,"/>
 <approved hash="208,1,96.52,215.9,GND,sup,,,,"/>
-<approved hash="208,1,627.38,25.4,GND,sup,,,,"/>
-<approved hash="208,1,627.38,88.9,GND,sup,,,,"/>
+<approved hash="208,1,640.08,25.4,GND,sup,,,,"/>
+<approved hash="208,1,640.08,88.9,GND,sup,,,,"/>
 <approved hash="208,1,480.06,218.44,GND,sup,,,,"/>
-<approved hash="208,1,698.5,35.56,GND,sup,,,,"/>
-<approved hash="208,1,703.58,35.56,GND,sup,,,,"/>
+<approved hash="208,1,711.2,35.56,GND,sup,,,,"/>
+<approved hash="208,1,716.28,35.56,GND,sup,,,,"/>
 <approved hash="208,1,121.92,175.26,GND,sup,,,,"/>
 <approved hash="208,1,127,175.26,GND,sup,,,,"/>
-<approved hash="208,1,386.08,-17.78,GND,sup,,,,"/>
-<approved hash="208,1,381,-17.78,GND,sup,,,,"/>
 <approved hash="208,1,391.16,-17.78,GND,sup,,,,"/>
+<approved hash="208,1,386.08,-17.78,GND,sup,,,,"/>
 <approved hash="208,1,396.24,-17.78,GND,sup,,,,"/>
-<approved hash="208,1,472.44,5.08,GND,sup,,,,"/>
-<approved hash="208,1,307.34,99.06,GND,sup,,,,"/>
-<approved hash="208,1,307.34,109.22,GND,sup,,,,"/>
+<approved hash="208,1,401.32,-17.78,GND,sup,,,,"/>
+<approved hash="208,1,477.52,5.08,GND,sup,,,,"/>
+<approved hash="208,1,307.34,96.52,GND,sup,,,,"/>
+<approved hash="208,1,307.34,106.68,GND,sup,,,,"/>
 <approved hash="208,1,340.36,223.52,GND,sup,,,,"/>
-<approved hash="208,1,406.4,10.16,GND,sup,,,,"/>
-<approved hash="208,1,388.62,259.08,GND,sup,,,,"/>
-<approved hash="208,1,388.62,228.6,GND,sup,,,,"/>
+<approved hash="208,1,411.48,10.16,GND,sup,,,,"/>
+<approved hash="208,1,398.78,185.42,GND,sup,,,,"/>
+<approved hash="208,1,398.78,167.64,GND,sup,,,,"/>
 <approved hash="208,1,88.9,236.22,GND,sup,,,,"/>
 <approved hash="208,1,162.56,170.18,GND,sup,,,,"/>
 <approved hash="208,1,180.34,200.66,GND,sup,,,,"/>
 <approved hash="208,1,162.56,200.66,GND,sup,,,,"/>
-<approved hash="208,1,485.14,45.72,GND,sup,,,,"/>
+<approved hash="208,1,490.22,45.72,GND,sup,,,,"/>
 <approved hash="208,1,309.88,228.6,GND,sup,,,,"/>
 <approved hash="208,1,309.88,231.14,GND,sup,,,,"/>
-<approved hash="208,1,708.66,35.56,GND,sup,,,,"/>
-<approved hash="208,1,713.74,35.56,GND,sup,,,,"/>
-<approved hash="208,1,581.66,-7.62,GND,sup,,,,"/>
-<approved hash="208,1,589.28,-7.62,GND,sup,,,,"/>
-<approved hash="208,1,581.66,-17.78,GND,sup,,,,"/>
-<approved hash="208,1,589.28,-17.78,GND,sup,,,,"/>
+<approved hash="208,1,721.36,35.56,GND,sup,,,,"/>
+<approved hash="208,1,726.44,35.56,GND,sup,,,,"/>
+<approved hash="208,1,594.36,-7.62,GND,sup,,,,"/>
+<approved hash="208,1,601.98,-7.62,GND,sup,,,,"/>
+<approved hash="208,1,594.36,-17.78,GND,sup,,,,"/>
+<approved hash="208,1,601.98,-17.78,GND,sup,,,,"/>
 <approved hash="208,1,25.4,218.44,GND,sup,,,,"/>
 <approved hash="208,1,398.78,228.6,GND,sup,,,,"/>
 <approved hash="208,1,393.7,234.95,GND,sup,,,,"/>
@@ -11771,29 +11917,31 @@ to GND here</text>
 <approved hash="208,1,398.78,259.08,GND,sup,,,,"/>
 <approved hash="208,1,106.68,223.52,GND,sup,,,,"/>
 <approved hash="208,1,106.68,177.8,GND,sup,,,,"/>
-<approved hash="208,1,665.48,96.52,GND,sup,,,,"/>
-<approved hash="208,1,665.48,33.02,GND,sup,,,,"/>
+<approved hash="208,1,678.18,96.52,GND,sup,,,,"/>
+<approved hash="208,1,678.18,33.02,GND,sup,,,,"/>
 <approved hash="208,1,297.18,-12.7,GND,sup,,,,"/>
 <approved hash="208,1,297.18,-30.48,GND,sup,,,,"/>
 <approved hash="208,1,33.02,170.18,GND,sup,,,,"/>
 <approved hash="208,1,195.58,22.86,GND,sup,,,,"/>
 <approved hash="208,1,200.66,25.4,GND,sup,,,,"/>
 <approved hash="208,1,60.96,-7.62,GND,sup,,,,"/>
-<approved hash="208,1,454.66,5.08,GND,sup,,,,"/>
-<approved hash="208,1,591.82,43.18,GND,sup,,,,"/>
-<approved hash="208,1,591.82,63.5,GND,sup,,,,"/>
-<approved hash="208,1,591.82,106.68,GND,sup,,,,"/>
-<approved hash="208,1,591.82,127,GND,sup,,,,"/>
+<approved hash="208,1,459.74,5.08,GND,sup,,,,"/>
+<approved hash="208,1,604.52,43.18,GND,sup,,,,"/>
+<approved hash="208,1,604.52,63.5,GND,sup,,,,"/>
+<approved hash="208,1,604.52,106.68,GND,sup,,,,"/>
+<approved hash="208,1,604.52,127,GND,sup,,,,"/>
 <approved hash="208,1,546.1,185.42,GND,sup,,,,"/>
 <approved hash="208,1,546.1,248.92,GND,sup,,,,"/>
 <approved hash="208,1,642.62,248.92,GND,sup,,,,"/>
 <approved hash="208,1,642.62,185.42,GND,sup,,,,"/>
 <approved hash="208,1,91.44,86.36,GND,sup,,,,"/>
-<approved hash="208,1,698.5,15.24,GND,sup,,,,"/>
-<approved hash="208,1,703.58,15.24,GND,sup,,,,"/>
-<approved hash="208,1,365.76,40.64,GND,sup,,,,"/>
+<approved hash="208,1,711.2,15.24,GND,sup,,,,"/>
+<approved hash="208,1,716.28,15.24,GND,sup,,,,"/>
+<approved hash="208,1,365.76,38.1,GND,sup,,,,"/>
 <approved hash="208,1,180.34,20.32,GND,sup,,,,"/>
-<approved hash="208,1,309.88,238.76,GND,sup,,,,"/>
+<approved hash="208,1,350.52,200.66,GND,sup,,,,"/>
+<approved hash="208,1,358.14,200.66,GND,sup,,,,"/>
+<approved hash="208,1,309.88,236.22,GND,sup,,,,"/>
 <approved hash="206,1,325.12,-12.7,MCLK,,,,,"/>
 <approved hash="206,1,325.12,-30.48,MCLK,,,,,"/>
 <approved hash="106,1,154.94,7.62,STM_SWCLK,,,,,"/>
