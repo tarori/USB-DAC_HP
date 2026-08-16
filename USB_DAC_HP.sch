@@ -3777,8 +3777,8 @@ Source: http://www.rohm.com/products/databook/motor/pdf/bd623x_series-e.pdf</des
 <pin name="DSDR2" x="2.54" y="-33.02" length="middle" direction="in" rot="R90"/>
 <pin name="DCLK2" x="5.08" y="-33.02" length="middle" direction="in" rot="R90"/>
 <pin name="CSN" x="7.62" y="-33.02" length="middle" direction="in" rot="R90"/>
-<pin name="SCL" x="10.16" y="-33.02" length="middle" rot="R90"/>
-<pin name="SDA" x="12.7" y="-33.02" length="middle" rot="R90"/>
+<pin name="SCL/CCLK" x="10.16" y="-33.02" length="middle" rot="R90"/>
+<pin name="SDA/CDTI" x="12.7" y="-33.02" length="middle" rot="R90"/>
 <pin name="CDTO" x="15.24" y="-33.02" length="middle" direction="out" rot="R90"/>
 <pin name="DZFL" x="17.78" y="-33.02" length="middle" direction="out" rot="R90"/>
 <pin name="DZFR" x="20.32" y="-33.02" length="middle" direction="out" rot="R90"/>
@@ -4392,8 +4392,8 @@ Source: http://www.rohm.com/products/databook/motor/pdf/bd623x_series-e.pdf</des
 <connect gate="G$1" pin="PROG" pad="17"/>
 <connect gate="G$1" pin="PVDD" pad="58"/>
 <connect gate="G$1" pin="PVSS" pad="57 HT HT2"/>
-<connect gate="G$1" pin="SCL" pad="12"/>
-<connect gate="G$1" pin="SDA" pad="13"/>
+<connect gate="G$1" pin="SCL/CCLK" pad="12"/>
+<connect gate="G$1" pin="SDA/CDTI" pad="13"/>
 <connect gate="G$1" pin="SDATA" pad="3"/>
 <connect gate="G$1" pin="SDATA2" pad="5"/>
 <connect gate="G$1" pin="TST" pad="55"/>
@@ -5630,8 +5630,6 @@ Source: http://www.rohm.com/products/databook/motor/pdf/bd623x_series-e.pdf</des
 <part name="SUPPLY133" library="my_supply" deviceset="GND" device=""/>
 <part name="SUPPLY134" library="my_supply" deviceset="GND" device=""/>
 <part name="SUPPLY135" library="my_supply" deviceset="GND" device=""/>
-<part name="SUPPLY136" library="my_supply" deviceset="GND" device=""/>
-<part name="SUPPLY137" library="my_supply" deviceset="GND" device=""/>
 <part name="SUPPLY142" library="my_supply" deviceset="GND" device=""/>
 <part name="SUPPLY143" library="my_supply" deviceset="GND" device=""/>
 <part name="SUPPLY144" library="my_supply" deviceset="GND" device=""/>
@@ -5725,7 +5723,7 @@ Source: http://www.rohm.com/products/databook/motor/pdf/bd623x_series-e.pdf</des
 <part name="SUPPLY184" library="my_supply" deviceset="GND" device=""/>
 <part name="SUPPLY185" library="my_supply" deviceset="GND" device=""/>
 <part name="SUPPLY186" library="my_supply" deviceset="GND" device=""/>
-<part name="R29" library="my_rcl" deviceset="R" device="-1608" value="330"/>
+<part name="R29" library="my_rcl" deviceset="R" device="-1608" value="120"/>
 <part name="R27" library="my_rcl" deviceset="R" device="-1608" value="3.3k"/>
 <part name="SUPPLY54" library="my_supply" deviceset="GND" device=""/>
 <part name="R50" library="my_rcl" deviceset="R" device="-1608-3" value="180"/>
@@ -6047,7 +6045,7 @@ Source: http://www.rohm.com/products/databook/motor/pdf/bd623x_series-e.pdf</des
 <part name="TP9" library="my_connector" deviceset="TESTPIN" device="" value="GND"/>
 <part name="SUPPLY226" library="my_supply" deviceset="GND" device=""/>
 <part name="SUPPLY266" library="my_supply" deviceset="GND" device=""/>
-<part name="R76" library="my_rcl" deviceset="R" device="-1608" value="0"/>
+<part name="R76" library="my_rcl" deviceset="R" device="-1608" value="10k"/>
 <part name="SUPPLY141" library="my_supply" deviceset="GND" device=""/>
 <part name="FB11" library="my_rcl" deviceset="FB" device="-1608FB" value="FB"/>
 <part name="FB12" library="my_rcl" deviceset="FB" device="-1608FB" value="FB"/>
@@ -6072,6 +6070,12 @@ Source: http://www.rohm.com/products/databook/motor/pdf/bd623x_series-e.pdf</des
 <part name="C144" library="my_rcl" deviceset="C" device="-3225" value="10u"/>
 <part name="SUPPLY251" library="my_supply" deviceset="GND" device=""/>
 <part name="SUPPLY270" library="my_supply" deviceset="GND" device=""/>
+<part name="J4" library="my_rcl" deviceset="SJ-3" device="-1608" value="I2C/SPI"/>
+<part name="SUPPLY271" library="my_supply" deviceset="GND" device=""/>
+<part name="R78" library="my_rcl" deviceset="R" device="-1608" value="120"/>
+<part name="R79" library="my_rcl" deviceset="R" device="-1608" value="10k"/>
+<part name="SUPPLY136" library="my_supply" deviceset="GND" device=""/>
+<part name="R80" library="my_rcl" deviceset="R" device="-1608" value="10k"/>
 </parts>
 <sheets>
 <sheet>
@@ -6229,16 +6233,16 @@ to GND here</text>
 <attribute name="VALUE" x="33.02" y="62.23" size="1.778" layer="96"/>
 </instance>
 <instance part="R18" gate="G$1" x="152.4" y="119.38" smashed="yes" rot="R90">
-<attribute name="NAME" x="150.495" y="116.84" size="1.778" layer="95" rot="R90"/>
-<attribute name="VALUE" x="155.575" y="116.84" size="1.778" layer="96" rot="R90"/>
+<attribute name="NAME" x="163.195" y="114.3" size="1.778" layer="95" rot="R90"/>
+<attribute name="VALUE" x="163.195" y="119.38" size="1.778" layer="96" rot="R90"/>
 </instance>
 <instance part="R19" gate="G$1" x="157.48" y="119.38" smashed="yes" rot="R90">
-<attribute name="NAME" x="155.575" y="116.84" size="1.778" layer="95" rot="R90"/>
-<attribute name="VALUE" x="160.655" y="116.84" size="1.778" layer="96" rot="R90"/>
+<attribute name="NAME" x="165.735" y="114.3" size="1.778" layer="95" rot="R90"/>
+<attribute name="VALUE" x="165.735" y="119.38" size="1.778" layer="96" rot="R90"/>
 </instance>
 <instance part="R20" gate="G$1" x="160.02" y="119.38" smashed="yes" rot="R90">
-<attribute name="NAME" x="158.115" y="116.84" size="1.778" layer="95" rot="R90"/>
-<attribute name="VALUE" x="163.195" y="116.84" size="1.778" layer="96" rot="R90"/>
+<attribute name="NAME" x="168.275" y="114.3" size="1.778" layer="95" rot="R90"/>
+<attribute name="VALUE" x="168.275" y="119.38" size="1.778" layer="96" rot="R90"/>
 </instance>
 <instance part="CON2" gate="G$1" x="50.8" y="60.96" smashed="yes">
 <attribute name="NAME" x="45.72" y="69.85" size="1.778" layer="95"/>
@@ -6528,8 +6532,6 @@ to GND here</text>
 <instance part="SUPPLY133" gate="GND" x="317.5" y="20.32" smashed="yes"/>
 <instance part="SUPPLY134" gate="GND" x="320.04" y="20.32" smashed="yes"/>
 <instance part="SUPPLY135" gate="GND" x="322.58" y="20.32" smashed="yes"/>
-<instance part="SUPPLY136" gate="GND" x="325.12" y="20.32" smashed="yes"/>
-<instance part="SUPPLY137" gate="GND" x="332.74" y="20.32" smashed="yes"/>
 <instance part="SUPPLY142" gate="GND" x="355.6" y="43.18" smashed="yes" rot="R90"/>
 <instance part="SUPPLY143" gate="GND" x="355.6" y="45.72" smashed="yes" rot="R90"/>
 <instance part="SUPPLY144" gate="GND" x="355.6" y="50.8" smashed="yes" rot="R90"/>
@@ -7667,11 +7669,11 @@ to GND here</text>
 </instance>
 <instance part="SUPPLY226" gate="GND" x="711.2" y="12.7" smashed="yes"/>
 <instance part="SUPPLY266" gate="GND" x="716.28" y="12.7" smashed="yes"/>
-<instance part="R76" gate="G$1" x="360.68" y="38.1" smashed="yes">
+<instance part="R76" gate="G$1" x="363.22" y="38.1" smashed="yes">
 <attribute name="NAME" x="358.14" y="40.005" size="1.778" layer="95"/>
-<attribute name="VALUE" x="358.14" y="34.925" size="1.778" layer="96"/>
+<attribute name="VALUE" x="365.76" y="40.005" size="1.778" layer="96"/>
 </instance>
-<instance part="SUPPLY141" gate="GND" x="368.3" y="38.1" smashed="yes" rot="R90"/>
+<instance part="SUPPLY141" gate="GND" x="370.84" y="38.1" smashed="yes" rot="R90"/>
 <instance part="FB11" gate="G$1" x="568.96" y="119.38" smashed="yes" rot="R90">
 <attribute name="NAME" x="571.5" y="124.46" size="1.778" layer="95" rot="R180"/>
 <attribute name="VALUE" x="567.69" y="118.11" size="1.778" layer="96" rot="R180"/>
@@ -7748,6 +7750,24 @@ to GND here</text>
 </instance>
 <instance part="SUPPLY251" gate="GND" x="307.34" y="236.22" smashed="yes" rot="R270"/>
 <instance part="SUPPLY270" gate="GND" x="492.76" y="43.18" smashed="yes" rot="R90"/>
+<instance part="J4" gate="G$1" x="360.68" y="48.26" smashed="yes" rot="R270">
+<attribute name="NAME" x="363.22" y="50.8" size="1.778" layer="95" rot="R270"/>
+<attribute name="VALUE" x="365.76" y="52.07" size="1.778" layer="96" rot="R270"/>
+</instance>
+<instance part="SUPPLY271" gate="GND" x="360.68" y="43.18" smashed="yes"/>
+<instance part="R78" gate="G$1" x="363.22" y="33.02" smashed="yes">
+<attribute name="NAME" x="358.14" y="29.845" size="1.778" layer="95"/>
+<attribute name="VALUE" x="365.76" y="29.845" size="1.778" layer="96"/>
+</instance>
+<instance part="R79" gate="G$1" x="332.74" y="15.24" smashed="yes" rot="MR90">
+<attribute name="NAME" x="334.645" y="8.89" size="1.778" layer="95" rot="MR90"/>
+<attribute name="VALUE" x="334.645" y="15.24" size="1.778" layer="96" rot="MR90"/>
+</instance>
+<instance part="SUPPLY136" gate="GND" x="332.74" y="7.62" smashed="yes"/>
+<instance part="R80" gate="G$1" x="322.58" y="10.16" smashed="yes" rot="R90">
+<attribute name="NAME" x="320.675" y="3.81" size="1.778" layer="95" rot="R90"/>
+<attribute name="VALUE" x="320.675" y="10.16" size="1.778" layer="96" rot="R90"/>
+</instance>
 </instances>
 <busses>
 </busses>
@@ -8003,14 +8023,6 @@ to GND here</text>
 <segment>
 <pinref part="IC11" gate="G$1" pin="DCLK2"/>
 <pinref part="SUPPLY135" gate="GND" pin="GND"/>
-</segment>
-<segment>
-<pinref part="IC11" gate="G$1" pin="CSN"/>
-<pinref part="SUPPLY136" gate="GND" pin="GND"/>
-</segment>
-<segment>
-<pinref part="IC11" gate="G$1" pin="CDTO"/>
-<pinref part="SUPPLY137" gate="GND" pin="GND"/>
 </segment>
 <segment>
 <pinref part="IC11" gate="G$1" pin="CAD0"/>
@@ -8795,6 +8807,14 @@ to GND here</text>
 <pinref part="IC15" gate="G$1" pin="INVL"/>
 <pinref part="SUPPLY270" gate="GND" pin="GND"/>
 </segment>
+<segment>
+<pinref part="J4" gate="G$1" pin="3"/>
+<pinref part="SUPPLY271" gate="GND" pin="GND"/>
+</segment>
+<segment>
+<pinref part="R79" gate="G$1" pin="1"/>
+<pinref part="SUPPLY136" gate="GND" pin="GND"/>
+</segment>
 </net>
 <net name="USB_VBUS" class="0">
 <segment>
@@ -9119,7 +9139,7 @@ to GND here</text>
 <junction x="200.66" y="83.82"/>
 </segment>
 <segment>
-<pinref part="IC11" gate="G$1" pin="SCL"/>
+<pinref part="IC11" gate="G$1" pin="SCL/CCLK"/>
 <wire x1="327.66" y1="22.86" x2="327.66" y2="20.32" width="0.1524" layer="91"/>
 <label x="327.66" y="20.32" size="1.27" layer="95" rot="R270" xref="yes"/>
 </segment>
@@ -9135,7 +9155,7 @@ to GND here</text>
 <junction x="193.04" y="81.28"/>
 </segment>
 <segment>
-<pinref part="IC11" gate="G$1" pin="SDA"/>
+<pinref part="IC11" gate="G$1" pin="SDA/CDTI"/>
 <wire x1="330.2" y1="22.86" x2="330.2" y2="20.32" width="0.1524" layer="91"/>
 <label x="330.2" y="20.32" size="1.27" layer="95" rot="R270" xref="yes"/>
 </segment>
@@ -9758,11 +9778,6 @@ to GND here</text>
 <label x="281.94" y="40.64" size="1.27" layer="95" rot="R180" xref="yes"/>
 </segment>
 <segment>
-<pinref part="IC11" gate="G$1" pin="I2C"/>
-<wire x1="353.06" y1="48.26" x2="355.6" y2="48.26" width="0.1524" layer="91"/>
-<label x="355.6" y="48.26" size="1.27" layer="95" xref="yes"/>
-</segment>
-<segment>
 <pinref part="C43" gate="G$1" pin="1"/>
 <wire x1="261.62" y1="15.24" x2="261.62" y2="17.78" width="0.1524" layer="91"/>
 <label x="261.62" y="17.78" size="1.27" layer="95" rot="R90" xref="yes"/>
@@ -9784,6 +9799,16 @@ to GND here</text>
 <pinref part="C42" gate="G$1" pin="1"/>
 <wire x1="256.54" y1="190.5" x2="256.54" y2="193.04" width="0.1524" layer="91"/>
 <junction x="256.54" y="193.04"/>
+</segment>
+<segment>
+<wire x1="360.68" y1="50.8" x2="360.68" y2="53.34" width="0.1524" layer="91"/>
+<label x="360.68" y="53.34" size="1.27" layer="95" rot="R90" xref="yes"/>
+<pinref part="J4" gate="G$1" pin="1"/>
+</segment>
+<segment>
+<pinref part="R80" gate="G$1" pin="1"/>
+<wire x1="322.58" y1="5.08" x2="322.58" y2="2.54" width="0.1524" layer="91"/>
+<label x="322.58" y="2.54" size="1.27" layer="95" xref="yes"/>
 </segment>
 </net>
 <net name="DMOD_+1V2" class="0">
@@ -10925,6 +10950,11 @@ to GND here</text>
 <wire x1="127" y1="109.22" x2="127" y2="111.76" width="0.1524" layer="91"/>
 <label x="127" y="111.76" size="1.27" layer="95" rot="R90" xref="yes"/>
 </segment>
+<segment>
+<pinref part="R78" gate="G$1" pin="2"/>
+<wire x1="368.3" y1="33.02" x2="370.84" y2="33.02" width="0.1524" layer="91"/>
+<label x="370.84" y="33.02" size="1.27" layer="95" xref="yes"/>
+</segment>
 </net>
 <net name="N$55" class="0">
 <segment>
@@ -11570,8 +11600,13 @@ to GND here</text>
 <segment>
 <pinref part="R76" gate="G$1" pin="1"/>
 <pinref part="IC11" gate="G$1" pin="PROG"/>
-<wire x1="355.6" y1="38.1" x2="353.06" y2="38.1" width="0.1524" layer="91"/>
+<wire x1="358.14" y1="38.1" x2="355.6" y2="38.1" width="0.1524" layer="91"/>
 <label x="353.06" y="38.1" size="1.27" layer="95" rot="MR180"/>
+<pinref part="R78" gate="G$1" pin="1"/>
+<wire x1="355.6" y1="38.1" x2="353.06" y2="38.1" width="0.1524" layer="91"/>
+<wire x1="358.14" y1="33.02" x2="355.6" y2="33.02" width="0.1524" layer="91"/>
+<wire x1="355.6" y1="33.02" x2="355.6" y2="38.1" width="0.1524" layer="91"/>
+<junction x="355.6" y="38.1"/>
 </segment>
 </net>
 <net name="N$20" class="0">
@@ -11673,6 +11708,38 @@ to GND here</text>
 <label x="447.04" y="220.98" size="1.27" layer="95" rot="R90" xref="yes"/>
 </segment>
 </net>
+<net name="N$4" class="0">
+<segment>
+<pinref part="J4" gate="G$1" pin="2"/>
+<pinref part="IC11" gate="G$1" pin="I2C"/>
+<wire x1="358.14" y1="48.26" x2="353.06" y2="48.26" width="0.1524" layer="91"/>
+</segment>
+</net>
+<net name="SPI_CSN" class="0">
+<segment>
+<pinref part="IC11" gate="G$1" pin="CSN"/>
+<wire x1="325.12" y1="22.86" x2="325.12" y2="17.78" width="0.1524" layer="91"/>
+<label x="325.12" y="15.24" size="1.27" layer="95" rot="R270" xref="yes"/>
+<pinref part="R80" gate="G$1" pin="2"/>
+<wire x1="325.12" y1="17.78" x2="325.12" y2="15.24" width="0.1524" layer="91"/>
+<wire x1="322.58" y1="15.24" x2="322.58" y2="17.78" width="0.1524" layer="91"/>
+<wire x1="322.58" y1="17.78" x2="325.12" y2="17.78" width="0.1524" layer="91"/>
+<junction x="325.12" y="17.78"/>
+</segment>
+<segment>
+<pinref part="IC5" gate="G$1" pin="RDR5"/>
+<wire x1="149.86" y1="109.22" x2="149.86" y2="111.76" width="0.1524" layer="91"/>
+<label x="149.86" y="111.76" size="1.27" layer="95" rot="R90" xref="yes"/>
+</segment>
+</net>
+<net name="SPI_SDO" class="0">
+<segment>
+<pinref part="IC11" gate="G$1" pin="CDTO"/>
+<wire x1="332.74" y1="22.86" x2="332.74" y2="20.32" width="0.1524" layer="91"/>
+<pinref part="R79" gate="G$1" pin="2"/>
+<label x="332.74" y="20.32" size="1.27" layer="95"/>
+</segment>
+</net>
 </nets>
 </sheet>
 </sheets>
@@ -11706,242 +11773,6 @@ to GND here</text>
 <approved hash="208,1,160.02,256.54,+5V,sup,,,,"/>
 <approved hash="208,1,25.4,231.14,+5V,sup,,,,"/>
 <approved hash="208,1,33.02,175.26,+5V,sup,,,,"/>
-<approved hash="208,1,106.68,78.74,GND,sup,,,,"/>
-<approved hash="208,1,129.54,40.64,GND,sup,,,,"/>
-<approved hash="208,1,142.24,40.64,GND,sup,,,,"/>
-<approved hash="208,1,175.26,60.96,GND,sup,,,,"/>
-<approved hash="208,1,175.26,73.66,GND,sup,,,,"/>
-<approved hash="208,1,144.78,109.22,GND,sup,,,,"/>
-<approved hash="208,1,134.62,109.22,GND,sup,,,,"/>
-<approved hash="208,1,71.12,-7.62,GND,sup,,,,"/>
-<approved hash="208,1,81.28,-7.62,GND,sup,,,,"/>
-<approved hash="208,1,81.28,127,GND,sup,,,,"/>
-<approved hash="208,1,86.36,127,GND,sup,,,,"/>
-<approved hash="208,1,91.44,127,GND,sup,,,,"/>
-<approved hash="208,1,96.52,127,GND,sup,,,,"/>
-<approved hash="208,1,101.6,127,GND,sup,,,,"/>
-<approved hash="208,1,40.64,101.6,GND,sup,,,,"/>
-<approved hash="208,1,45.72,96.52,GND,sup,,,,"/>
-<approved hash="208,1,50.8,96.52,GND,sup,,,,"/>
-<approved hash="208,1,129.54,243.84,GND,sup,,,,"/>
-<approved hash="208,1,144.78,248.92,GND,sup,,,,"/>
-<approved hash="208,1,43.18,60.96,GND,sup,,,,"/>
-<approved hash="208,1,287.02,-12.7,GND,sup,,,,"/>
-<approved hash="208,1,106.68,127,GND,sup,,,,"/>
-<approved hash="208,1,203.2,246.38,GND,sup,,,,"/>
-<approved hash="208,1,45.72,248.92,GND,sup,,,,"/>
-<approved hash="208,1,76.2,238.76,GND,sup,,,,"/>
-<approved hash="208,1,40.64,246.38,GND,sup,,,,"/>
-<approved hash="208,1,96.52,246.38,GND,sup,,,,"/>
-<approved hash="208,1,523.24,226.06,GND,sup,,,,"/>
-<approved hash="208,1,530.86,223.52,GND,sup,,,,"/>
-<approved hash="208,1,538.48,248.92,GND,sup,,,,"/>
-<approved hash="208,1,523.24,208.28,GND,sup,,,,"/>
-<approved hash="208,1,530.86,210.82,GND,sup,,,,"/>
-<approved hash="208,1,538.48,185.42,GND,sup,,,,"/>
-<approved hash="208,1,88.9,17.78,GND,sup,,,,"/>
-<approved hash="208,1,96.52,20.32,GND,sup,,,,"/>
-<approved hash="208,1,513.08,203.2,GND,sup,,,,"/>
-<approved hash="208,1,513.08,228.6,GND,sup,,,,"/>
-<approved hash="208,1,45.72,243.84,GND,sup,,,,"/>
-<approved hash="208,1,104.14,246.38,GND,sup,,,,"/>
-<approved hash="208,1,50.8,-7.62,GND,sup,,,,"/>
-<approved hash="208,1,474.98,185.42,GND,sup,,,,"/>
-<approved hash="208,1,474.98,248.92,GND,sup,,,,"/>
-<approved hash="208,1,111.76,127,GND,sup,,,,"/>
-<approved hash="208,1,482.6,185.42,GND,sup,,,,"/>
-<approved hash="208,1,482.6,248.92,GND,sup,,,,"/>
-<approved hash="208,1,68.58,22.86,GND,sup,,,,"/>
-<approved hash="208,1,78.74,22.86,GND,sup,,,,"/>
-<approved hash="208,1,180.34,170.18,GND,sup,,,,"/>
-<approved hash="208,1,38.1,15.24,GND,sup,,,,"/>
-<approved hash="208,1,431.8,15.24,GND,sup,,,,"/>
-<approved hash="208,1,457.2,15.24,GND,sup,,,,"/>
-<approved hash="208,1,459.74,15.24,GND,sup,,,,"/>
-<approved hash="208,1,462.28,15.24,GND,sup,,,,"/>
-<approved hash="208,1,490.22,50.8,GND,sup,,,,"/>
-<approved hash="208,1,411.48,45.72,GND,sup,,,,"/>
-<approved hash="208,1,411.48,38.1,GND,sup,,,,"/>
-<approved hash="208,1,309.88,22.86,GND,sup,,,,"/>
-<approved hash="208,1,312.42,22.86,GND,sup,,,,"/>
-<approved hash="208,1,314.96,22.86,GND,sup,,,,"/>
-<approved hash="208,1,317.5,22.86,GND,sup,,,,"/>
-<approved hash="208,1,320.04,22.86,GND,sup,,,,"/>
-<approved hash="208,1,322.58,22.86,GND,sup,,,,"/>
-<approved hash="208,1,325.12,22.86,GND,sup,,,,"/>
-<approved hash="208,1,332.74,22.86,GND,out,,,,"/>
-<approved hash="208,1,332.74,22.86,GND,sup,,,,"/>
-<approved hash="208,1,353.06,43.18,GND,sup,,,,"/>
-<approved hash="208,1,353.06,45.72,GND,sup,,,,"/>
-<approved hash="208,1,353.06,50.8,GND,sup,,,,"/>
-<approved hash="208,1,353.06,53.34,GND,sup,,,,"/>
-<approved hash="208,1,353.06,55.88,GND,sup,,,,"/>
-<approved hash="208,1,335.28,91.44,GND,sup,,,,"/>
-<approved hash="208,1,332.74,91.44,GND,sup,,,,"/>
-<approved hash="208,1,330.2,91.44,GND,sup,,,,"/>
-<approved hash="208,1,327.66,91.44,GND,sup,,,,"/>
-<approved hash="208,1,325.12,91.44,GND,sup,,,,"/>
-<approved hash="208,1,299.72,91.44,GND,sup,,,,"/>
-<approved hash="208,1,284.48,76.2,GND,sup,,,,"/>
-<approved hash="208,1,284.48,68.58,GND,sup,,,,"/>
-<approved hash="208,1,284.48,66.04,GND,sup,,,,"/>
-<approved hash="208,1,284.48,63.5,GND,sup,,,,"/>
-<approved hash="208,1,284.48,60.96,GND,sup,,,,"/>
-<approved hash="208,1,284.48,55.88,GND,sup,,,,"/>
-<approved hash="208,1,284.48,45.72,GND,sup,,,,"/>
-<approved hash="208,1,284.48,43.18,GND,sup,,,,"/>
-<approved hash="208,1,353.06,73.66,GND,sup,,,,"/>
-<approved hash="208,1,353.06,71.12,GND,sup,,,,"/>
-<approved hash="208,1,353.06,68.58,GND,sup,,,,"/>
-<approved hash="208,1,353.06,66.04,GND,sup,,,,"/>
-<approved hash="208,1,353.06,63.5,GND,sup,,,,"/>
-<approved hash="208,1,353.06,60.96,GND,sup,,,,"/>
-<approved hash="208,1,353.06,58.42,GND,sup,,,,"/>
-<approved hash="208,1,353.06,76.2,GND,sup,,,,"/>
-<approved hash="208,1,274.32,58.42,GND,sup,,,,"/>
-<approved hash="208,1,398.78,50.8,GND,sup,,,,"/>
-<approved hash="208,1,450.85,127,GND,sup,,,,"/>
-<approved hash="208,1,233.68,223.52,GND,sup,,,,"/>
-<approved hash="208,1,248.92,226.06,GND,sup,,,,"/>
-<approved hash="208,1,266.7,88.9,GND,sup,,,,"/>
-<approved hash="208,1,274.32,88.9,GND,sup,,,,"/>
-<approved hash="208,1,388.62,10.16,GND,sup,,,,"/>
-<approved hash="208,1,396.24,10.16,GND,sup,,,,"/>
-<approved hash="208,1,261.62,10.16,GND,sup,,,,"/>
-<approved hash="208,1,269.24,10.16,GND,sup,,,,"/>
-<approved hash="208,1,276.86,10.16,GND,sup,,,,"/>
-<approved hash="208,1,403.86,10.16,GND,sup,,,,"/>
-<approved hash="208,1,233.68,203.2,GND,sup,,,,"/>
-<approved hash="208,1,248.92,205.74,GND,sup,,,,"/>
-<approved hash="208,1,233.68,182.88,GND,sup,,,,"/>
-<approved hash="208,1,248.92,185.42,GND,sup,,,,"/>
-<approved hash="208,1,233.68,243.84,GND,sup,,,,"/>
-<approved hash="208,1,256.54,246.38,GND,sup,,,,"/>
-<approved hash="208,1,454.66,248.92,GND,sup,,,,"/>
-<approved hash="208,1,452.12,243.84,GND,sup,,,,"/>
-<approved hash="208,1,454.66,218.44,GND,sup,,,,"/>
-<approved hash="208,1,452.12,213.36,GND,sup,,,,"/>
-<approved hash="208,1,444.5,208.28,GND,sup,,,,"/>
-<approved hash="208,1,444.5,238.76,GND,sup,,,,"/>
-<approved hash="208,1,401.32,238.76,GND,sup,,,,"/>
-<approved hash="208,1,401.32,208.28,GND,sup,,,,"/>
-<approved hash="208,1,187.96,91.44,GND,sup,,,,"/>
-<approved hash="208,1,589.28,106.68,GND,sup,,,,"/>
-<approved hash="208,1,589.28,127,GND,sup,,,,"/>
-<approved hash="208,1,106.68,0,GND,sup,,,,"/>
-<approved hash="208,1,129.54,2.54,GND,sup,,,,"/>
-<approved hash="208,1,368.3,241.3,GND,sup,,,,"/>
-<approved hash="208,1,368.3,210.82,GND,sup,,,,"/>
-<approved hash="208,1,347.98,241.3,GND,sup,,,,"/>
-<approved hash="208,1,215.9,226.06,GND,sup,,,,"/>
-<approved hash="208,1,215.9,205.74,GND,sup,,,,"/>
-<approved hash="208,1,215.9,185.42,GND,sup,,,,"/>
-<approved hash="208,1,500.38,43.18,GND,sup,,,,"/>
-<approved hash="208,1,355.6,241.3,GND,sup,,,,"/>
-<approved hash="208,1,132.08,205.74,GND,sup,,,,"/>
-<approved hash="208,1,139.7,205.74,GND,sup,,,,"/>
-<approved hash="208,1,147.32,205.74,GND,sup,,,,"/>
-<approved hash="208,1,132.08,195.58,GND,sup,,,,"/>
-<approved hash="208,1,139.7,195.58,GND,sup,,,,"/>
-<approved hash="208,1,147.32,195.58,GND,sup,,,,"/>
-<approved hash="208,1,589.28,43.18,GND,sup,,,,"/>
-<approved hash="208,1,589.28,63.5,GND,sup,,,,"/>
-<approved hash="208,1,711.2,78.74,GND,sup,,,,"/>
-<approved hash="208,1,248.92,246.38,GND,sup,,,,"/>
-<approved hash="208,1,353.06,40.64,GND,sup,,,,"/>
-<approved hash="208,1,193.04,246.38,GND,sup,,,,"/>
-<approved hash="208,1,104.14,200.66,GND,sup,,,,"/>
-<approved hash="208,1,304.8,241.3,GND,sup,,,,"/>
-<approved hash="208,1,612.14,-7.62,GND,sup,,,,"/>
-<approved hash="208,1,619.76,-7.62,GND,sup,,,,"/>
-<approved hash="208,1,612.14,-17.78,GND,sup,,,,"/>
-<approved hash="208,1,619.76,-17.78,GND,sup,,,,"/>
-<approved hash="208,1,662.94,-5.08,GND,sup,,,,"/>
-<approved hash="208,1,670.56,-5.08,GND,sup,,,,"/>
-<approved hash="208,1,662.94,-15.24,GND,sup,,,,"/>
-<approved hash="208,1,670.56,-15.24,GND,sup,,,,"/>
-<approved hash="208,1,619.76,226.06,GND,sup,,,,"/>
-<approved hash="208,1,627.38,223.52,GND,sup,,,,"/>
-<approved hash="208,1,635,248.92,GND,sup,,,,"/>
-<approved hash="208,1,619.76,208.28,GND,sup,,,,"/>
-<approved hash="208,1,627.38,210.82,GND,sup,,,,"/>
-<approved hash="208,1,635,185.42,GND,sup,,,,"/>
-<approved hash="208,1,609.6,203.2,GND,sup,,,,"/>
-<approved hash="208,1,609.6,228.6,GND,sup,,,,"/>
-<approved hash="208,1,581.66,248.92,GND,sup,,,,"/>
-<approved hash="208,1,581.66,185.42,GND,sup,,,,"/>
-<approved hash="208,1,574.04,248.92,GND,sup,,,,"/>
-<approved hash="208,1,574.04,185.42,GND,sup,,,,"/>
-<approved hash="208,1,683.26,-5.08,GND,sup,,,,"/>
-<approved hash="208,1,690.88,-5.08,GND,sup,,,,"/>
-<approved hash="208,1,683.26,-15.24,GND,sup,,,,"/>
-<approved hash="208,1,690.88,-15.24,GND,sup,,,,"/>
-<approved hash="208,1,256.54,226.06,GND,sup,,,,"/>
-<approved hash="208,1,256.54,185.42,GND,sup,,,,"/>
-<approved hash="208,1,96.52,215.9,GND,sup,,,,"/>
-<approved hash="208,1,640.08,25.4,GND,sup,,,,"/>
-<approved hash="208,1,640.08,88.9,GND,sup,,,,"/>
-<approved hash="208,1,480.06,218.44,GND,sup,,,,"/>
-<approved hash="208,1,711.2,35.56,GND,sup,,,,"/>
-<approved hash="208,1,716.28,35.56,GND,sup,,,,"/>
-<approved hash="208,1,121.92,175.26,GND,sup,,,,"/>
-<approved hash="208,1,127,175.26,GND,sup,,,,"/>
-<approved hash="208,1,391.16,-17.78,GND,sup,,,,"/>
-<approved hash="208,1,386.08,-17.78,GND,sup,,,,"/>
-<approved hash="208,1,396.24,-17.78,GND,sup,,,,"/>
-<approved hash="208,1,401.32,-17.78,GND,sup,,,,"/>
-<approved hash="208,1,477.52,5.08,GND,sup,,,,"/>
-<approved hash="208,1,307.34,96.52,GND,sup,,,,"/>
-<approved hash="208,1,307.34,106.68,GND,sup,,,,"/>
-<approved hash="208,1,340.36,223.52,GND,sup,,,,"/>
-<approved hash="208,1,411.48,10.16,GND,sup,,,,"/>
-<approved hash="208,1,398.78,185.42,GND,sup,,,,"/>
-<approved hash="208,1,398.78,167.64,GND,sup,,,,"/>
-<approved hash="208,1,88.9,236.22,GND,sup,,,,"/>
-<approved hash="208,1,162.56,170.18,GND,sup,,,,"/>
-<approved hash="208,1,180.34,200.66,GND,sup,,,,"/>
-<approved hash="208,1,162.56,200.66,GND,sup,,,,"/>
-<approved hash="208,1,490.22,45.72,GND,sup,,,,"/>
-<approved hash="208,1,309.88,228.6,GND,sup,,,,"/>
-<approved hash="208,1,309.88,231.14,GND,sup,,,,"/>
-<approved hash="208,1,721.36,35.56,GND,sup,,,,"/>
-<approved hash="208,1,726.44,35.56,GND,sup,,,,"/>
-<approved hash="208,1,594.36,-7.62,GND,sup,,,,"/>
-<approved hash="208,1,601.98,-7.62,GND,sup,,,,"/>
-<approved hash="208,1,594.36,-17.78,GND,sup,,,,"/>
-<approved hash="208,1,601.98,-17.78,GND,sup,,,,"/>
-<approved hash="208,1,25.4,218.44,GND,sup,,,,"/>
-<approved hash="208,1,398.78,228.6,GND,sup,,,,"/>
-<approved hash="208,1,393.7,234.95,GND,sup,,,,"/>
-<approved hash="208,1,393.7,203.2,GND,sup,,,,"/>
-<approved hash="208,1,398.78,259.08,GND,sup,,,,"/>
-<approved hash="208,1,106.68,223.52,GND,sup,,,,"/>
-<approved hash="208,1,106.68,177.8,GND,sup,,,,"/>
-<approved hash="208,1,678.18,96.52,GND,sup,,,,"/>
-<approved hash="208,1,678.18,33.02,GND,sup,,,,"/>
-<approved hash="208,1,297.18,-12.7,GND,sup,,,,"/>
-<approved hash="208,1,297.18,-30.48,GND,sup,,,,"/>
-<approved hash="208,1,33.02,170.18,GND,sup,,,,"/>
-<approved hash="208,1,195.58,22.86,GND,sup,,,,"/>
-<approved hash="208,1,200.66,25.4,GND,sup,,,,"/>
-<approved hash="208,1,60.96,-7.62,GND,sup,,,,"/>
-<approved hash="208,1,459.74,5.08,GND,sup,,,,"/>
-<approved hash="208,1,604.52,43.18,GND,sup,,,,"/>
-<approved hash="208,1,604.52,63.5,GND,sup,,,,"/>
-<approved hash="208,1,604.52,106.68,GND,sup,,,,"/>
-<approved hash="208,1,604.52,127,GND,sup,,,,"/>
-<approved hash="208,1,546.1,185.42,GND,sup,,,,"/>
-<approved hash="208,1,546.1,248.92,GND,sup,,,,"/>
-<approved hash="208,1,642.62,248.92,GND,sup,,,,"/>
-<approved hash="208,1,642.62,185.42,GND,sup,,,,"/>
-<approved hash="208,1,91.44,86.36,GND,sup,,,,"/>
-<approved hash="208,1,711.2,15.24,GND,sup,,,,"/>
-<approved hash="208,1,716.28,15.24,GND,sup,,,,"/>
-<approved hash="208,1,365.76,38.1,GND,sup,,,,"/>
-<approved hash="208,1,180.34,20.32,GND,sup,,,,"/>
-<approved hash="208,1,350.52,200.66,GND,sup,,,,"/>
-<approved hash="208,1,358.14,200.66,GND,sup,,,,"/>
-<approved hash="208,1,309.88,236.22,GND,sup,,,,"/>
 <approved hash="206,1,325.12,-12.7,MCLK,,,,,"/>
 <approved hash="206,1,325.12,-30.48,MCLK,,,,,"/>
 <approved hash="106,1,154.94,7.62,STM_SWCLK,,,,,"/>
