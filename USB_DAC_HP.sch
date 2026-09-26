@@ -8,34 +8,34 @@
 </settings>
 <grid distance="0.05" unitdist="inch" unit="inch" style="lines" multiple="2" display="yes" altdistance="0.01" altunitdist="inch" altunit="inch"/>
 <layers>
-<layer number="1" name="Top" color="4" fill="1" visible="no" active="no"/>
-<layer number="2" name="Route2" color="16" fill="1" visible="no" active="no"/>
-<layer number="3" name="Route3" color="17" fill="1" visible="no" active="no"/>
-<layer number="4" name="Route4" color="18" fill="1" visible="no" active="no"/>
-<layer number="5" name="Route5" color="19" fill="1" visible="no" active="no"/>
-<layer number="6" name="Route6" color="25" fill="1" visible="no" active="no"/>
-<layer number="7" name="Route7" color="26" fill="1" visible="no" active="no"/>
-<layer number="8" name="Route8" color="27" fill="1" visible="no" active="no"/>
-<layer number="9" name="Route9" color="28" fill="1" visible="no" active="no"/>
-<layer number="10" name="Route10" color="29" fill="1" visible="no" active="no"/>
-<layer number="11" name="Route11" color="30" fill="1" visible="no" active="no"/>
-<layer number="12" name="Route12" color="20" fill="1" visible="no" active="no"/>
-<layer number="13" name="Route13" color="21" fill="1" visible="no" active="no"/>
-<layer number="14" name="Route14" color="22" fill="1" visible="no" active="no"/>
-<layer number="15" name="Route15" color="23" fill="1" visible="no" active="no"/>
-<layer number="16" name="Bottom" color="1" fill="1" visible="no" active="no"/>
-<layer number="17" name="Pads" color="2" fill="1" visible="no" active="no"/>
-<layer number="18" name="Vias" color="2" fill="1" visible="no" active="no"/>
-<layer number="19" name="Unrouted" color="6" fill="1" visible="no" active="no"/>
-<layer number="20" name="Dimension" color="24" fill="1" visible="no" active="no"/>
-<layer number="21" name="tPlace" color="7" fill="1" visible="no" active="no"/>
-<layer number="22" name="bPlace" color="7" fill="1" visible="no" active="no"/>
-<layer number="23" name="tOrigins" color="15" fill="1" visible="no" active="no"/>
-<layer number="24" name="bOrigins" color="15" fill="1" visible="no" active="no"/>
-<layer number="25" name="tNames" color="7" fill="1" visible="no" active="no"/>
-<layer number="26" name="bNames" color="7" fill="1" visible="no" active="no"/>
-<layer number="27" name="tValues" color="7" fill="1" visible="no" active="no"/>
-<layer number="28" name="bValues" color="7" fill="1" visible="no" active="no"/>
+<layer number="1" name="Top" color="4" fill="1" visible="yes" active="no"/>
+<layer number="2" name="Route2" color="16" fill="1" visible="yes" active="no"/>
+<layer number="3" name="Route3" color="17" fill="1" visible="yes" active="no"/>
+<layer number="4" name="Route4" color="18" fill="1" visible="yes" active="no"/>
+<layer number="5" name="Route5" color="19" fill="1" visible="yes" active="no"/>
+<layer number="6" name="Route6" color="25" fill="1" visible="yes" active="no"/>
+<layer number="7" name="Route7" color="26" fill="1" visible="yes" active="no"/>
+<layer number="8" name="Route8" color="27" fill="1" visible="yes" active="no"/>
+<layer number="9" name="Route9" color="28" fill="1" visible="yes" active="no"/>
+<layer number="10" name="Route10" color="29" fill="1" visible="yes" active="no"/>
+<layer number="11" name="Route11" color="30" fill="1" visible="yes" active="no"/>
+<layer number="12" name="Route12" color="20" fill="1" visible="yes" active="no"/>
+<layer number="13" name="Route13" color="21" fill="1" visible="yes" active="no"/>
+<layer number="14" name="Route14" color="22" fill="1" visible="yes" active="no"/>
+<layer number="15" name="Route15" color="23" fill="1" visible="yes" active="no"/>
+<layer number="16" name="Bottom" color="1" fill="1" visible="yes" active="no"/>
+<layer number="17" name="Pads" color="2" fill="1" visible="yes" active="no"/>
+<layer number="18" name="Vias" color="2" fill="1" visible="yes" active="no"/>
+<layer number="19" name="Unrouted" color="6" fill="1" visible="yes" active="no"/>
+<layer number="20" name="Dimension" color="24" fill="1" visible="yes" active="no"/>
+<layer number="21" name="tPlace" color="7" fill="1" visible="yes" active="no"/>
+<layer number="22" name="bPlace" color="7" fill="1" visible="yes" active="no"/>
+<layer number="23" name="tOrigins" color="15" fill="1" visible="yes" active="no"/>
+<layer number="24" name="bOrigins" color="15" fill="1" visible="yes" active="no"/>
+<layer number="25" name="tNames" color="7" fill="1" visible="yes" active="no"/>
+<layer number="26" name="bNames" color="7" fill="1" visible="yes" active="no"/>
+<layer number="27" name="tValues" color="7" fill="1" visible="yes" active="no"/>
+<layer number="28" name="bValues" color="7" fill="1" visible="yes" active="no"/>
 <layer number="29" name="tStop" color="7" fill="3" visible="no" active="no"/>
 <layer number="30" name="bStop" color="7" fill="6" visible="no" active="no"/>
 <layer number="31" name="tCream" color="7" fill="4" visible="no" active="no"/>
@@ -44,8 +44,8 @@
 <layer number="34" name="bFinish" color="6" fill="6" visible="no" active="no"/>
 <layer number="35" name="tGlue" color="7" fill="4" visible="no" active="no"/>
 <layer number="36" name="bGlue" color="7" fill="5" visible="no" active="no"/>
-<layer number="37" name="tTest" color="7" fill="1" visible="no" active="no"/>
-<layer number="38" name="bTest" color="7" fill="1" visible="no" active="no"/>
+<layer number="37" name="tTest" color="7" fill="1" visible="yes" active="no"/>
+<layer number="38" name="bTest" color="7" fill="1" visible="yes" active="no"/>
 <layer number="39" name="tKeepout" color="4" fill="11" visible="no" active="no"/>
 <layer number="40" name="bKeepout" color="1" fill="11" visible="no" active="no"/>
 <layer number="41" name="tRestrict" color="4" fill="10" visible="no" active="no"/>
@@ -53,19 +53,19 @@
 <layer number="43" name="vRestrict" color="2" fill="10" visible="no" active="no"/>
 <layer number="44" name="Drills" color="7" fill="1" visible="no" active="no"/>
 <layer number="45" name="Holes" color="7" fill="1" visible="no" active="no"/>
-<layer number="46" name="Milling" color="3" fill="1" visible="no" active="no"/>
-<layer number="47" name="Measures" color="7" fill="1" visible="no" active="no"/>
-<layer number="48" name="Document" color="7" fill="1" visible="no" active="no"/>
-<layer number="49" name="Reference" color="7" fill="1" visible="no" active="no"/>
-<layer number="50" name="dxf" color="7" fill="1" visible="no" active="no"/>
-<layer number="51" name="tDocu" color="7" fill="1" visible="no" active="no"/>
-<layer number="52" name="bDocu" color="7" fill="1" visible="no" active="no"/>
-<layer number="53" name="tGND_GNDA" color="7" fill="1" visible="no" active="no"/>
-<layer number="54" name="bGND_GNDA" color="7" fill="1" visible="no" active="no"/>
-<layer number="56" name="wert" color="7" fill="1" visible="no" active="no"/>
-<layer number="57" name="tCAD" color="7" fill="1" visible="no" active="no"/>
-<layer number="59" name="tCarbon" color="7" fill="1" visible="no" active="no"/>
-<layer number="60" name="bCarbon" color="7" fill="1" visible="no" active="no"/>
+<layer number="46" name="Milling" color="3" fill="1" visible="yes" active="no"/>
+<layer number="47" name="Measures" color="7" fill="1" visible="yes" active="no"/>
+<layer number="48" name="Document" color="7" fill="1" visible="yes" active="no"/>
+<layer number="49" name="Reference" color="7" fill="1" visible="yes" active="no"/>
+<layer number="50" name="dxf" color="7" fill="1" visible="yes" active="no"/>
+<layer number="51" name="tDocu" color="7" fill="1" visible="yes" active="no"/>
+<layer number="52" name="bDocu" color="7" fill="1" visible="yes" active="no"/>
+<layer number="53" name="tGND_GNDA" color="7" fill="1" visible="yes" active="no"/>
+<layer number="54" name="bGND_GNDA" color="7" fill="1" visible="yes" active="no"/>
+<layer number="56" name="wert" color="7" fill="1" visible="yes" active="no"/>
+<layer number="57" name="tCAD" color="7" fill="1" visible="yes" active="no"/>
+<layer number="59" name="tCarbon" color="7" fill="1" visible="yes" active="no"/>
+<layer number="60" name="bCarbon" color="7" fill="1" visible="yes" active="no"/>
 <layer number="88" name="SimResults" color="9" fill="1" visible="yes" active="yes"/>
 <layer number="89" name="SimProbes" color="9" fill="1" visible="yes" active="yes"/>
 <layer number="90" name="Modules" color="5" fill="1" visible="yes" active="yes"/>
@@ -6076,6 +6076,8 @@ Source: http://www.rohm.com/products/databook/motor/pdf/bd623x_series-e.pdf</des
 <part name="R79" library="my_rcl" deviceset="R" device="-1608" value="10k"/>
 <part name="SUPPLY136" library="my_supply" deviceset="GND" device=""/>
 <part name="R80" library="my_rcl" deviceset="R" device="-1608" value="10k"/>
+<part name="R81" library="my_rcl" deviceset="R" device="-1608-3" value="24"/>
+<part name="R82" library="my_rcl" deviceset="R" device="-1608-3" value="24"/>
 </parts>
 <sheets>
 <sheet>
@@ -6938,9 +6940,9 @@ to GND here</text>
 <instance part="SUPPLY192" gate="G$1" x="149.86" y="218.44" smashed="yes">
 <attribute name="VALUE" x="147.32" y="218.44" size="1.778" layer="96"/>
 </instance>
-<instance part="FB9" gate="G$1" x="670.56" y="114.3" smashed="yes" rot="R90">
-<attribute name="NAME" x="673.1" y="119.38" size="1.778" layer="95" rot="R180"/>
-<attribute name="VALUE" x="673.1" y="113.03" size="1.778" layer="96" rot="R180"/>
+<instance part="FB9" gate="G$1" x="673.1" y="114.3" smashed="yes" rot="R90">
+<attribute name="NAME" x="675.64" y="119.38" size="1.778" layer="95" rot="R180"/>
+<attribute name="VALUE" x="675.64" y="113.03" size="1.778" layer="96" rot="R180"/>
 </instance>
 <instance part="R52" gate="G$1" x="581.66" y="55.88" smashed="yes">
 <attribute name="NAME" x="576.58" y="60.325" size="1.778" layer="95"/>
@@ -6992,9 +6994,9 @@ to GND here</text>
 <attribute name="NAME" x="627.38" y="34.925" size="1.778" layer="95"/>
 <attribute name="VALUE" x="627.38" y="29.845" size="1.778" layer="96"/>
 </instance>
-<instance part="FB10" gate="G$1" x="670.56" y="50.8" smashed="yes" rot="R90">
-<attribute name="NAME" x="673.1" y="55.88" size="1.778" layer="95" rot="R180"/>
-<attribute name="VALUE" x="673.1" y="49.53" size="1.778" layer="96" rot="R180"/>
+<instance part="FB10" gate="G$1" x="673.1" y="50.8" smashed="yes" rot="R90">
+<attribute name="NAME" x="675.64" y="55.88" size="1.778" layer="95" rot="R180"/>
+<attribute name="VALUE" x="675.64" y="49.53" size="1.778" layer="96" rot="R180"/>
 </instance>
 <instance part="CON3" gate="G$1" x="716.28" y="81.28" smashed="yes" rot="MR0">
 <attribute name="NAME" x="721.36" y="76.2" size="1.778" layer="95" rot="MR0"/>
@@ -7201,11 +7203,11 @@ to GND here</text>
 <instance part="SUPPLY229" gate="GND" x="690.88" y="-7.62" smashed="yes"/>
 <instance part="SUPPLY230" gate="GND" x="683.26" y="-12.7" smashed="yes" rot="R180"/>
 <instance part="SUPPLY231" gate="GND" x="690.88" y="-12.7" smashed="yes" rot="R180"/>
-<instance part="TP11" gate="G$1" x="678.18" y="58.42" smashed="yes">
-<attribute name="VALUE" x="678.815" y="62.865" size="1.778" layer="95" rot="R90"/>
+<instance part="TP11" gate="G$1" x="685.8" y="58.42" smashed="yes">
+<attribute name="VALUE" x="686.435" y="62.865" size="1.778" layer="95" rot="R90"/>
 </instance>
-<instance part="TP12" gate="G$1" x="678.18" y="121.92" smashed="yes">
-<attribute name="VALUE" x="678.815" y="126.365" size="1.778" layer="95" rot="R90"/>
+<instance part="TP12" gate="G$1" x="685.8" y="121.92" smashed="yes">
+<attribute name="VALUE" x="686.435" y="126.365" size="1.778" layer="95" rot="R90"/>
 </instance>
 <instance part="C41" gate="G$1" x="256.54" y="228.6" smashed="yes">
 <attribute name="NAME" x="257.81" y="229.235" size="1.778" layer="95"/>
@@ -7495,24 +7497,24 @@ to GND here</text>
 <attribute name="VALUE" x="107.95" y="177.8" size="1.778" layer="96"/>
 </instance>
 <instance part="SUPPLY259" gate="GND" x="106.68" y="175.26" smashed="yes"/>
-<instance part="C134" gate="G$1" x="678.18" y="99.06" smashed="yes">
-<attribute name="NAME" x="679.45" y="99.695" size="1.778" layer="95"/>
-<attribute name="VALUE" x="679.45" y="96.52" size="1.778" layer="96"/>
+<instance part="C134" gate="G$1" x="685.8" y="99.06" smashed="yes">
+<attribute name="NAME" x="687.07" y="99.695" size="1.778" layer="95"/>
+<attribute name="VALUE" x="687.07" y="96.52" size="1.778" layer="96"/>
 </instance>
-<instance part="R74" gate="G$1" x="678.18" y="106.68" smashed="yes" rot="R90">
-<attribute name="NAME" x="676.275" y="104.14" size="1.778" layer="95" rot="R90"/>
-<attribute name="VALUE" x="681.355" y="104.14" size="1.778" layer="96" rot="R90"/>
+<instance part="R74" gate="G$1" x="685.8" y="106.68" smashed="yes" rot="R90">
+<attribute name="NAME" x="683.895" y="104.14" size="1.778" layer="95" rot="R90"/>
+<attribute name="VALUE" x="688.975" y="104.14" size="1.778" layer="96" rot="R90"/>
 </instance>
-<instance part="SUPPLY260" gate="GND" x="678.18" y="93.98" smashed="yes"/>
-<instance part="C135" gate="G$1" x="678.18" y="35.56" smashed="yes">
-<attribute name="NAME" x="679.45" y="36.195" size="1.778" layer="95"/>
-<attribute name="VALUE" x="679.45" y="33.02" size="1.778" layer="96"/>
+<instance part="SUPPLY260" gate="GND" x="685.8" y="93.98" smashed="yes"/>
+<instance part="C135" gate="G$1" x="685.8" y="35.56" smashed="yes">
+<attribute name="NAME" x="687.07" y="36.195" size="1.778" layer="95"/>
+<attribute name="VALUE" x="687.07" y="33.02" size="1.778" layer="96"/>
 </instance>
-<instance part="R75" gate="G$1" x="678.18" y="43.18" smashed="yes" rot="R90">
-<attribute name="NAME" x="676.275" y="40.64" size="1.778" layer="95" rot="R90"/>
-<attribute name="VALUE" x="681.355" y="40.64" size="1.778" layer="96" rot="R90"/>
+<instance part="R75" gate="G$1" x="685.8" y="43.18" smashed="yes" rot="R90">
+<attribute name="NAME" x="683.895" y="40.64" size="1.778" layer="95" rot="R90"/>
+<attribute name="VALUE" x="688.975" y="40.64" size="1.778" layer="96" rot="R90"/>
 </instance>
-<instance part="SUPPLY261" gate="GND" x="678.18" y="30.48" smashed="yes"/>
+<instance part="SUPPLY261" gate="GND" x="685.8" y="30.48" smashed="yes"/>
 <instance part="SUPPLY262" gate="G$1" x="33.02" y="200.66" smashed="yes"/>
 <instance part="X3" gate="G$1" x="312.42" y="-27.94" smashed="yes">
 <attribute name="NAME" x="306.07" y="-21.59" size="1.778" layer="95"/>
@@ -7767,6 +7769,14 @@ to GND here</text>
 <instance part="R80" gate="G$1" x="322.58" y="10.16" smashed="yes" rot="R90">
 <attribute name="NAME" x="320.675" y="3.81" size="1.778" layer="95" rot="R90"/>
 <attribute name="VALUE" x="320.675" y="10.16" size="1.778" layer="96" rot="R90"/>
+</instance>
+<instance part="R81" gate="G$1" x="673.1" y="43.18" smashed="yes">
+<attribute name="NAME" x="670.56" y="45.085" size="1.778" layer="95"/>
+<attribute name="VALUE" x="670.56" y="40.005" size="1.778" layer="96"/>
+</instance>
+<instance part="R82" gate="G$1" x="673.1" y="106.68" smashed="yes">
+<attribute name="NAME" x="670.56" y="108.585" size="1.778" layer="95"/>
+<attribute name="VALUE" x="670.56" y="103.505" size="1.778" layer="96"/>
 </instance>
 </instances>
 <busses>
@@ -10772,10 +10782,11 @@ to GND here</text>
 <wire x1="657.86" y1="114.3" x2="660.4" y2="114.3" width="0.1524" layer="91"/>
 <pinref part="FB9" gate="G$1" pin="1"/>
 <wire x1="660.4" y1="114.3" x2="662.94" y2="114.3" width="0.1524" layer="91"/>
-<wire x1="665.48" y1="114.3" x2="662.94" y2="114.3" width="0.1524" layer="91"/>
+<wire x1="668.02" y1="114.3" x2="665.48" y2="114.3" width="0.1524" layer="91"/>
 <junction x="662.94" y="114.3"/>
 <pinref part="IC18" gate="G$1" pin="OUT"/>
 <pinref part="R72" gate="G$1" pin="2"/>
+<wire x1="665.48" y1="114.3" x2="662.94" y2="114.3" width="0.1524" layer="91"/>
 <wire x1="655.32" y1="104.14" x2="660.4" y2="104.14" width="0.1524" layer="91"/>
 <wire x1="660.4" y1="104.14" x2="660.4" y2="114.3" width="0.1524" layer="91"/>
 <junction x="660.4" y="114.3"/>
@@ -10783,19 +10794,28 @@ to GND here</text>
 <wire x1="632.46" y1="139.7" x2="637.54" y2="139.7" width="0.1524" layer="91"/>
 <wire x1="637.54" y1="139.7" x2="637.54" y2="134.62" width="0.1524" layer="91"/>
 <junction x="637.54" y="134.62"/>
+<pinref part="R82" gate="G$1" pin="1"/>
+<wire x1="668.02" y1="106.68" x2="665.48" y2="106.68" width="0.1524" layer="91"/>
+<wire x1="665.48" y1="106.68" x2="665.48" y2="114.3" width="0.1524" layer="91"/>
+<junction x="665.48" y="114.3"/>
 </segment>
 </net>
 <net name="HP_OUTR" class="0">
 <segment>
 <pinref part="FB9" gate="G$1" pin="2"/>
-<wire x1="675.64" y1="114.3" x2="678.18" y2="114.3" width="0.1524" layer="91"/>
-<label x="680.72" y="114.3" size="1.27" layer="95" xref="yes"/>
-<pinref part="TP12" gate="G$1" pin="1"/>
 <wire x1="678.18" y1="114.3" x2="680.72" y2="114.3" width="0.1524" layer="91"/>
-<wire x1="678.18" y1="119.38" x2="678.18" y2="114.3" width="0.1524" layer="91"/>
-<junction x="678.18" y="114.3"/>
+<label x="688.34" y="114.3" size="1.27" layer="95" xref="yes"/>
+<pinref part="TP12" gate="G$1" pin="1"/>
+<wire x1="680.72" y1="114.3" x2="685.8" y2="114.3" width="0.1524" layer="91"/>
+<wire x1="685.8" y1="114.3" x2="688.34" y2="114.3" width="0.1524" layer="91"/>
+<wire x1="685.8" y1="119.38" x2="685.8" y2="114.3" width="0.1524" layer="91"/>
+<junction x="685.8" y="114.3"/>
 <pinref part="R74" gate="G$1" pin="2"/>
-<wire x1="678.18" y1="111.76" x2="678.18" y2="114.3" width="0.1524" layer="91"/>
+<wire x1="685.8" y1="111.76" x2="685.8" y2="114.3" width="0.1524" layer="91"/>
+<pinref part="R82" gate="G$1" pin="2"/>
+<wire x1="678.18" y1="106.68" x2="680.72" y2="106.68" width="0.1524" layer="91"/>
+<wire x1="680.72" y1="106.68" x2="680.72" y2="114.3" width="0.1524" layer="91"/>
+<junction x="680.72" y="114.3"/>
 </segment>
 <segment>
 <pinref part="CON3" gate="G$1" pin="2"/>
@@ -10880,10 +10900,11 @@ to GND here</text>
 <wire x1="657.86" y1="50.8" x2="660.4" y2="50.8" width="0.1524" layer="91"/>
 <pinref part="FB10" gate="G$1" pin="1"/>
 <wire x1="660.4" y1="50.8" x2="662.94" y2="50.8" width="0.1524" layer="91"/>
-<wire x1="665.48" y1="50.8" x2="662.94" y2="50.8" width="0.1524" layer="91"/>
+<wire x1="668.02" y1="50.8" x2="665.48" y2="50.8" width="0.1524" layer="91"/>
 <junction x="662.94" y="50.8"/>
 <pinref part="IC19" gate="G$1" pin="OUT"/>
 <pinref part="R73" gate="G$1" pin="2"/>
+<wire x1="665.48" y1="50.8" x2="662.94" y2="50.8" width="0.1524" layer="91"/>
 <wire x1="655.32" y1="40.64" x2="660.4" y2="40.64" width="0.1524" layer="91"/>
 <wire x1="660.4" y1="40.64" x2="660.4" y2="50.8" width="0.1524" layer="91"/>
 <junction x="660.4" y="50.8"/>
@@ -10891,19 +10912,28 @@ to GND here</text>
 <wire x1="632.46" y1="76.2" x2="637.54" y2="76.2" width="0.1524" layer="91"/>
 <wire x1="637.54" y1="76.2" x2="637.54" y2="71.12" width="0.1524" layer="91"/>
 <junction x="637.54" y="71.12"/>
+<pinref part="R81" gate="G$1" pin="1"/>
+<wire x1="668.02" y1="43.18" x2="665.48" y2="43.18" width="0.1524" layer="91"/>
+<wire x1="665.48" y1="43.18" x2="665.48" y2="50.8" width="0.1524" layer="91"/>
+<junction x="665.48" y="50.8"/>
 </segment>
 </net>
 <net name="HP_OUTL" class="0">
 <segment>
 <pinref part="FB10" gate="G$1" pin="2"/>
-<wire x1="675.64" y1="50.8" x2="678.18" y2="50.8" width="0.1524" layer="91"/>
-<label x="680.72" y="50.8" size="1.27" layer="95" xref="yes"/>
-<pinref part="TP11" gate="G$1" pin="1"/>
 <wire x1="678.18" y1="50.8" x2="680.72" y2="50.8" width="0.1524" layer="91"/>
-<wire x1="678.18" y1="55.88" x2="678.18" y2="50.8" width="0.1524" layer="91"/>
-<junction x="678.18" y="50.8"/>
+<label x="688.34" y="50.8" size="1.27" layer="95" xref="yes"/>
+<pinref part="TP11" gate="G$1" pin="1"/>
+<wire x1="680.72" y1="50.8" x2="685.8" y2="50.8" width="0.1524" layer="91"/>
+<wire x1="685.8" y1="50.8" x2="688.34" y2="50.8" width="0.1524" layer="91"/>
+<wire x1="685.8" y1="55.88" x2="685.8" y2="50.8" width="0.1524" layer="91"/>
+<junction x="685.8" y="50.8"/>
 <pinref part="R75" gate="G$1" pin="2"/>
-<wire x1="678.18" y1="50.8" x2="678.18" y2="48.26" width="0.1524" layer="91"/>
+<wire x1="685.8" y1="50.8" x2="685.8" y2="48.26" width="0.1524" layer="91"/>
+<pinref part="R81" gate="G$1" pin="2"/>
+<wire x1="678.18" y1="43.18" x2="680.72" y2="43.18" width="0.1524" layer="91"/>
+<wire x1="680.72" y1="43.18" x2="680.72" y2="50.8" width="0.1524" layer="91"/>
+<junction x="680.72" y="50.8"/>
 </segment>
 <segment>
 <pinref part="CON3" gate="G$1" pin="3"/>
